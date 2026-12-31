@@ -76,7 +76,7 @@ discover-beauty/
 
 ## Status
 
-**v0.1.1 — source-audited starter edition.** The library contains 31 starter entries; one bioluminescence entry is flagged as a duplicate candidate. Direct source links and scientific wording have been reviewed, but this is not a formal peer-reviewed database. See the [source and science audit](references/source-audit.md) before contributing or reusing entries.
+**v0.1.2 — source and viewing-audited starter edition.** The library contains 31 distinct starter entries. Scientific wording, source links, viewing regions/seasons, practical observation conditions, and key safety boundaries have received editorial review. This is not a formal peer-reviewed database, live forecast, or guarantee of sightings. See the [source and science audit](references/source-audit.md) and [viewing conditions & safety audit](references/viewing-audit.md).
 
 ## Author
 

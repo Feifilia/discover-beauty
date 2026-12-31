@@ -18,14 +18,14 @@ git clone https://github.com/Feifilia/discover-beauty.git
 
 ### ChatGPT desktop / Skills-enabled ChatGPT
 
-The current ChatGPT Skills interface supports uploading a Skill from your computer:
+ChatGPT standalone Skills are currently available only to eligible Business, Enterprise, Healthcare, and Edu accounts, subject to workspace settings. The upload flow is documented by OpenAI. If your account has access:
 
 1. Download the repository ZIP and unzip it.
 2. Open the `discover-beauty` folder and create a ZIP containing the Skill package files: `SKILL.md`, `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/` (if present). Do not include repository-only files such as `.git/`.
 3. In ChatGPT, open **Plugins → Skills** (the exact navigation may vary by rollout), choose **Add → Upload from your computer**, and upload the ZIP.
 4. Confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
 
-Standalone Skill availability depends on your ChatGPT account, workspace policy, and app rollout. If the Skills tab or upload option is not available, use a compatible Codex or Claude Code environment instead. A GitHub repository link alone does not install a Skill into ChatGPT web/mobile.
+If you use a Free, Go, Plus, or Pro personal account and do not see Skills, this is an availability limitation, not an installation error. ChatGPT web/mobile access for broader audiences requires distributing the Skill through a compatible Plugin; this GitHub repository alone is not a Plugin listing or a ChatGPT web/mobile install button.
 
 ### Codex / Claude Code / other compatible agents
 
@@ -36,10 +36,10 @@ Common locations include:
 | Environment | Common location / method |
 |---|---|
 | Claude Code | `~/.claude/skills/discover-beauty/` for personal use, or `.claude/skills/discover-beauty/` in a project |
-| Codex and clients supporting the shared convention | `~/.agents/skills/discover-beauty/` or a project-level `.agents/skills/discover-beauty/` directory |
+| Codex | `~/.agents/skills/discover-beauty/` for personal use, or `.agents/skills/discover-beauty/` inside a project |
 | Other Agent Skills-compatible clients | Use that client's documented skills directory or import flow |
 
-If your client scans the shared convention, `~/.agents/skills/discover-beauty/` may be available. Check the client documentation before choosing a path; support and discovery behavior vary.
+For Codex, clone the repository and copy the complete folder into `~/.agents/skills/`. For Claude Code, use `~/.claude/skills/`. In both cases, keep the full folder and refresh/restart the client if needed.
 
 After installation, restart or refresh the agent session if the client requires it.
 

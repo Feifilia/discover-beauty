@@ -6,7 +6,7 @@
 - ID: wonder-001
 - 分类：天空与大气
 - 浪漫句：有些光，要等太阳落下去才肯出现。
-- 科学解释：贝母云（极地平流层云）形成于非常寒冷的平流层，细小冰晶对光产生衍射与干涉，形成珍珠般虹彩，产生粉色、紫色和珍珠般的虹彩。它们常在高纬度冬季、日落后或日出前被看见。
+- 科学解释：贝母云（极地平流层云）形成于非常寒冷的平流层，细小冰晶对光产生衍射与干涉，形成珍珠般的虹彩，常呈现粉色、紫色等色彩。它们常在高纬度冬季、日落后或日出前被看见。
 - 观赏提示：高纬度地区的极地冬季；日出前或日落后，太阳位于地平线下数度时更容易显色。形成需要极冷的平流层条件，目击并不常见。
 - 来源入口：WMO International Cloud Atlas: https://cloudatlas.wmo.int/en/nacreous-clouds.html ; Met Office: https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations
 

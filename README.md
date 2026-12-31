@@ -76,7 +76,7 @@ discover-beauty/
 
 ## Status
 
-**v0.1.0 — an early, usable seed.** The library contains 31 starter wonders and source leads. Before treating this as a scientific reference work or expanding to 365 entries, contributions should be fact-checked against the linked primary or institutional sources.
+**v0.1.1 — source-audited starter edition.** The library contains 31 starter entries; one bioluminescence entry is flagged as a duplicate candidate. Direct source links and scientific wording have been reviewed, but this is not a formal peer-reviewed database. See the [source and science audit](references/source-audit.md) before contributing or reusing entries.
 
 ## Author
 

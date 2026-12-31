@@ -94,11 +94,26 @@ If your agent does not support scheduled tasks, simply ask for today's wonder wh
 
 The repository also ships the **2027-01 visual edition**: a daily 1254×1254 six-page sheet. It is more than a Skill file: it contains ready images, a manifest, per-day content, credits and QA. The complete instructions are in [`visual-edition/INSTALL.md`](visual-edition/INSTALL.md); the short version:
 
+**Fastest path (one command):**
+
+```bash
+cd visual-edition
+./install.sh ~/Documents/DiscoverBeauty
+```
+
+This copies the delivery folder and production kit to the target and writes a ready-to-paste `dsh-task-prompt.txt` with the target's absolute paths. Then create the DSH task (step 4 below) and paste that file. Add `--link` to symlink instead of copy (for git-clone users who will run `git pull`); `--force` overwrites an existing install.
+
+**Manual path:**
+
 1. Copy `visual-edition/daily/` into your workspace as `discover-beauty-daily/` (or keep the `visual-edition/` folder and adjust the prompt paths).
 2. Optional: copy `visual-edition/production-kit/` as `discover-beauty-handoff-31days/` if you want to produce the not-yet-ready days. All 31 days of text content are already in `visual-edition/daily/content/`, so the text fallback works without the kit.
 3. Open `discover-beauty-daily/DSH_VISUAL_EDITION_PROMPT.md`, copy the **production prompt**, and replace any absolute paths with your own workspace path.
 4. In DSH → Automation, create a daily 07:30 (Asia/Shanghai) task, first run 2027-01-01 07:30, target **new session**, and paste the prompt.
 5. Activate it. Ready days (`ready=true` in `manifest.json`) deliver the six-page visual; not-yet-ready days deliver a short text-only version from that day's content and say it will update automatically.
+
+**Default behavior after installing v0.3.0:** when the Skill is loaded by an agent that can read and display local images and `visual-edition/daily/manifest.json` is present, daily wonder requests use the visual edition by default. If the host cannot display local images, the Skill falls back to the Morning Letter text experience and says where the visual files are. DSH is the host validated end to end for scheduled visual delivery.
+
+**Upgrades are manual — there is no auto-upgrade.** DSH reads local files only; a GitHub update never overwrites an installed copy. Clone users run `git pull --ff-only`; ZIP/Skill users re-download or re-upload. With `--link` installs, `git pull` updates linked files, but you still run the pull yourself. See [`UPGRADING.md`](UPGRADING.md).
 
 After launch, add or replace a day by updating `visual-edition/daily/YYYY-MM-DD/` and `manifest.json` (or use `_tools/register_day.py`) — no prompt change or re-activation needed. See [`visual-edition/UPDATE.md`](visual-edition/UPDATE.md).
 

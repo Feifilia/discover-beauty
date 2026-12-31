@@ -8,6 +8,17 @@
 - 当前已就绪视觉：**见 [`STATUS.json`](STATUS.json)**（`visual_ready_days`）；未就绪日期在 DSH 中自动以当天文字版兜底，不会空投。
 - 生产任务：DSH `Discover Beauty Morning Letter`，每天 07:30（Asia/Shanghai），首投 **2027-01-01 07:30**。
 
+## 一键安装（推荐，适用于本包或仓库 `visual-edition/`）
+
+```bash
+cd visual-edition            # 或解压后的安装包目录
+./install.sh ~/Documents/DiscoverBeauty
+```
+
+脚本会复制 `daily/` 与 `production-kit/` 到目标目录，并生成路径已填好的 `dsh-task-prompt.txt`；按提示在 DSH 新建每天 07:30、目标为新会话的定时任务并粘贴即可。加 `--link` 可用符号链接方式安装（适合 git clone 用户：之后 `git pull` 即可更新文件，但**仍不会自动升级**，需要你手动 pull）。详见 [`INSTALL.md`](INSTALL.md) 与 [`UPDATE.md`](UPDATE.md)。
+
+> **安装后默认体验：** 仓库同时提供 Skill 入口。当安装包包含 `visual-edition/` 且宿主能显示本地图片时，`SKILL.md` 会优先走 **2027-01 视觉版**；不支持本地图片的宿主回退到 Morning Letter 文字体验。DSH 的每日投递是已经实测的完整视觉体验。
+
 ---
 
 ## 包里有什么

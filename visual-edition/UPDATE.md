@@ -2,6 +2,22 @@
 
 DSH 每次运行都会**新建会话**并重新读取 `discover-beauty-daily/manifest.json` 与当天文件。因此上线后可以随时更新，**不需要改 prompt、也不需要重新创建任务**。
 
+## 0. 升级到新版本（以及会不会自动升级）
+
+**不会自动升级。** DSH 任务只读本地文件；GitHub 仓库更新不会自动覆盖你机器上的副本。不同的安装方式对应不同的升级动作：
+
+| 安装方式 | 如何拿到新版本 |
+|---|---|
+| 本安装包 / ZIP 复制安装 | 重新下载新版安装包，重新运行 `./install.sh <目标> --force`（或手动覆盖 `discover-beauty-daily/` 与 `discover-beauty-handoff-31days/`） |
+| `git clone` 仓库 + `--link` 安装 | 在仓库目录执行 `git pull --ff-only`；链接的 daily/ 文件随之更新（**需手动 pull**，可自行设提醒/定时） |
+| `git clone` 仓库 + 复制安装 | `git pull --ff-only` 后重新运行 `visual-edition/install.sh <目标> --force` |
+| ChatGPT / Claude 等 Skill 上传 | 重新上传新版 ZIP（宿主不会自动升级已安装的 Skill） |
+| 旧版 v0.2.x（Morning Letter 文本 Skill） | 按上面任一方式安装 v0.3.0；旧版不会自动变成新版；若宿主里同时存在旧副本，请替换/移除旧副本后再启用 |
+
+升级后：DSH 任务若路径未变，prompt 通常无需修改、无需重新激活；下一次 07:30 运行即读取新文件。`SKILL.md` 版本号见 frontmatter（当前 `0.3.0`）；可用 `git -C discover-beauty log -1` 或 `visual-edition/STATUS.json` 的 `built_at` 核对。
+
+> 想更接近“自动更新”：`git clone` + `--link` 安装后，你可以在自己的定时器/脚本里定期 `git pull --ff-only`；这仍是你主动配置的更新，不是本任务内置行为。为保证离线可用与内容安全，DSH 投递 prompt **不执行 git / 不联网拉取**。
+
 ## 1. 补新的一天（最常见）
 
 以补 2027-01-05 为例：

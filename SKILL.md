@@ -26,6 +26,7 @@ Read `PRODUCT.md`, `references/content-architecture.md`, and `references/morning
 
 When the user asks for today's wonder:
 
+0. **Prefer the bundled 2027-01 visual edition when it is installed.** If `visual-edition/daily/manifest.json` exists and the host can read and display local image files, the visual edition is the default daily experience for January 2027 — follow the Visual edition section below. If the host cannot display local images, or the visual edition is not installed, use the Morning Letter text experience.
 1. Read the relevant entry from `daily/` or `references/wonders-library.md`, plus `references/writing-principles.md` and relevant safety notes in `references/science-accuracy.md`.
 2. Prefer the shared edition for the current date when one exists. Otherwise choose a suitable entry from the available library.
 3. For date rotation, use the user's local date and select at `(day_of_year - 1) modulo number_of_entries`. This is a deterministic fallback, not proof that the library contains 365 unique editions.
@@ -34,7 +35,7 @@ When the user asks for today's wonder:
 6. If persistent history is not available, do not claim to remember previous days or guarantee no repeats across sessions.
 7. Present the wonder in a way that can be enjoyed even when the user cannot personally witness it.
 
-## The Morning Letter — default presentation
+## The Morning Letter — text presentation (fallback or hosts without the visual edition)
 
 The daily experience should feel like a small morning letter that arrives, not a product the user must operate.
 
@@ -48,9 +49,9 @@ Default to one image and concise copy. Do not force the user to click, answer a 
 
 Never end every edition with a question or call to action. Avoid streaks, scores, completion language, guilt-inducing reminders, and manufactured urgency.
 
-## Visual edition (2027-01, optional bundled delivery mode)
+## Visual edition (2027-01 — default when bundled)
 
-The repository includes a pre-built January 2027 visual edition under `visual-edition/`. Use it when the user asks for the visual edition, or when the host runs the scheduled visual delivery set up from `visual-edition/INSTALL.md`. Otherwise keep the default Morning Letter experience above.
+The repository includes a pre-built January 2027 visual edition under `visual-edition/`. When `visual-edition/daily/manifest.json` is present and the host can read and display local image files, use it by default for daily wonder requests in January 2027 and for the scheduled visual delivery set up from `visual-edition/INSTALL.md`. When the visual edition is not installed, or the host cannot display local images, use the Morning Letter text experience above (and say that the visual files are available in the package if they are present).
 
 1. Read `visual-edition/daily/manifest.json` and find today's entry (date in Asia/Shanghai unless the user asks for another date).
 2. If `ready=true` and the cover, six-page sheet and six page files exist: follow `visual-edition/daily/DSH_VISUAL_EDITION_PROMPT.md` (the production prompt). Show the cover first, then the full sheet, read the day's `content.json`, `credits.md`, and `qa.md`, and label AI-generated vs licensed-photography content exactly as recorded. Use `present` if the host offers it. Do not redraw or edit images or copy.

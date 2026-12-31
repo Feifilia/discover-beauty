@@ -3,6 +3,18 @@
 > 本机（`/Users/floraxu/Documents/观屹`）已完成安装并激活，**无需重复安装**。  
 > 下面是「全新机器 / 另一份 DSH / 其他人安装」的步骤，以及本机核对方法。
 
+## 最快路径：一键安装
+
+```bash
+cd visual-edition            # 或解压后的安装包目录
+./install.sh ~/Documents/DiscoverBeauty
+```
+
+- 脚本会复制 `daily/` 与 `production-kit/`，并生成 `~/Documents/DiscoverBeauty/dsh-task-prompt.txt`（路径已替换好）。
+- 之后直接跳到第 4 步：在 DSH 新建每天 07:30、首投 2027-01-01 07:30、目标为新会话的定时任务，粘贴 `dsh-task-prompt.txt` 并激活。
+- 需要不复制、随 `git pull` 更新的安装方式：`./install.sh ~/Documents/DiscoverBeauty --link`（仍是手动 `git pull`，不是自动升级）。
+- 已有同名目录时会报错；加 `--force` 覆盖。不要用 `--force` 覆盖你手工改过的目录。
+
 ## 0. 先决条件
 
 - 一个支持**定时任务（Automation / Schedule）**且能创建新会话的 DSH（DeepSeek Harness）工作区。

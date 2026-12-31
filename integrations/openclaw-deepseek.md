@@ -34,7 +34,7 @@ OpenClaw loads Agent Skills from its workspace `skills/` directory. The full Dis
 - OpenClaw installed and its Gateway running.
 - A DeepSeek API key from [DeepSeek Platform](https://platform.deepseek.com/).
 - A messaging channel configured in OpenClaw if you want the morning letter delivered outside the Control UI.
-- A supported DeepSeek model. OpenClaw's current provider catalog includes `deepseek/deepseek-v4-flash` and `deepseek/deepseek-v4-pro`. Start with V4 Flash for routine daily editions; choose V4 Pro if you prefer to evaluate its output quality and cost for your use case.
+- A supported DeepSeek model. OpenClaw's current provider catalog includes `deepseek/deepseek-flash` (the current V4.1 Flash model) and `deepseek/deepseek-v4-pro`. Start with Flash for routine daily editions; choose Pro if you prefer to evaluate its output quality and cost for your use case.
 
 ## 3. Connect DeepSeek
 
@@ -57,7 +57,7 @@ Select a model:
 
 ```bash
 openclaw models list --provider deepseek
-openclaw models set deepseek/deepseek-v4-flash
+openclaw models set deepseek/deepseek-flash
 ```
 
 To use Pro instead:

@@ -25,7 +25,7 @@ cp -R production-kit/. discover-beauty-handoff-31days/
 
 > 也可以保留 `daily/` 与 `production-kit/` 原名，但**必须同步修改生产 prompt 里的绝对路径**（见第 3 步）。
 >
-> 全部 31 天内容已内置在 `daily/content/YYYY-MM-DD.json`（未就绪日的文字版兜底直接读取它），所以即使不复制 `production-kit/`，文字兜底也能工作；`production-kit/` 用于继续制作 01-08 至 01-31 的视觉。
+> 全部 31 天内容已内置在 `daily/content/YYYY-MM-DD.json`（未就绪日的文字版兜底直接读取它），所以即使不复制 `production-kit/`，文字兜底也能工作；`production-kit/` 用于继续制作尚未就绪日期（当前 01-13 至 01-31）的视觉。
 
 ## 2. 核对 ready 与内容
 

@@ -102,7 +102,7 @@ The repository also ships the **2027-01 visual edition**: a daily 1254×1254 six
 
 After launch, add or replace a day by updating `visual-edition/daily/YYYY-MM-DD/` and `manifest.json` (or use `_tools/register_day.py`) — no prompt change or re-activation needed. See [`visual-edition/UPDATE.md`](visual-edition/UPDATE.md).
 
-Status: 2027-01-01 to 2027-01-07 are ready; 2027-01-08 to 2027-01-31 are being produced day by day. The full 31-day **visual** set is not complete yet; the 31-day **content** is complete. Do not describe it as a finished 31-day visual set until every day in `manifest.json` is `ready=true`.
+Status: 2027-01-01 to 2027-01-12 are ready; 2027-01-13 to 2027-01-31 are being produced day by day. The full 31-day **visual** set is not complete yet; the 31-day **content** is complete. Do not describe it as a finished 31-day visual set until every day in `manifest.json` is `ready=true`.
 
 > Host note: this visual delivery mode was tested on DSH (desktop/web with scheduled tasks and local image display). Other clients may read the Skill and text content, but local image rendering and scheduled delivery depend on the host. ChatGPT/Claude/Codex Skill uploads are not automatically visual-edition installers.
 

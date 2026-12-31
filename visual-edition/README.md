@@ -47,7 +47,7 @@ discover-beauty-2027-01-install/
 | 在本机 DSH 上启用/检查每日投递 | [`INSTALL.md`](INSTALL.md)（本机已激活，首投 2027-01-01 07:30） |
 | 在另一台机器/另一个 DSH 上安装 | [`INSTALL.md`](INSTALL.md)「全新安装」 |
 | 上线后补 01-05、替换某天、暂停/改期 | [`UPDATE.md`](UPDATE.md) |
-| 继续制作 01-08 至 01-31 的视觉 | `production-kit/VISUAL_SYSTEM_SPEC.md` 与 `DOUBAO_AGENT_BRIEF.md` |
+| 继续制作尚未就绪日期（当前 01-13 至 01-31）的视觉 | `production-kit/VISUAL_SYSTEM_SPEC.md` 与 `DOUBAO_AGENT_BRIEF.md` |
 | 查某天图片作者/许可/AI 标注 | `daily/YYYY-MM-DD/credits.md`；种子来源 `production-kit/credits/SEED_SOURCES.md` |
 | 查内容事实来源 | `production-kit/content/days/YYYY-MM-DD.json` 的 `source_refs`；`daily/YYYY-MM-DD/content.json` |
 | 查上线前测试结果 | `daily/_qa/DSH_TEST_REPORT_2026-12-31.md` |

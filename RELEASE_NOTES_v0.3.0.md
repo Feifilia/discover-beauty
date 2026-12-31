@@ -1,14 +1,14 @@
-# Discover Beauty v0.3.0 — 2027-01 Visual Edition (first week ready)
+# Discover Beauty v0.3.0 — 2027-01 Visual Edition (12 of 31 visual days ready)
 
 **Release date:** 2026-12-31 (Asia/Shanghai)  
 **Tag:** v0.3.0  
-**Status:** Local release candidate — first week ready; remaining visual days in production. Not yet pushed/tagged on GitHub.
+**Status:** Local release candidate — 12 of 31 visual days ready (2027-01-01 to 2027-01-12); remaining visual days in production. Not yet tagged on GitHub.
 
 ## What this release adds
 
 - **2027-01 six-page daily visual system** in [`visual-edition/`](visual-edition/README.md):
   - 1254×1254 six-page sheet: cover, discovery, poem, colour collection, shared community page, brand closing page.
-  - 2027-01-01 to 2027-01-07: seven ready daily visual sets (cover, full 1x/2x, six pages, content, credits, QA).
+  - 2027-01-01 to 2027-01-12: twelve ready daily visual sets (cover, full 1x/2x, six pages, content, credits, QA).
   - 31 days of structured January content (`visual-edition/daily/content/`), with 01–07 final and 08–31 marked for review.
   - Visual system specification, QA checklist, production kit (Day 1–2 references, templates, tools).
   - DSH installation/update guide and the tested production prompt.
@@ -22,8 +22,8 @@
 | Scope | State |
 |---|---|
 | 31-day content | Complete (01–07 final; 08–31 draft for review) |
-| Visuals 2027-01-01 to 2027-01-07 | **Ready** (7/7) |
-| Visuals 2027-01-08 to 2027-01-31 | In production, reviewed day by day |
+| Visuals 2027-01-01 to 2027-01-12 | **Ready** (12/31) |
+| Visuals 2027-01-13 to 2027-01-31 | In production, reviewed day by day |
 | DSH production task | Active; first delivery 2027-01-01 07:30 (Asia/Shanghai) |
 | Public GitHub push / tag | **Not done yet** — needs repository write access |
 

@@ -34,7 +34,7 @@ OpenClaw loads Agent Skills from its workspace `skills/` directory. The full Dis
 - OpenClaw installed and its Gateway running.
 - A DeepSeek API key from [DeepSeek Platform](https://platform.deepseek.com/).
 - A messaging channel configured in OpenClaw if you want the morning letter delivered outside the Control UI.
-- A supported DeepSeek model. OpenClaw's current provider catalog includes `deepseek/deepseek-flash` and `deepseek/deepseek-v4-pro`. Start with Flash for routine daily editions; choose Pro if you prefer to evaluate its output quality and cost for your use case.
+- A supported DeepSeek model. OpenClaw's current provider catalog includes `deepseek/deepseek-v4-flash` and `deepseek/deepseek-v4-pro`. Start with V4 Flash for routine daily editions; choose V4 Pro if you prefer to evaluate its output quality and cost for your use case.
 
 ## 3. Connect DeepSeek
 
@@ -57,7 +57,7 @@ Select a model:
 
 ```bash
 openclaw models list --provider deepseek
-openclaw models set deepseek/deepseek-flash
+openclaw models set deepseek/deepseek-v4-flash
 ```
 
 To use Pro instead:
@@ -77,9 +77,7 @@ OpenClaw's provider plugin uses DeepSeek's OpenAI-compatible API at `https://api
 
 ## 4. Install Discover Beauty as an OpenClaw Skill
 
-The standard OpenClaw workspace skill directory is:
-
-`~/.openclaw/workspace/skills/`
+The standard OpenClaw workspace skill directory is `<workspace>/skills/`. The default workspace for a standard local setup is commonly `~/.openclaw/workspace/`; if you changed the workspace during onboarding, use that configured path instead.
 
 Clone the repository directly into that directory:
 
@@ -168,13 +166,13 @@ Replace:
 
 If the job is created inside the target chat, OpenClaw can use that conversation as the destination. For a terminal-created job, configure a destination explicitly or the result may not be deliverable.
 
-The scheduler uses the Gateway host's timezone if `--tz` is omitted. Always set `--tz` explicitly. A cron schedule is not proof that a message was delivered: inspect the job and run history.
+The scheduler uses the Gateway host's timezone if `--tz` is omitted. Always set `--tz` explicitly. The CLI also supports `openclaw cron` as an alias for `openclaw automations`; command names can vary slightly across OpenClaw versions, so confirm with `openclaw automations --help`. A cron schedule is not proof that a message was delivered: inspect the job and run history.
 
 Manage and test the job:
 
 ```bash
 openclaw automations list
-openclaw automations show "Discover Beauty Morning Letter"
+openclaw automations show <JOB_ID>
 openclaw automations run <JOB_ID> --wait
 openclaw automations runs <JOB_ID>
 ```

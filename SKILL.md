@@ -4,7 +4,7 @@ description: Gives the user a small, scientifically grounded moment of natural w
 license: MIT
 metadata:
   author: Flora
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Discover Beauty
@@ -17,7 +17,8 @@ The experience should feel like a small gift, never a productivity briefing, les
 
 When the user asks for today's wonder:
 
-1. Read `references/wonders-library.md` and `references/writing-principles.md`.
+1. Read `references/wonders-library.md`, `references/writing-principles.md`, and relevant safety notes in `references/science-accuracy.md`.
+   - Use the viewing notes as conditional guidance, not promises. For dynamic events or travel-specific requests, verify current access, weather, event status, and local restrictions before recommending a visit.
 2. Choose one entry. For a date-based daily choice, use the user's local date and select the entry at `(day_of_year - 1) modulo number_of_entries`. This makes the selection stable for a given date without requiring a database or tracking state.
 3. If the user has already seen the selected item in the current conversation, choose the next item in sequence.
 4. If the user gives a preference (for example, sky, ocean, tiny life, quiet beauty), prioritize it over the date rotation while avoiding repeats in the current conversation.

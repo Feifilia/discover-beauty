@@ -23,7 +23,7 @@ Common locations include:
 | Environment | Common location / method |
 |---|---|
 | Claude Code | `~/.claude/skills/discover-beauty/` for personal use, or `.claude/skills/discover-beauty/` in a project |
-| Codex and clients supporting the shared convention | `$CODEX_HOME/skills/discover-beauty/` or the client-documented skills directory |
+| Codex and clients supporting the shared convention | `~/.agents/skills/discover-beauty/` or a project-level `.agents/skills/discover-beauty/` directory |
 | Other Agent Skills-compatible clients | Use that client's documented skills directory or import flow |
 
 If your client scans the shared convention, `~/.agents/skills/discover-beauty/` may be available. Check the client documentation before choosing a path; support and discovery behavior vary.

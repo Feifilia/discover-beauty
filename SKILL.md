@@ -2,9 +2,10 @@
 name: discover-beauty
 description: Offers a small daily moment of wonder from nature, the world, and the cosmos. Use when the user asks for today's wonder, a daily inspiration, something beautiful or surprising, or a gentle discovery.
 license: MIT
+compatibility: "Requires an agent that supports the Agent Skills folder format and can read bundled reference files. Scheduled delivery depends on host-agent automation support."
 metadata:
   author: Flora
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Discover Beauty

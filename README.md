@@ -2,19 +2,37 @@
 
 **A little wonder, every morning.**
 
-An open-source Agent Skill that brings the beauty of the natural world into your everyday AI conversations — one wonder, one story, one moment at a time.
+An open-source Agent Skill for discovering the beauty, strangeness, and possibility of the world — one small wonder at a time.
 
-Discover Beauty helps your AI agent share a beautiful natural phenomenon, explain the science behind it, and suggest where or when you might witness it. From the quiet geometry of a snowflake to the glow of the Northern Lights, each discovery is a small invitation to stay curious about the world.
+Discover Beauty is not only a catalogue of rare natural phenomena. It is an invitation to notice 365 different things about the world: a cloud, a migration, a pattern in ice, a distant astronomical event, a shared sighting, or a clearly labelled imaginative possibility.
 
-> What if your AI agent could bring you a little wonder every day?
+> Discover Beauty does not promise that you will see every wonder with your own eyes. It hopes that, every day, you will feel like looking at the world again.
+
+## Why it exists
+
+The project began with an ordinary daily ritual: asking an AI companion, Muse, for one little inspiration.
+
+On December 30, 2026, Muse introduced nacreous clouds — a phenomenon the creator had never heard of. That evening, while casually browsing Xiaohongshu, the creator came across many people sharing iridescent skies over Norway. The creator had not seen the clouds in person, but strangers' records made the wonder feel close and shared.
+
+That unplanned moment became the project's first lesson: **a beauty someone else encounters can become a beauty we share.**
+
+Read the [Product Charter](PRODUCT.md) and the [Day 001 origin story](daily/001-nacreous-clouds.md).
 
 ## What it does
 
-- Curates one natural wonder at a time: sky, atmosphere, oceans, ice, living things, Earth, and space.
-- Pairs a restrained poetic line with a plain-language scientific explanation.
-- Suggests where and when the phenomenon may be seen.
-- Can optionally look for verified phenomena happening now, when the host agent has web access.
-- Works without an API key, database, server, or Python dependency for its core daily experience.
+- Offers one daily wonder from nature, the living world, Earth, the sky, and the cosmos.
+- Leads with an evocative moment, then adds clear explanation and reliable sources.
+- Makes room for documented phenomena, time-sensitive reported events, and explicitly labelled imagination.
+- Supports personal mood and theme preferences without changing the underlying facts.
+- Works without an API key, database, server, or Python dependency for its core experience.
+
+## Three kinds of wonder
+
+- **Documented** — supported by reliable sources.
+- **Reported** — a specific event or sighting, with date, place, and source checked.
+- **Imaginative** — a creative interpretation or possibility, clearly labelled as such.
+
+Wonder and truth are not opposites. The project keeps them distinct so both can be enjoyed honestly.
 
 ## Try it
 
@@ -25,58 +43,62 @@ Ask your compatible agent:
 - “I want something quiet from the ocean.”
 - “Surprise me with a wonder before I sleep.”
 
-The daily selection is date-based and deterministic. The first release contains a starter library of 31 entries; it is not yet a complete 365-day calendar.
+The current repository contains a 31-entry starter library and the first Day 001 edition. It is **not yet a completed 365-day calendar**. See [365-day content architecture](references/content-architecture.md).
 
 ## Install
 
 This repository follows the open Agent Skills folder format.
 
 1. Download or clone this repository.
-2. Copy the `discover-beauty/` skill folder into the skills directory supported by your agent.
+2. Copy the skill folder into the skills directory supported by your agent.
 3. Ask the agent: **“Give me today's little wonder.”**
 
 The exact installation path differs by agent. See your agent's documentation for its supported skills directory and whether it supports scheduled tasks.
 
 ### Important: a Skill is not a scheduler
 
-The Skill defines what the agent should do when invoked. It does not independently wake up an agent every morning. Automatic delivery requires a host agent that supports scheduled tasks, startup hooks, or another automation mechanism. Otherwise, invoke it whenever you like.
+The Skill defines what the agent should do when invoked. It does not independently wake up an agent every morning. Automatic delivery requires a host agent that supports scheduled tasks, startup hooks, or another automation mechanism.
 
 ## Project structure
 
 ```text
 discover-beauty/
 ├── SKILL.md
+├── PRODUCT.md
 ├── LICENSE
 ├── CONTENT-LICENSE.md
 ├── README.md
 ├── CONTRIBUTING.md
+├── daily/
+│   └── 001-nacreous-clouds.md
 ├── references/
 │   ├── wonders-library.md
+│   ├── content-architecture.md
 │   ├── writing-principles.md
-│   └── science-accuracy.md
+│   ├── science-accuracy.md
+│   ├── source-audit.md
+│   └── viewing-audit.md
 ├── examples/
-│   └── sample-morning-wonder.md
 └── social/
-    └── xiaohongshu-draft.md
 ```
 
 ## Principles
 
-1. **Rare, not merely spectacular.** A tiny ice crystal can be as moving as a volcano.
-2. **Romantic, not overwrought.** One precise sentence is better than a pile of adjectives.
-3. **Science is the ground beneath the poetry.** Never trade truth for a prettier story.
-4. **Invite curiosity, never obligation.** No streaks, scores, guilt, or engagement tricks.
-5. **Distinguish documentary reality from imagination.** AI-generated imagery must be labelled as such.
+1. **Wonder before explanation.** Let knowledge deepen the feeling.
+2. **Reality and imagination can coexist, but must be distinguishable.**
+3. **A shared sighting can still be your wonder.** Seeing through another person's trustworthy record counts.
+4. **No manufactured urgency.** No streaks, scores, guilt, or false promises.
+5. **Respect people and the world.** Safety, privacy, attribution, and image rights matter.
 
 ## Licensing
 
 - Skill instructions, templates, and code: [MIT](LICENSE).
-- Original editorial content in `references/`, `examples/`, and `social/`: [CC BY 4.0](CONTENT-LICENSE.md), unless otherwise noted.
+- Original editorial content in `references/`, `examples/`, `daily/`, and `social/`: [CC BY 4.0](CONTENT-LICENSE.md), unless otherwise noted.
 - Third-party source material and images remain under their own licenses. Links are references, not a grant of image rights.
 
 ## Status
 
-**v0.1.2 — source and viewing-audited starter edition.** The library contains 31 distinct starter entries. Scientific wording, source links, viewing regions/seasons, practical observation conditions, and key safety boundaries have received editorial review. This is not a formal peer-reviewed database, live forecast, or guarantee of sightings. See the [source and science audit](references/source-audit.md) and [viewing conditions & safety audit](references/viewing-audit.md).
+**v0.2.0 — product foundation and first edition.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, and Day 001 story are now in place. This is not yet a completed annual calendar, live alert service, or community platform.
 
 ## Author
 
@@ -84,4 +106,4 @@ Created by **Flora** · Shared as **弗花花**.
 
 ## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Add a phenomenon only when you can provide a reliable source, a realistic viewing note, and a fresh line that does not overstate the science.
+See [CONTRIBUTING.md](CONTRIBUTING.md). New entries should be distinctive, source-supported, honest about uncertainty, realistic about observation, and careful with image rights.

@@ -26,8 +26,9 @@ Discover Beauty is an open Agent Skill that offers one small moment of wonder fr
 ## Before publishing
 
 - [ ] Run python3 scripts/validate_skill.py successfully.
-- [ ] Install in Codex CLI or ChatGPT desktop and confirm the skill is discoverable.
-- [ ] Install in Claude Code and confirm /discover-beauty is discoverable.
+- [ ] Install in Codex and confirm `discover-beauty` is discoverable.
+- [ ] Install in Claude Code and confirm `/discover-beauty` is discoverable.
+- [ ] Upload the ZIP to Claude web and ChatGPT Skills where eligible, and confirm each platform's scan/approval completes.
 - [ ] Trigger the first-wonder prompt and confirm the Morning Letter format.
 - [ ] Confirm supporting reference files are accessible to the agent.
 - [ ] Confirm repository and file-level licenses are accurate.

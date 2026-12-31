@@ -1,0 +1,66 @@
+# Installation Guide
+
+Discover Beauty is an open Agent Skill in the portable `SKILL.md` folder format. It is designed for agents that support the Agent Skills open standard. The standard defines the skill package format; each agent decides where skills are installed and how they are loaded.
+
+## 1. Download
+
+- Open the [Discover Beauty repository](https://github.com/Feifilia/discover-beauty).
+- Select **Code → Download ZIP**, then unzip the archive.
+- Keep the complete `discover-beauty` folder together. Do not copy only `SKILL.md`: the instructions refer to supporting files in `references/` and `daily/`.
+
+You can also clone the repository:
+
+```bash
+git clone https://github.com/Feifilia/discover-beauty.git
+```
+
+## 2. Install in a compatible agent
+
+The Agent Skills standard does not mandate one universal installation path. Follow the current documentation for your agent.
+
+Common locations include:
+
+| Environment | Common location / method |
+|---|---|
+| Claude Code | `~/.claude/skills/discover-beauty/` for personal use, or `.claude/skills/discover-beauty/` in a project |
+| Codex and clients supporting the shared convention | `$CODEX_HOME/skills/discover-beauty/` or the client-documented skills directory |
+| Other Agent Skills-compatible clients | Use that client's documented skills directory or import flow |
+
+If your client scans the shared convention, `~/.agents/skills/discover-beauty/` may be available. Check the client documentation before choosing a path; support and discovery behavior vary.
+
+After installation, restart or refresh the agent session if the client requires it.
+
+## 3. Try your first Morning Letter
+
+Ask your agent:
+
+> Give me today's little wonder.
+
+You can also try:
+
+- Surprise me with a wonder I may never have heard of.
+- Show me something quiet from the ocean.
+- Tell me a little more about today's wonder.
+
+The first release includes a 31-entry starter library and the Day 001 nacreous-clouds story. It is not a completed 365-day calendar.
+
+## 4. About the 7:30 AM morning delivery
+
+The recommended default is 7:30 AM in the recipient's local time zone. **Installing this Skill does not create a scheduled task.**
+
+To receive an automatic Morning Letter, your host agent must support scheduled tasks or an equivalent automation feature. Create the schedule in that host, using the prompt:
+
+> Give me today's Discover Beauty Morning Letter. Follow the installed Discover Beauty skill. Use my local date and time zone.
+
+If your agent does not support scheduled tasks, simply ask for today's wonder whenever you want. No reminder or streak is required.
+
+## 5. Troubleshooting
+
+- **The agent does not recognize the Skill:** confirm that the complete folder is in a supported skills directory, the folder is named `discover-beauty`, and the client has reloaded its skills.
+- **The answer lacks the project style or sources:** confirm that the full folder was copied, including `references/` and `daily/`.
+- **No morning message arrives:** check whether the host supports scheduled delivery and whether you created and enabled a task. The Skill itself cannot send messages.
+- **The agent cannot read local reference files:** that client may not expose installed skill resources to the model. Consult its documentation or provide the relevant reference files in the supported way.
+
+## Compatibility note
+
+Agent Skills is an open format, not a guarantee that every client implements every feature identically. The core instructions and editorial resources are portable; scheduling, file access, image display, and other host-specific features depend on the client.

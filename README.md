@@ -77,6 +77,12 @@ discover-beauty/
 │   ├── source-audit.md
 │   └── viewing-audit.md
 ├── examples/
+├── agents/
+│   └── openai.yaml
+├── scripts/
+│   └── validate_skill.py
+├── .github/workflows/
+│   └── validate.yml
 └── social/
 ```
 

@@ -14,7 +14,20 @@ You can also clone the repository:
 git clone https://github.com/Feifilia/discover-beauty.git
 ```
 
-## 2. Install in a compatible agent
+## 2. Install in ChatGPT or a compatible agent
+
+### ChatGPT desktop / Skills-enabled ChatGPT
+
+The current ChatGPT Skills interface supports uploading a Skill from your computer:
+
+1. Download the repository ZIP and unzip it.
+2. Open the `discover-beauty` folder and create a ZIP containing the Skill package files: `SKILL.md`, `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/` (if present). Do not include repository-only files such as `.git/`.
+3. In ChatGPT, open **Plugins → Skills** (the exact navigation may vary by rollout), choose **Add → Upload from your computer**, and upload the ZIP.
+4. Confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
+
+Standalone Skill availability depends on your ChatGPT account, workspace policy, and app rollout. If the Skills tab or upload option is not available, use a compatible Codex or Claude Code environment instead. A GitHub repository link alone does not install a Skill into ChatGPT web/mobile.
+
+### Codex / Claude Code / other compatible agents
 
 The Agent Skills standard does not mandate one universal installation path. Follow the current documentation for your agent.
 

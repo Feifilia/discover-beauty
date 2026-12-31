@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires an agent that supports the Agent Skills folder format and can read bundled reference files. Scheduled delivery depends on host-agent automation support."
 metadata:
   author: Flora
-  version: "0.2.2"
+  version: "0.2.3"
 ---
 
 # Discover Beauty

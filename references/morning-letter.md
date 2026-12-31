@@ -75,10 +75,13 @@ The message should usually take under one minute to read. Use one hero image by 
 ### First release: Agent morning message
 
 - Use the Agent conversation the person already has.
-- Let the person choose their preferred morning delivery time when the host supports scheduling.
-- Do not ask for a time during the first content experience.
+- **Default delivery time: 7:30 AM in the recipient's local time zone.**
+- This is a gentle default, not a universal ideal; users may change it whenever the host supports scheduling.
+- Choose 7:30 AM to place the letter in the broad morning window—after many people have woken up, but before the workday has fully taken over.
+- Do not send a second reminder if the letter is unopened.
+- Do not ask the user to choose a time during the first content experience.
 - If scheduling is unavailable, the same edition remains available when the user asks for today's wonder.
-- A Skill does not independently schedule or send messages. Delivery depends on host-agent capabilities.
+- A Skill does not independently schedule or send messages. Delivery depends on host-agent capabilities. Never claim a schedule is active unless the host confirms it.
 
 ### Later options
 

@@ -2,7 +2,7 @@
   "version": "2027-01-daily-visual-manifest-v1",
   "timezone": "Asia/Shanghai",
   "generated": "2026-12-31",
-  "source_note": "已验收并 ready 的日期：2027-01-01、2027-01-02、2027-01-03、2027-01-04、2027-01-05、2027-01-06、2027-01-07、2027-01-08、2027-01-09、2027-01-10、2027-01-11、2027-01-12；其余日期待制作/验收后以 ready=true 写入。",
+  "source_note": "已验收并 ready 的日期：2027-01-01、2027-01-02、2027-01-03、2027-01-04、2027-01-05、2027-01-06、2027-01-07、2027-01-08、2027-01-09、2027-01-10、2027-01-11、2027-01-12、2027-01-13、2027-01-14；其余日期待制作/验收后以 ready=true 写入。",
   "delivery_policy": "DSH 每日 07:30 读取当日文件夹；ready=true 才投递；缺失时只报告缺失，不得伪造或用旧格式替代。",
   "days": {
     "2027-01-01": {
@@ -366,32 +366,62 @@
       "token": "01/13",
       "theme_zh": "冰川蓝冰",
       "theme_en": "Glacier Blue Ice",
-      "ready": false,
+      "ready": true,
       "dir": "2027-01-13",
-      "cover": null,
-      "full": null,
-      "full_2x": null,
-      "pages": [],
-      "content": "content/2027-01-13.json",
-      "credits": null,
-      "qa": null,
-      "ai_label": "01–04 为 Pexels 授权真实摄影（03 调色）；05 为原版 AI 生成页；06 文字/结构来自原版 AI 页、背景为授权真实摄影（调色）。03/06 背景为氛围图，不是荧光海现场。"
+      "cover": "2027-01-13/cover.png",
+      "full": "2027-01-13/full.png",
+      "full_2x": "2027-01-13/full@2x.png",
+      "pages": [
+        "2027-01-13/pages/01-cover.png",
+        "2027-01-13/pages/02-discovery.png",
+        "2027-01-13/pages/03-poem.png",
+        "2027-01-13/pages/04-color-collection.png",
+        "2027-01-13/pages/05-shared-wonders.png",
+        "2027-01-13/pages/06-brand-notes.png"
+      ],
+      "content": "2027-01-13/content.json",
+      "credits": "2027-01-13/credits.md",
+      "qa": "2027-01-13/qa.md",
+      "ai_label": "01 封面、02 大图、02 小图、03 诗页底图、04 材质、06 背景均为 AI 生成艺术视觉（seedream_5.5，非纪实）；本日无真实摄影；05 为原版 AI 页（仅改页眉日期）；06 文字/结构来自原版 AI 页、仅换背景。",
+      "pages_2x": [
+        "2027-01-13/pages-2x/01-cover@2x.png",
+        "2027-01-13/pages-2x/02-discovery@2x.png",
+        "2027-01-13/pages-2x/03-poem@2x.png",
+        "2027-01-13/pages-2x/04-color-collection@2x.png",
+        "2027-01-13/pages-2x/05-shared-wonders@2x.png",
+        "2027-01-13/pages-2x/06-brand-notes@2x.png"
+      ]
     },
     "2027-01-14": {
       "day": 14,
       "token": "01/14",
       "theme_zh": "冰泡湖",
       "theme_en": "Ice Bubbles Lake",
-      "ready": false,
+      "ready": true,
       "dir": "2027-01-14",
-      "cover": null,
-      "full": null,
-      "full_2x": null,
-      "pages": [],
-      "content": "content/2027-01-14.json",
-      "credits": null,
-      "qa": null,
-      "ai_label": "01–04 为 Pexels 授权真实摄影（03 调色）；05 为原版 AI 生成页；06 文字/结构来自原版 AI 页、背景为授权真实摄影（调色）。03/06 背景为氛围图，不是荧光海现场。"
+      "cover": "2027-01-14/cover.png",
+      "full": "2027-01-14/full.png",
+      "full_2x": "2027-01-14/full@2x.png",
+      "pages": [
+        "2027-01-14/pages/01-cover.png",
+        "2027-01-14/pages/02-discovery.png",
+        "2027-01-14/pages/03-poem.png",
+        "2027-01-14/pages/04-color-collection.png",
+        "2027-01-14/pages/05-shared-wonders.png",
+        "2027-01-14/pages/06-brand-notes.png"
+      ],
+      "content": "2027-01-14/content.json",
+      "credits": "2027-01-14/credits.md",
+      "qa": "2027-01-14/qa.md",
+      "ai_label": "01 封面、02 大图、02 小图、03 诗页底图、04 材质、06 背景均为 AI 生成艺术视觉（seedream_5.5，非纪实）；本日无真实摄影；05 为原版 AI 页（仅改页眉日期）；06 文字/结构来自原版 AI 页、仅换背景。",
+      "pages_2x": [
+        "2027-01-14/pages-2x/01-cover@2x.png",
+        "2027-01-14/pages-2x/02-discovery@2x.png",
+        "2027-01-14/pages-2x/03-poem@2x.png",
+        "2027-01-14/pages-2x/04-color-collection@2x.png",
+        "2027-01-14/pages-2x/05-shared-wonders@2x.png",
+        "2027-01-14/pages-2x/06-brand-notes@2x.png"
+      ]
     },
     "2027-01-15": {
       "day": 15,

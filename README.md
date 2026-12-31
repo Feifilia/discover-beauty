@@ -51,14 +51,14 @@ The January 2027 edition adds a **daily six-page visual letter**: one 1254×1254
 
 ![Discover Beauty · 2027-01-02 · 荧光海岸 · 六联页](visual-edition/daily/2027-01-02/full.png)
 
-- **Ready visuals (verified):** 2027-01-01 to 2027-01-12 — the complete first week plus five more days (12 of 31). See [`visual-edition/STATUS.json`](visual-edition/STATUS.json) and [`visual-edition/daily/manifest.json`](visual-edition/daily/manifest.json) for the authoritative list.
-- **In progress:** 2027-01-13 to 2027-01-31 are being produced and reviewed day by day. The 31 days of **content** are complete; the remaining **visuals** are not yet finished. Do not describe the full 31-day visual set as complete until `manifest.json` says `ready=true` for every day.
+- **Ready visuals (verified):** 2027-01-01 to 2027-01-14 — the complete first week plus seven more days (14 of 31). See [`visual-edition/STATUS.json`](visual-edition/STATUS.json) and [`visual-edition/daily/manifest.json`](visual-edition/daily/manifest.json) for the authoritative list.
+- **In progress:** 2027-01-15 to 2027-01-31 are being produced and reviewed day by day. The 31 days of **content** are complete; the remaining **visuals** are not yet finished. Do not describe the full 31-day visual set as complete until `manifest.json` says `ready=true` for every day.
 - **Delivery:** a DSH scheduled task (07:30 Asia/Shanghai, first run 2027-01-01 07:30) delivers each day from `visual-edition/daily/`. When a day's visuals are not ready, it sends a short text-only version from that day's content and says the visual edition will update automatically. It never substitutes old images or AI-redraws them.
 - **Updating after launch:** each run reads `manifest.json` and the day's files again. Adding or replacing a day needs only new files and a manifest update; no prompt change or re-activation is required. See [`visual-edition/UPDATE.md`](visual-edition/UPDATE.md).
 - **Default experience:** once v0.3.0 is installed and the host can read and display local images, the Skill prefers the 2027-01 visual edition for daily wonder requests; hosts without local image display fall back to the Morning Letter text experience. DSH is the host validated end to end for scheduled visual delivery.
 - **Upgrades are manual:** GitHub updates never overwrite an installed copy. Clone users run `git pull --ff-only`; ZIP/Skill users re-download or re-upload. The `--link` installer option makes `git pull` update linked files, but you still run the pull yourself. Details: [`UPGRADING.md`](UPGRADING.md).
 - **Install:** fastest is `cd visual-edition && ./install.sh ~/Documents/DiscoverBeauty`, which copies the files and writes a path-adjusted `dsh-task-prompt.txt`. Or copy `visual-edition/daily/` to your workspace as `discover-beauty-daily/` (and `production-kit/` as `discover-beauty-handoff-31days/`), adjust the prompt paths, and create the scheduled task. Step-by-step: [`visual-edition/INSTALL.md`](visual-edition/INSTALL.md).
-- **Status:** 12 of 31 days are ready (01-01 to 01-12); DSH delivery has passed three real delivery tests (visual 01-01, visual 01-03, text fallback for an unready day). Production of 01-13 onward continues in batches.
+- **Status:** 14 of 31 days are ready (01-01 to 01-14); DSH delivery has passed three real delivery tests (visual 01-01, visual 01-03, text fallback for an unready day). Production of 01-15 onward continues in batches.
 - **Install UX tested:** a copy install via `install.sh`, a `git clone` + `install.sh` install, and a fresh Skill's default "Give me today's little wonder." request all delivered the 2027-01 visual edition — not the old text letter. See [`visual-edition/daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md`](visual-edition/daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md).
 
 ## Install
@@ -123,7 +123,7 @@ discover-beauty/
 
 ## Status
 
-**v0.3.0 — 2027-01 Visual Edition, 12 of 31 visual days ready.** The Skill and starter library remain the base; the January 2027 visual edition adds ready daily visual sets (2027-01-01 to 2027-01-12 at this writing, growing day by day), complete 31-day content for the month, the visual system specification, credits and QA, and DSH delivery/update instructions. Visual production for 2027-01-13 to 2027-01-31 continues day by day. This is not yet a completed annual calendar, live alert service, or community platform.
+**v0.3.0 — 2027-01 Visual Edition, 14 of 31 visual days ready.** The Skill and starter library remain the base; the January 2027 visual edition adds ready daily visual sets (2027-01-01 to 2027-01-14 at this writing, growing day by day), complete 31-day content for the month, the visual system specification, credits and QA, and DSH delivery/update instructions. Visual production for 2027-01-15 to 2027-01-31 continues day by day. This is not yet a completed annual calendar, live alert service, or community platform.
 
 Two honest caveats for public/commercial use: (1) the current visual templates use macOS system fonts (Didot / Baskerville / Songti SC) — confirm font licensing or replace before commercial distribution; (2) some alternate real-photo assets in the production kit are CC BY-SA and were not used in the canonical DSH deliveries; the canonical ready-day assets and their per-image licences are listed in each day's `credits.md`.
 

@@ -6,11 +6,11 @@
 
 ## Overall result
 
-- **31 entries reviewed.**
+- **31 distinct entries reviewed.**
 - Direct, topic-specific sources have now replaced generic homepages for all 31 entries.
 - Several explanations were refined where the original wording blurred two related phenomena.
-- **Entry 24 substantially duplicates entry 17** and should be merged or replaced before the library is treated as 31 distinct wonders.
-- Viewing locations and seasonal windows are not equally well evidenced across all entries; avoid promising that a visitor can reliably see any phenomenon at a named place or time.
+- Former entry 24, “萤火虫海滩,” duplicated entry 17 and has been replaced by “马尾瀑布日落辉光（Horsetail Fall）,” a distinct optical event with National Park Service viewing guidance.
+- A separate [Viewing Conditions & Safety Audit](viewing-audit.md) now reviews region, season/window, practical visibility, and safety for all 31 entries. Viewing is conditional, not guaranteed.
 - This is a starter collection, not a validated 365-day calendar.
 
 ## Entry-by-entry audit
@@ -40,7 +40,7 @@
 | 21 | 海底冰指（Brinicle） | 已核对，证据强 | The Cryosphere 2024 peer-reviewed study supports cold brine descending beneath sea ice and freezing surrounding seawater into a tubular structure. [The Cryosphere](https://tc.copernicus.org/articles/18/2195/2024/) |
 | 22 | 同步萤火虫 | 已核对，机制需保留不确定性 | NPS confirms only a small number of species synchronize; the mechanism is not fully understood. [NPS](https://www.nps.gov/grsm/learn/nature/fireflies.htm) |
 | 23 | 帝王蝶迁徙 | 已核对，需区分东西种群 | FWS supports the eastern population's migration to Mexico and western population's overwintering on the California coast. [FWS](https://www.fws.gov/species/monarch-danaus-plexippus) |
-| 24 | 萤火虫海滩 | **待合并/替换** | The described mechanism overlaps with entry 17 (marine bioluminescence). It is not sufficiently distinct as a separate daily-library item without a specific local ecosystem case. |
+| 24 | 马尾瀑布日落辉光 | 已替换并核对 | Replaces the duplicate marine-bioluminescence entry. Yosemite NPS documents the seasonal event and visitor viewing guidance. [NPS](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm) |
 | 25 | 蘑菇生物发光 | 已核对，修正化学表述 | Peer-reviewed research identifies fungal luciferin 3-hydroxyhispidin. Avoid implying all fungi glow. [Research](https://pubmed.ncbi.nlm.nih.gov/26094784/) |
 | 26 | 仙女圈 | 已核对，保留科学争议 | Nature research confirms the circles and that their origin remains debated; do not present a single cause as settled. [Nature](https://www.nature.com/articles/s42003-020-01431-0) |
 | 27 | 卡塔通博闪电 | 已核对，修正名称与因果 | A 2025 study supports links between lightning activity, deep convection, and lake-water temperature. “猫眼风暴” is not a suitable name; use Catatumbo lightning. [2025 study](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JD044030) |
@@ -51,10 +51,15 @@
 
 ## Priority actions before calling the library publication-ready
 
-1. Merge or replace entry 24 so the rotation contains distinct phenomena.
+1. Continue checking year-specific access and conditions for dynamic events before giving travel advice.
 2. Add more precise regional/seasonal viewing evidence for entries where the library currently gives broad regions only.
 3. For dynamic phenomena (lava lakes, aurora, volcanic lightning, bioluminescent blooms), make the Skill verify current status before describing an event as happening now.
 4. Add a last-checked date when source pages are re-reviewed in future releases.
 5. Treat any location-specific viewing advice as conditional, and include safety notes for storms, volcanoes, glaciers, sea ice, and solar viewing.
 
-**Editorial conclusion:** The core science across the starter set is generally supportable, but the collection should be described as a source-linked starter library, not a fully peer-reviewed science database. The strongest immediate fixes are the 22° halo / sundog distinction, nacreous-cloud optics, Brocken spectre / glory distinction, volcanic-lightning charging mechanisms, the Catatumbo name, solar-eclipse safety, and the duplicate bioluminescence entry.
+**Editorial conclusion:** The core science and the practical viewing notes have received two separate editorial passes. The collection remains a source-linked starter library, not a fully peer-reviewed science database or a guarantee of sightings. The strongest immediate fixes are the 22° halo / sundog distinction, nacreous-cloud optics, Brocken spectre / glory distinction, volcanic-lightning charging mechanisms, the Catatumbo name, solar-eclipse safety, and the duplicate bioluminescence entry.
+
+
+## Viewing conditions and safety
+
+See the separate [Viewing Conditions & Safety Audit](viewing-audit.md) for the full 31-entry review, including seasonal windows, observation feasibility, and safety boundaries. It is an editorial review, not a live conditions forecast.

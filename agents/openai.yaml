@@ -1,0 +1,8 @@
+interface:
+  display_name: "Discover Beauty"
+  short_description: "A little wonder from nature and the cosmos, every day."
+  default_prompt: "Give me today's Discover Beauty Morning Letter."
+  brand_color: "#AAB9C5"
+
+policy:
+  allow_implicit_invocation: true

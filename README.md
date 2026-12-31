@@ -47,13 +47,9 @@ The current repository contains a 31-entry starter library and the first Day 001
 
 ## Install
 
-This repository follows the open Agent Skills folder format.
+New to Agent Skills? Start with the step-by-step [Installation Guide](INSTALLATION.md). It explains how to download the complete folder, install it in a compatible agent, and request your first Morning Letter.
 
-1. Download or clone this repository.
-2. Copy the skill folder into the skills directory supported by your agent.
-3. Ask the agent: **“Give me today's little wonder.”**
-
-The exact installation path differs by agent. See your agent's documentation for its supported skills directory and whether it supports scheduled tasks.
+This project follows the open Agent Skills folder format. The format is portable, but installation paths and feature support differ by host agent. Do not copy only `SKILL.md`: keep the supporting `references/` and `daily/` files with it.
 
 ### Important: a Skill is not a scheduler
 
@@ -70,7 +66,8 @@ discover-beauty/
 ├── README.md
 ├── CONTRIBUTING.md
 ├── references/
-│   └── morning-letter.md
+│   ├── morning-letter.md
+│   └── visual-identity.md
 ├── daily/
 │   └── 001-nacreous-clouds.md
 ├── references/
@@ -100,7 +97,7 @@ discover-beauty/
 
 ## Status
 
-**v0.2.1 — Morning Letter delivery experience.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, Morning Letter delivery specification, and Day 001 story are now in place. This is not yet a completed annual calendar, live alert service, or community platform.
+**v0.2.2 — First public install-ready release candidate.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, Morning Letter delivery specification, visual identity guide, installation guide, and Day 001 story are in place. This is not yet a completed annual calendar, live alert service, or community platform.
 
 ## Author
 

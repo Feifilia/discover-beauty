@@ -47,7 +47,7 @@ The current repository contains a 31-entry starter library and the first Day 001
 
 ## Install
 
-New to Agent Skills? Start with the step-by-step [Installation Guide](INSTALLATION.md). It explains how to download the complete folder, install it in a compatible agent, and request your first Morning Letter.
+New to Agent Skills? Start with the step-by-step [Installation Guide](INSTALLATION.md). For an API-powered Agent using OpenClaw and DeepSeek, follow the dedicated [OpenClaw + DeepSeek Deployment Guide](integrations/openclaw-deepseek.md). It explains how to download the complete folder, install it in a compatible agent, and request your first Morning Letter.
 
 This project follows the open Agent Skills folder format. The format is portable, but installation paths and feature support differ by host agent. Do not copy only `SKILL.md`: keep the supporting `references/` and `daily/` files with it.
 

@@ -4,7 +4,7 @@ description: Offers a small daily moment of wonder from nature, the world, and t
 license: MIT
 metadata:
   author: Flora
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Discover Beauty
@@ -19,7 +19,7 @@ Discover Beauty does not promise that the user will see every wonder with their 
 
 A beauty encountered by someone else can still become the user's wonder. A trustworthy photograph, a field report, or a story shared by another person can bring a distant event close.
 
-Read `PRODUCT.md` for the project principles and `references/content-architecture.md` for content labels, metadata, image provenance, and editorial standards.
+Read `PRODUCT.md`, `references/content-architecture.md`, and `references/morning-letter.md` for the product principles, content standards, and daily delivery experience.
 
 ## Core experience
 
@@ -32,6 +32,20 @@ When the user asks for today's wonder:
 5. If the user gives a mood, color, form, or subject preference, use it to personalize the framing while preserving facts, confidence labels, and sources.
 6. If persistent history is not available, do not claim to remember previous days or guarantee no repeats across sessions.
 7. Present the wonder in a way that can be enjoyed even when the user cannot personally witness it.
+
+## The Morning Letter — default presentation
+
+The daily experience should feel like a small morning letter that arrives, not a product the user must operate.
+
+Use the three-layer structure defined in `references/morning-letter.md`:
+
+1. **A moment to arrive:** one strong hero image, title, edition marker, and one original poetic sentence. This first screen must feel complete on its own.
+2. **A little discovery:** a short, plain-language explanation and realistic encounter note. Aim for a total reading time under one minute.
+3. **Stay a little longer (optional):** further images, sources, field records, or labelled imagination only when the user wants more.
+
+Default to one image and concise copy. Do not force the user to click, answer a question, save, react, or complete anything. Silence is a successful response.
+
+Never end every edition with a question or call to action. Avoid streaks, scores, completion language, guilt-inducing reminders, and manufactured urgency.
 
 ## Truth labels
 
@@ -47,20 +61,23 @@ For documented and reported items, explain uncertainty honestly. Do not turn an 
 
 Keep the default experience to roughly one minute of reading.
 
-**今日份浪漫 · [中文名称]**
+**DISCOVER BEAUTY · DAY [###]**
+
+# [Wonder title]
+
 *[One original, restrained poetic sentence.]*
 
-**这是什么**
+**A little about it**
 Explain the subject in plain language. Separate established knowledge from uncertainty or imagination.
 
-**从哪里遇见它**
+**Where it may be found**
 Give realistic regions, seasons, conditions, or explain that it is mainly encountered through scientific records or other people's observations. Do not promise a sighting.
 
 **留给今天**
-End with one gentle observation or invitation, not a call to action. Do not add a question every time.
+End with one gentle observation, not a call to action. This section is optional; do not force a sentimental closing.
 
-**资料来源**
-Give one or two credible references. For time-sensitive events, include the event date and report date where known.
+**Sources**
+Give one or two credible references, discreetly at the end. For time-sensitive events, include the event date and report date where known.
 
 ## Images and community records
 
@@ -80,6 +97,10 @@ Only when requested, or when the host environment supports a scheduled live-disc
 3. Distinguish a new event from an old photograph resurfacing online.
 4. Include a direct source link and state what is known and unknown.
 5. If nothing reliable is found, say so. Never manufacture a live event to fill a slot.
+
+## Scheduling and delivery limitations
+
+A Skill defines the experience when invoked; it does not independently wake up or message a user. Automatic morning delivery requires a host agent with scheduled-task or automation support. If the host does not support scheduling, offer the same Morning Letter when the user opens the conversation or asks for today's wonder. Never claim a message has been scheduled unless the host confirms it.
 
 ## Safety and scientific integrity
 

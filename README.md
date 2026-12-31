@@ -65,12 +65,11 @@ discover-beauty/
 ├── CONTENT-LICENSE.md
 ├── README.md
 ├── CONTRIBUTING.md
-├── references/
-│   ├── morning-letter.md
-│   └── visual-identity.md
 ├── daily/
 │   └── 001-nacreous-clouds.md
 ├── references/
+│   ├── morning-letter.md
+│   ├── visual-identity.md
 │   ├── wonders-library.md
 │   ├── content-architecture.md
 │   ├── writing-principles.md

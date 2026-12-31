@@ -16,16 +16,20 @@ git clone https://github.com/Feifilia/discover-beauty.git
 
 ## 2. Install in ChatGPT, Claude, or Codex
 
-### ChatGPT Skills (eligible workspaces)
+### ChatGPT desktop (standalone Skills)
 
-ChatGPT Skills are available to eligible Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and product availability. In ChatGPT on the web, open **Plugins → Skills → Add → Upload from your computer**. If your account has access:
+Standalone Skills are available in the ChatGPT desktop app for eligible users, subject to product rollout and workspace settings.
 
 1. Download the repository ZIP and unzip it.
-2. Compress the `discover-beauty` folder itself as a ZIP. Keep `SKILL.md` at the root of that folder, together with `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/`. Do not include `.git/`.
-3. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**, then select that ZIP.
-4. Wait for ChatGPT's safety scan. If the Skill is approved, confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
+2. ZIP the complete `discover-beauty/` folder so the archive contains the folder at its top level. Keep `SKILL.md`, `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/` together. Exclude repository-only files such as `.git/`.
+3. In the ChatGPT desktop app, open **Skills** in the sidebar and use the upload/add flow to upload the ZIP.
+4. Wait for the safety scan and approval. Enable Discover Beauty, then ask: `Give me today's little wonder.`
 
-If you do not see Skills, check your account eligibility and workspace settings; the absence of the entry is not an installation error. ChatGPT's standalone Skills are not currently available to every personal Free, Go, Plus, or Pro account. Wider public distribution through ChatGPT and Codex requires a separately packaged Plugin and review; this GitHub repository alone is not a public Plugin listing.
+Standalone Skills are not available in every personal account or workspace. If you do not see Skills, check your account eligibility and workspace settings.
+
+### ChatGPT web and mobile
+
+A GitHub repository or standalone Skill ZIP does not by itself install a Skill into ChatGPT web/mobile. To distribute the experience across ChatGPT web, desktop, mobile, and Codex, package it as a **Plugin** and submit it through the applicable review and publishing process. Public publishing of skills-only plugins is currently limited to selected publishers. See the [OpenAI plugin architecture guide](https://developers.openai.com/plugins/concepts/plugins).
 
 ### Claude (web)
 

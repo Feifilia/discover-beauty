@@ -16,24 +16,25 @@ git clone https://github.com/Feifilia/discover-beauty.git
 
 ## 2. Install in ChatGPT, Claude, or Codex
 
-### ChatGPT desktop / Skills-enabled ChatGPT
+### ChatGPT Skills
 
-ChatGPT Skills are available to eligible Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and product availability. In the ChatGPT desktop app, open Plugins → Skills → Add → Upload from your computer. If your account has access:
+
+ChatGPT Skills are currently available to eligible Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and product availability. In ChatGPT, open Plugins → Skills → Add → Upload from your computer. If your account has access:
 
 1. Download the repository ZIP and unzip it.
 2. Compress the `discover-beauty` folder itself as a ZIP. Keep `SKILL.md` at the root of that folder, together with `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/`. Do not include `.git/`.
 3. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**, then select that ZIP.
 4. Wait for ChatGPT's safety scan. If the Skill is approved, confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
 
-If you do not see Skills, check your account eligibility and workspace settings; the absence of the entry is not an installation error. A GitHub repository link alone does not install a Skill into ChatGPT web/mobile. Wider ChatGPT web/mobile distribution requires a separately packaged and reviewed Plugin.
+If you do not see Skills, check your account eligibility and workspace settings; the absence of the entry is not an installation error. ChatGPT's standalone Skills are not currently available to every personal Free, Go, Plus, or Pro account. Wider public distribution through ChatGPT and Codex requires a separately packaged Plugin and review; this GitHub repository alone is not a public Plugin listing.
 
-### Claude.ai (web)
+### Claude (web)
 
-Custom Skills can be uploaded on supported Claude plans when code execution is enabled:
+Custom Skills can be uploaded on supported Claude plans when code execution and file creation are enabled:
 
 1. Download and unzip the repository.
 2. ZIP the complete `discover-beauty/` folder so the ZIP contains that folder at its top level (not just loose files).
-3. In Claude, open **Plugins** (or **Customize → Skills**, depending on the interface), choose **Add → Upload plugin / Upload a skill**, and select the ZIP.
+3. In Claude, open **Plugins** (or **Customize → Skills**, depending on the interface), choose **Add → Upload plugin / Upload a skill**, and select the ZIP. Claude's current documentation lists Free, Pro, Max, Ultra, Team, and Enterprise plans, subject to feature availability and organization settings.
 4. Enable Discover Beauty in your Skills list and test it with `Give me today's little wonder.`
 
 ### Codex and Claude Code (local)

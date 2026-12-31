@@ -2,7 +2,7 @@
 
 **Release target:** 2027-01-01  
 **Tag:** v1.0.0  
-**Status:** Draft — publish only after install smoke tests pass.
+**Status:** Draft — GitHub structure/link CI has passed on preceding commits; real host installation tests remain outstanding. Publish only after the manual release gate is satisfied.
 
 ## What this release delivers
 
@@ -26,10 +26,12 @@ Discover Beauty is an open Agent Skill that offers one small moment of wonder fr
 ## Before publishing
 
 - [ ] Run python3 scripts/validate_skill.py successfully.
-- [ ] Install in Codex and confirm `discover-beauty` is discoverable.
-- [ ] Install in Claude Code and confirm `/discover-beauty` is discoverable.
-- [ ] Upload the ZIP to Claude web and ChatGPT Skills where eligible, and confirm each platform's scan/approval completes.
-- [ ] Trigger the first-wonder prompt and confirm the Morning Letter format.
+- [ ] Complete the platform-by-platform checks in [TESTING.md](TESTING.md); mark only hosts actually tested as supported.
+- [ ] Confirm the skill is discoverable in Codex.
+- [ ] Confirm `/discover-beauty` is discoverable in Claude Code.
+- [ ] Upload and pass review in Claude web and ChatGPT desktop Skills where eligible.
+- [ ] Trigger both acceptance prompts on every platform claimed as tested.
+- [ ] Confirm the bundled references are accessible on each claimed platform.
 - [ ] Confirm supporting reference files are accessible to the agent.
 - [ ] Confirm repository and file-level licenses are accurate.
 - [ ] Review image rights and all external source links.

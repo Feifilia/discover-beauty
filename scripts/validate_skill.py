@@ -52,6 +52,10 @@ for md in ROOT.rglob("*.md"):
         target = target.strip().split("#", 1)[0]
         if not target or re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", target) or target.startswith("#"):
             continue
+        # Installed-prompt examples use absolute host paths (e.g. /Users/...);
+        # they refer to a user's installed copy, not to files inside the repo.
+        if target.startswith("/") or target.startswith("~"):
+            continue
         # Prompt templates contain example paths such as YYYY-MM-DD/cover.png;
         # these are placeholders for the installed copy, not repository links.
         if "YYYY-MM-DD" in target:

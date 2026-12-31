@@ -14,22 +14,31 @@ You can also clone the repository:
 git clone https://github.com/Feifilia/discover-beauty.git
 ```
 
-## 2. Install in ChatGPT or a compatible agent
+## 2. Install in ChatGPT, Claude, or Codex
 
 ### ChatGPT desktop / Skills-enabled ChatGPT
 
-ChatGPT standalone Skills are currently available only to eligible Business, Enterprise, Healthcare, and Edu accounts, subject to workspace settings. The upload flow is documented by OpenAI. If your account has access:
+ChatGPT Skills are available to eligible Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and product availability. In the ChatGPT desktop app, open Plugins → Skills → Add → Upload from your computer. If your account has access:
 
 1. Download the repository ZIP and unzip it.
 2. Compress the `discover-beauty` folder itself as a ZIP. Keep `SKILL.md` at the root of that folder, together with `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/`. Do not include `.git/`.
 3. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**, then select that ZIP.
 4. Wait for ChatGPT's safety scan. If the Skill is approved, confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
 
-If you use a Free, Go, Plus, or Pro personal account and do not see Skills, this is an availability limitation, not an installation error. ChatGPT web/mobile access for broader audiences requires distributing the Skill through a compatible Plugin; this GitHub repository alone is not a Plugin listing or a ChatGPT web/mobile install button.
+If you do not see Skills, check your account eligibility and workspace settings; the absence of the entry is not an installation error. A GitHub repository link alone does not install a Skill into ChatGPT web/mobile. Wider ChatGPT web/mobile distribution requires a separately packaged and reviewed Plugin.
 
-### Codex / Claude Code / other compatible agents
+### Claude.ai (web)
 
-The Agent Skills standard does not mandate one universal installation path. Follow the current documentation for your agent.
+Custom Skills can be uploaded on supported Claude plans when code execution is enabled:
+
+1. Download and unzip the repository.
+2. ZIP the complete `discover-beauty/` folder so the ZIP contains that folder at its top level (not just loose files).
+3. In Claude, open **Plugins** (or **Customize → Skills**, depending on the interface), choose **Add → Upload plugin / Upload a skill**, and select the ZIP.
+4. Enable Discover Beauty in your Skills list and test it with `Give me today's little wonder.`
+
+### Codex and Claude Code (local)
+
+Clone the repository, then copy the complete `discover-beauty` folder into the relevant user-level or project-level directory:
 
 Common locations include:
 
@@ -39,7 +48,17 @@ Common locations include:
 | Codex | `~/.agents/skills/discover-beauty/` for personal use, or `.agents/skills/discover-beauty/` inside a project |
 | Other Agent Skills-compatible clients | Use that client's documented skills directory or import flow |
 
-For Codex, clone the repository and copy the complete folder into `~/.agents/skills/`. For Claude Code, use `~/.claude/skills/`. In both cases, keep the full folder and refresh/restart the client if needed.
+```bash
+# Codex — personal installation
+mkdir -p ~/.agents/skills
+cp -R discover-beauty ~/.agents/skills/
+
+# Claude Code — personal installation
+mkdir -p ~/.claude/skills
+cp -R discover-beauty ~/.claude/skills/
+```
+
+For project-only installation, use `.agents/skills/discover-beauty/` (Codex) or `.claude/skills/discover-beauty/` (Claude Code) inside the project repository. Keep the full folder. Codex detects changes automatically; restart if it does not appear. In Claude Code, run `/skills` or `/reload-skills` to check discovery.
 
 After installation, restart or refresh the agent session if the client requires it.
 

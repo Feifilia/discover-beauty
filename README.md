@@ -59,6 +59,7 @@ The January 2027 edition adds a **daily six-page visual letter**: one 1254×1254
 - **Upgrades are manual:** GitHub updates never overwrite an installed copy. Clone users run `git pull --ff-only`; ZIP/Skill users re-download or re-upload. The `--link` installer option makes `git pull` update linked files, but you still run the pull yourself. Details: [`UPGRADING.md`](UPGRADING.md).
 - **Install:** fastest is `cd visual-edition && ./install.sh ~/Documents/DiscoverBeauty`, which copies the files and writes a path-adjusted `dsh-task-prompt.txt`. Or copy `visual-edition/daily/` to your workspace as `discover-beauty-daily/` (and `production-kit/` as `discover-beauty-handoff-31days/`), adjust the prompt paths, and create the scheduled task. Step-by-step: [`visual-edition/INSTALL.md`](visual-edition/INSTALL.md).
 - **Status:** 12 of 31 days are ready (01-01 to 01-12); DSH delivery has passed three real delivery tests (visual 01-01, visual 01-03, text fallback for an unready day). Production of 01-13 onward continues in batches.
+- **Install UX tested:** a copy install via `install.sh`, a `git clone` + `install.sh` install, and a fresh Skill's default "Give me today's little wonder." request all delivered the 2027-01 visual edition — not the old text letter. See [`visual-edition/daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md`](visual-edition/daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md).
 
 ## Install
 

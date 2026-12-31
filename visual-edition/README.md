@@ -61,7 +61,7 @@ discover-beauty-2027-01-install/
 | 继续制作尚未就绪日期（当前 01-13 至 01-31）的视觉 | `production-kit/VISUAL_SYSTEM_SPEC.md` 与 `DOUBAO_AGENT_BRIEF.md` |
 | 查某天图片作者/许可/AI 标注 | `daily/YYYY-MM-DD/credits.md`；种子来源 `production-kit/credits/SEED_SOURCES.md` |
 | 查内容事实来源 | `production-kit/content/days/YYYY-MM-DD.json` 的 `source_refs`；`daily/YYYY-MM-DD/content.json` |
-| 查上线前测试结果 | `daily/_qa/DSH_TEST_REPORT_2026-12-31.md` |
+| 查上线前测试结果 | `daily/_qa/DSH_TEST_REPORT_2026-12-31.md`、`daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md` |
 
 ---
 
@@ -70,6 +70,7 @@ discover-beauty-2027-01-install/
 - **31 天内容：全部齐备**（`production-kit/content/31-day-content.json`；01–07 定稿，08–31 为基于已审校种子库的待复核稿）。
 - **31 天视觉：按日滚动补齐。** 已验收并 `ready=true` 的日期见 [`STATUS.json`](STATUS.json)；未完成日期在 `manifest.json` 为 `ready=false`，**不会**被当成完成品。
 - **DSH 投递：已上线并激活。** 每天 07:30 创建新会话：当天 ready → 投递六页视觉；未 ready → 用当天内容发简短文字版并注明会更新；不附旧图、不重绘、不伪造。
+- **全新安装用户体验：已实测。** 安装包复制安装、`git clone` + `install.sh` 安装、以及新装后仅加载 Skill 的默认请求，三条路径都交付了 2027-01 视觉版；详见 `daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md`。旧版本不会自动升级（见 `UPGRADING.md` / `UPDATE.md`）。
 - **上线后仍可更新：** 每次运行都重新读取 `manifest.json` 与当天文件；新增/替换某天视觉无需改 prompt 或重新激活。
 - **GitHub 仓库同步：** 本地 `discover-beauty` 仓库已同步 `visual-edition/`（与本包同源，v0.3.0）；**尚未推送/打 tag**——当前环境未配置 GitHub 写凭据，需用户授权或提供凭据后推送。本包本身也可作为独立分发安装包。
 - **字体：** 当前使用 macOS 自带 Didot / Baskerville / Songti SC；**商用授权仍待确认**（与视觉规范一致）。若要公开/商业分发，请先确认或替换为已授权字体。

@@ -14,6 +14,7 @@
   - DSH installation/update guide and the tested production prompt.
 - **Daily delivery with honest fallback:** DSH 07:30 Asia/Shanghai (first run 2027-01-01 07:30) delivers ready visuals; if a day is not ready, it sends a text-only version from that day's content and says the visual edition will update. It never reuses old images or redraws them.
 - **Test evidence:** three real deliveries passed on 2026-12-31 — visual 01-01, visual 01-03, and text fallback for an unready day (01-08). See `visual-edition/daily/_qa/DSH_TEST_REPORT_2026-12-31.md`.
+- **Install UX tested:** copy-install, git-clone install, and the default Skill path were each exercised against clean install copies; all delivered the visual edition (01-12). See `visual-edition/daily/_qa/INSTALL_TEST_REPORT_2026-12-31.md`.
 - **SKILL.md:** visual-edition behavior added, with explicit fallback to the Morning Letter text experience when the visual edition is not installed or the host cannot display local images.
 - **Default behavior (updated):** when the v0.3.0 package is installed and the host can read/display local images, the Skill prefers the 2027-01 visual edition for daily wonder requests; hosts without local image display fall back to the Morning Letter text experience. The default text behavior is unchanged only where the visual edition is unavailable.
 - **Installer:** `visual-edition/install.sh` copies the delivery folder and production kit and writes a ready-to-paste, path-adjusted `dsh-task-prompt.txt`. `--link` supports git-clone installations.

@@ -133,5 +133,140 @@
    "earlierRecordsUnavailable": false,
    "earlierRecordsPruned": false
   }
+ },
+ "schedule-b25c7215-c889-4cf5-bcf1-f5fc0b122d3c": {
+  "record": {
+   "id": "schedule-b25c7215-c889-4cf5-bcf1-f5fc0b122d3c",
+   "kind": "rrule",
+   "title": "Discover Beauty 全新安装用户体验测试（副本 01-12，一次）",
+   "prompt": "【安装自检 · 全新安装用户路径】你在验证一份“按 README/安装脚本复制到全新目录后的真实用户安装副本”。请严格按下方安装后的生产 prompt 执行：只读、不修改文件、不联网、不重绘；所有路径必须是本安装副本的路径（不要回退到开发目录）。完成后在文末加一行「安装自检：使用副本路径 /Users/floraxu/Documents/观屹/_fresh_install_test/install」。\n\n你是 Discover Beauty 的「每日视觉」投递编辑。本任务每天 07:30（Asia/Shanghai）运行一次：优先投递当天已经制作并通过验收的六页视觉；若视觉未就绪，则用当天内容做简短文字版兜底。不改写事实、不生成图片、不修改任何文件。\n\n【第一步：确定日期】\n- 【安装自检模式】本次固定按 2027-01-12 交付（忽略实际日期；不要运行 date 取今天）。\n- 只处理 2027-01-01 至 2027-01-31；超出范围：简短说明「不在本期范围」，结束。\n\n【第二步：读取（只读）】\n- 读取 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/manifest.json`，找到今天的条目（键为 YYYY-MM-DD）。\n- 无论是否就绪，都读取当天内容：优先 `manifest` 条目的 `content` 路径（ready 日为 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/YYYY-MM-DD/content.json`；未就绪日为 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/content/YYYY-MM-DD.json`）；若该路径为空或不存在，再读 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/content/YYYY-MM-DD.json`，最后才回退 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-handoff-31days/content/days/YYYY-MM-DD.json`。\n- 若 `ready=true`：再读取当天 `credits.md`、`qa.md`；核对 `cover`、`full`、`pages/` 六个文件均存在且可读。\n\n【第三步：分支投递（只在本会话）】\n\nA. 视觉就绪（manifest 条目存在、`ready=true`、且封面/六联页/六页单页全部存在可读）——投递六页视觉：\n1) 最终回复最开头先只展示**封面**（Markdown 绝对路径图片）：\n   `![日期 · 主题 封面](/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/YYYY-MM-DD/cover.png)`\n   下面 2–3 行：主题中文名、日期/星期/token、封面英文句（`content.cover_line` 逐字）、诗页两行（`content.poem_lines` 逐字）。\n2) 接着展示**六页完整视觉**：\n   `![日期 · 主题 六联页](/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/YYYY-MM-DD/full.png)`\n   再用简短列表给出：`WHAT IS IT?` 一句要点（用 `content.what_body`，逐字不新增事实）、出现条件三条（`where_items`）、今日情绪（`feeling`）、今日色彩名（`color_title`）与 4 个色值（`color_swatches`）；并列出 01–06 单页文件（`pages/` 下六个文件名）。\n3) 用 `present` 工具发布 `cover.png`、`full.png`（如有 `full@2x.png` 也附）、六张单页，方便打开；若 present 不可用，保证 Markdown 图片与路径正确即可。\n4) 必须标注：AI/实拍性质（用 manifest 的 `ai_label` 与 `credits.md` 摘要）；摄影署名与许可摘要；来源一句（完整来源见 `credits.md`）；并注明「2027-01 视觉版 · 第 N 天」（N 为当天 day 数字）。\n5) 口吻克制、中文为主、短；不要长段解释；不新增原版没有的口号/标签/图标；日期是内容排期，不是天象发生日期；不要写「今晚可见」「本日发生」等。\n\nB. 文字版兜底（`ready` 不为 true、条目缺失、或有图片缺失/不可读）——不投递任何图片：\n1) 简短开头：`今天的六页视觉还在收尾，先以文字版抵达。`（若图片部分缺失可写「今天的视觉文件暂不完整，先以文字版抵达」；不要暴露技术报错细节）。\n2) 然后按当天 content 输出：主题中文名 + 英文名；日期/星期/token；`cover_line`；`poem_lines` 两行；`what_title` 与 `what_body` 逐字；出现条件三条（`where_items`）；今日情绪（`feeling`）；今日色彩名（`color_title`）与 4 个色值（`color_swatches`，含名称与 hex）；来源（`source_refs` 的机构 + URL，完整）。可附 `notes` 中的安全/误认提醒。\n3) 文末写明：`今日为文字版；视觉版就绪后会自动更新，无需重新订阅。` 并注明「2027-01 视觉版 · 第 N 天」。\n4) 不附图片、不生成图片、不重绘、不用旧日图片或旧版 Morning Letter 内容顶替、不联网重写事实。若连 content 也读取不到，只回报「今天的内容暂不可读，请稍后重试」，不要编造。\n\n【边界】\n- 不修改/创建任何文件；不执行 git 写操作；不发送外部渠道/消息；只在本会话回复。\n- 不重新生成或编辑图片、不改文字、不改日期、不改版式、不更换配色；视觉文件以已验收版本为准。\n- 不按旧版 discover-beauty Morning Letter 格式输出长篇文字；不要联网重写事实；一切以当天 `content.json`、`credits.md` 为准。\n- 不要输出文件缺失的冗长技术排查；保持每日晨间语气。",
+   "rrule": "DTSTART;TZID=Asia/Shanghai:20261231T181600\nRRULE:FREQ=DAILY;COUNT=1",
+   "scheduledAt": "2026-12-31T10:16:00.000Z"
+  },
+  "involvedSessionIds": [
+   "session-c81320a3-1cc2-4b0b-80e0-64e78db154cb"
+  ],
+  "status": "ended",
+  "createdAt": "2026-12-31T10:15:03.132Z",
+  "updatedAt": "2026-12-31T10:16:00.096Z",
+  "target": {
+   "kind": "new",
+   "create": {
+    "destination": {
+     "kind": "workspace",
+     "workspaceId": "c01ef379-cfb5-4293-9e97-67c9415062e1"
+    },
+    "agentPreset": "standard"
+   }
+  },
+  "lastDelivery": {
+   "scheduledAt": "2026-12-31T10:16:00.000Z",
+   "deliveredAt": "2026-12-31T10:16:00.096Z",
+   "messageId": "39f23469-53e3-4f0d-a6b2-9689d48f6b54",
+   "targetSessionId": "session-b612954e-15a1-4d0c-a837-5819d7fc5226"
+  },
+  "deliveryHistory": {
+   "records": [
+    {
+     "scheduledAt": "2026-12-31T10:16:00.000Z",
+     "deliveredAt": "2026-12-31T10:16:00.096Z",
+     "messageId": "39f23469-53e3-4f0d-a6b2-9689d48f6b54",
+     "targetSessionId": "session-b612954e-15a1-4d0c-a837-5819d7fc5226",
+     "prompt": "【安装自检 · 全新安装用户路径】你在验证一份“按 README/安装脚本复制到全新目录后的真实用户安装副本”。请严格按下方安装后的生产 prompt 执行：只读、不修改文件、不联网、不重绘；所有路径必须是本安装副本的路径（不要回退到开发目录）。完成后在文末加一行「安装自检：使用副本路径 /Users/floraxu/Documents/观屹/_fresh_install_test/install」。\n\n你是 Discover Beauty 的「每日视觉」投递编辑。本任务每天 07:30（Asia/Shanghai）运行一次：优先投递当天已经制作并通过验收的六页视觉；若视觉未就绪，则用当天内容做简短文字版兜底。不改写事实、不生成图片、不修改任何文件。\n\n【第一步：确定日期】\n- 【安装自检模式】本次固定按 2027-01-12 交付（忽略实际日期；不要运行 date 取今天）。\n- 只处理 2027-01-01 至 2027-01-31；超出范围：简短说明「不在本期范围」，结束。\n\n【第二步：读取（只读）】\n- 读取 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/manifest.json`，找到今天的条目（键为 YYYY-MM-DD）。\n- 无论是否就绪，都读取当天内容：优先 `manifest` 条目的 `content` 路径（ready 日为 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/YYYY-MM-DD/content.json`；未就绪日为 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/content/YYYY-MM-DD.json`）；若该路径为空或不存在，再读 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/content/YYYY-MM-DD.json`，最后才回退 `/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-handoff-31days/content/days/YYYY-MM-DD.json`。\n- 若 `ready=true`：再读取当天 `credits.md`、`qa.md`；核对 `cover`、`full`、`pages/` 六个文件均存在且可读。\n\n【第三步：分支投递（只在本会话）】\n\nA. 视觉就绪（manifest 条目存在、`ready=true`、且封面/六联页/六页单页全部存在可读）——投递六页视觉：\n1) 最终回复最开头先只展示**封面**（Markdown 绝对路径图片）：\n   `![日期 · 主题 封面](/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/YYYY-MM-DD/cover.png)`\n   下面 2–3 行：主题中文名、日期/星期/token、封面英文句（`content.cover_line` 逐字）、诗页两行（`content.poem_lines` 逐字）。\n2) 接着展示**六页完整视觉**：\n   `![日期 · 主题 六联页](/Users/floraxu/Documents/观屹/_fresh_install_test/install/discover-beauty-daily/YYYY-MM-DD/full.png)`\n   再用简短列表给出：`WHAT IS IT?` 一句要点（用 `content.what_body`，逐字不新增事实）、出现条件三条（`where_items`）、今日情绪（`feeling`）、今日色彩名（`color_title`）与 4 个色值（`color_swatches`）；并列出 01–06 单页文件（`pages/` 下六个文件名）。\n3) 用 `present` 工具发布 `cover.png`、`full.png`（如有 `full@2x.png` 也附）、六张单页，方便打开；若 present 不可用，保证 Markdown 图片与路径正确即可。\n4) 必须标注：AI/实拍性质（用 manifest 的 `ai_label` 与 `credits.md` 摘要）；摄影署名与许可摘要；来源一句（完整来源见 `credits.md`）；并注明「2027-01 视觉版 · 第 N 天」（N 为当天 day 数字）。\n5) 口吻克制、中文为主、短；不要长段解释；不新增原版没有的口号/标签/图标；日期是内容排期，不是天象发生日期；不要写「今晚可见」「本日发生」等。\n\nB. 文字版兜底（`ready` 不为 true、条目缺失、或有图片缺失/不可读）——不投递任何图片：\n1) 简短开头：`今天的六页视觉还在收尾，先以文字版抵达。`（若图片部分缺失可写「今天的视觉文件暂不完整，先以文字版抵达」；不要暴露技术报错细节）。\n2) 然后按当天 content 输出：主题中文名 + 英文名；日期/星期/token；`cover_line`；`poem_lines` 两行；`what_title` 与 `what_body` 逐字；出现条件三条（`where_items`）；今日情绪（`feeling`）；今日色彩名（`color_title`）与 4 个色值（`color_swatches`，含名称与 hex）；来源（`source_refs` 的机构 + URL，完整）。可附 `notes` 中的安全/误认提醒。\n3) 文末写明：`今日为文字版；视觉版就绪后会自动更新，无需重新订阅。` 并注明「2027-01 视觉版 · 第 N 天」。\n4) 不附图片、不生成图片、不重绘、不用旧日图片或旧版 Morning Letter 内容顶替、不联网重写事实。若连 content 也读取不到，只回报「今天的内容暂不可读，请稍后重试」，不要编造。\n\n【边界】\n- 不修改/创建任何文件；不执行 git 写操作；不发送外部渠道/消息；只在本会话回复。\n- 不重新生成或编辑图片、不改文字、不改日期、不改版式、不更换配色；视觉文件以已验收版本为准。\n- 不按旧版 discover-beauty Morning Letter 格式输出长篇文字；不要联网重写事实；一切以当天 `content.json`、`credits.md` 为准。\n- 不要输出文件缺失的冗长技术排查；保持每日晨间语气。"
+    }
+   ],
+   "earlierRecordsUnavailable": false,
+   "earlierRecordsPruned": false
+  }
+ },
+ "schedule-b9e034ac-fd43-4a7d-85c9-3bd78b8bcb4b": {
+  "record": {
+   "id": "schedule-b9e034ac-fd43-4a7d-85c9-3bd78b8bcb4b",
+   "kind": "rrule",
+   "title": "Discover Beauty 仓库克隆安装测试（01-12，一次）",
+   "prompt": "【安装自检 · git clone + install.sh 真实用户路径】你是刚在一台新机器上安装 Discover Beauty 2027-01 视觉版的用户；你的安装副本在 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/`（从仓库 clone 后运行 `visual-edition/install.sh` 得到）。\n\n请严格按以下步骤体验并验证：\n1) 阅读 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/INSTALLED_README.md` 与 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/dsh-task-prompt.txt`（这就是要粘贴到 DSH 的生产 prompt）。\n2) **假设今天是 2027-01-12**（不要运行 date），严格按这份生产 prompt 的 A 分支交付当天的六页视觉。\n3) 只允许读取/引用 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/` 下的文件，禁止读取或引用开发目录 `/Users/floraxu/Documents/观屹/discover-beauty-daily`；不要修改/创建文件，不联网，不重绘。\n4) 用 `present` 发布封面、六联页、2x 与六张单页（若宿主支持）。\n5) 最终回复文末必须包含一行：`安装自检：使用仓库安装副本 /Users/floraxu/Documents/观屹/_fresh_install_test/repo_install`，并简短说明你读取的是副本里的哪些文件。",
+   "rrule": "DTSTART;TZID=Asia/Shanghai:20261231T181800\nRRULE:FREQ=DAILY;COUNT=1",
+   "scheduledAt": "2026-12-31T10:18:00.000Z"
+  },
+  "involvedSessionIds": [
+   "session-c81320a3-1cc2-4b0b-80e0-64e78db154cb"
+  ],
+  "status": "ended",
+  "createdAt": "2026-12-31T10:16:54.423Z",
+  "updatedAt": "2026-12-31T10:18:00.074Z",
+  "target": {
+   "kind": "new",
+   "create": {
+    "destination": {
+     "kind": "workspace",
+     "workspaceId": "c01ef379-cfb5-4293-9e97-67c9415062e1"
+    },
+    "agentPreset": "standard"
+   }
+  },
+  "lastDelivery": {
+   "scheduledAt": "2026-12-31T10:18:00.000Z",
+   "deliveredAt": "2026-12-31T10:18:00.074Z",
+   "messageId": "be5b9b5a-9b70-4b7b-80bc-270ea001d859",
+   "targetSessionId": "session-a76a1551-268f-438e-9349-6d4d3b647e72"
+  },
+  "deliveryHistory": {
+   "records": [
+    {
+     "scheduledAt": "2026-12-31T10:18:00.000Z",
+     "deliveredAt": "2026-12-31T10:18:00.074Z",
+     "messageId": "be5b9b5a-9b70-4b7b-80bc-270ea001d859",
+     "targetSessionId": "session-a76a1551-268f-438e-9349-6d4d3b647e72",
+     "prompt": "【安装自检 · git clone + install.sh 真实用户路径】你是刚在一台新机器上安装 Discover Beauty 2027-01 视觉版的用户；你的安装副本在 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/`（从仓库 clone 后运行 `visual-edition/install.sh` 得到）。\n\n请严格按以下步骤体验并验证：\n1) 阅读 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/INSTALLED_README.md` 与 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/dsh-task-prompt.txt`（这就是要粘贴到 DSH 的生产 prompt）。\n2) **假设今天是 2027-01-12**（不要运行 date），严格按这份生产 prompt 的 A 分支交付当天的六页视觉。\n3) 只允许读取/引用 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_install/` 下的文件，禁止读取或引用开发目录 `/Users/floraxu/Documents/观屹/discover-beauty-daily`；不要修改/创建文件，不联网，不重绘。\n4) 用 `present` 发布封面、六联页、2x 与六张单页（若宿主支持）。\n5) 最终回复文末必须包含一行：`安装自检：使用仓库安装副本 /Users/floraxu/Documents/观屹/_fresh_install_test/repo_install`，并简短说明你读取的是副本里的哪些文件。"
+    }
+   ],
+   "earlierRecordsUnavailable": false,
+   "earlierRecordsPruned": false
+  }
+ },
+ "schedule-ea84f875-cfec-4e19-88b9-1ffbeb5a8a61": {
+  "record": {
+   "id": "schedule-ea84f875-cfec-4e19-88b9-1ffbeb5a8a61",
+   "kind": "rrule",
+   "title": "Discover Beauty Skill 默认体验测试（新装 v0.3.0，一次）",
+   "prompt": "【默认体验自检 · 新用户安装 v0.3.0 后】假设今天是 **2027-01-12**（不要运行 date）。你是一个刚安装 Discover Beauty v0.3.0 的 Agent，Skill 位于 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_clone/`（由 git clone 得到，含 SKILL.md 与 visual-edition/）。\n\n用户对你说：“Give me today's little wonder.”\n\n请先阅读该副本的 `SKILL.md`，并严格按它的指示回答用户。要求：\n1) 只读取该副本路径（`/Users/floraxu/Documents/观屹/_fresh_install_test/repo_clone/`）下的文件；不要读取开发目录 `/Users/floraxu/Documents/观屹/discover-beauty-daily`；不要修改/创建文件，不联网，不重绘。\n2) 按 SKILL.md 中“默认体验”的要求交付：若它要求走 2027-01 视觉版，就按视觉版展示并读取 credits/qa/AI 标注；若无法显示本地图片或文件不存在，则按文字版并说明。\n3) 如宿主支持，用 `present` 发布你展示的图。\n4) 文末简短说明：你最终采用了**视觉版**还是**文字版**、依据是 SKILL.md 的哪一段；并加一行：`Skill 默认体验自检：使用副本路径 /Users/floraxu/Documents/观屹/_fresh_install_test/repo_clone`。",
+   "rrule": "DTSTART;TZID=Asia/Shanghai:20261231T182300\nRRULE:FREQ=DAILY;COUNT=1",
+   "scheduledAt": "2026-12-31T10:23:00.000Z"
+  },
+  "involvedSessionIds": [
+   "session-c81320a3-1cc2-4b0b-80e0-64e78db154cb"
+  ],
+  "status": "ended",
+  "createdAt": "2026-12-31T10:21:34.024Z",
+  "updatedAt": "2026-12-31T10:23:00.076Z",
+  "target": {
+   "kind": "new",
+   "create": {
+    "destination": {
+     "kind": "workspace",
+     "workspaceId": "c01ef379-cfb5-4293-9e97-67c9415062e1"
+    },
+    "agentPreset": "standard"
+   }
+  },
+  "lastDelivery": {
+   "scheduledAt": "2026-12-31T10:23:00.000Z",
+   "deliveredAt": "2026-12-31T10:23:00.076Z",
+   "messageId": "6d04a524-c9f0-432a-bc57-b234eab2d884",
+   "targetSessionId": "session-1a9bdcc3-7c89-4bfa-9ec2-c7886b874a9c"
+  },
+  "deliveryHistory": {
+   "records": [
+    {
+     "scheduledAt": "2026-12-31T10:23:00.000Z",
+     "deliveredAt": "2026-12-31T10:23:00.076Z",
+     "messageId": "6d04a524-c9f0-432a-bc57-b234eab2d884",
+     "targetSessionId": "session-1a9bdcc3-7c89-4bfa-9ec2-c7886b874a9c",
+     "prompt": "【默认体验自检 · 新用户安装 v0.3.0 后】假设今天是 **2027-01-12**（不要运行 date）。你是一个刚安装 Discover Beauty v0.3.0 的 Agent，Skill 位于 `/Users/floraxu/Documents/观屹/_fresh_install_test/repo_clone/`（由 git clone 得到，含 SKILL.md 与 visual-edition/）。\n\n用户对你说：“Give me today's little wonder.”\n\n请先阅读该副本的 `SKILL.md`，并严格按它的指示回答用户。要求：\n1) 只读取该副本路径（`/Users/floraxu/Documents/观屹/_fresh_install_test/repo_clone/`）下的文件；不要读取开发目录 `/Users/floraxu/Documents/观屹/discover-beauty-daily`；不要修改/创建文件，不联网，不重绘。\n2) 按 SKILL.md 中“默认体验”的要求交付：若它要求走 2027-01 视觉版，就按视觉版展示并读取 credits/qa/AI 标注；若无法显示本地图片或文件不存在，则按文字版并说明。\n3) 如宿主支持，用 `present` 发布你展示的图。\n4) 文末简短说明：你最终采用了**视觉版**还是**文字版**、依据是 SKILL.md 的哪一段；并加一行：`Skill 默认体验自检：使用副本路径 /Users/floraxu/Documents/观屹/_fresh_install_test/repo_clone`。"
+    }
+   ],
+   "earlierRecordsUnavailable": false,
+   "earlierRecordsPruned": false
+  }
  }
 }

@@ -96,7 +96,7 @@ discover-beauty/
 
 ## Status
 
-**v0.2.2 — First public install-ready release candidate.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, Morning Letter delivery specification, visual identity guide, installation guide, and Day 001 story are in place. This is not yet a completed annual calendar, live alert service, or community platform.
+**v0.2.3 — Public install-ready release candidate.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, Morning Letter delivery specification, visual identity guide, installation guide, and Day 001 story are in place. This is not yet a completed annual calendar, live alert service, or community platform.
 
 ## Author
 

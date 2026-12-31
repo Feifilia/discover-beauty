@@ -69,6 +69,8 @@ discover-beauty/
 ├── CONTENT-LICENSE.md
 ├── README.md
 ├── CONTRIBUTING.md
+├── references/
+│   └── morning-letter.md
 ├── daily/
 │   └── 001-nacreous-clouds.md
 ├── references/
@@ -98,7 +100,7 @@ discover-beauty/
 
 ## Status
 
-**v0.2.0 — product foundation and first edition.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, and Day 001 story are now in place. This is not yet a completed annual calendar, live alert service, or community platform.
+**v0.2.1 — Morning Letter delivery experience.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, Morning Letter delivery specification, and Day 001 story are now in place. This is not yet a completed annual calendar, live alert service, or community platform.
 
 ## Author
 

@@ -186,13 +186,13 @@
 - 观赏提示：北美东部种群秋季迁往墨西哥中部越冬；西部种群则在加州沿海及下加利福尼亚部分林地越冬。保护区开放与访问规定需查当年官方信息。
 - 来源入口：U.S. Fish & Wildlife Service: https://www.fws.gov/species/monarch-danaus-plexippus ; California Department of Fish and Wildlife: https://wildlife.ca.gov/Conservation/Invertebrates/Monarch-Butterfly
 
-## 24. 萤火虫海滩
+## 24. 马尾瀑布日落辉光（Horsetail Fall）
 - ID: wonder-024
-- 分类：生物奇观
-- 浪漫句：夜色落在沙滩上，微小的生命替它点灯。
-- 科学解释：某些海岸的生物发光可能来自甲藻等浮游生物受扰动后发光；不同地点的物种和生态机制并不相同。
-- 观赏提示：取决于当地水温、营养盐、风浪和生物种群；不能保证每天出现。
-- 来源入口：与第17条荧光海的海洋生物发光机制高度重叠；可参考 Smithsonian Ocean: https://ocean.si.edu/ocean-life/six-ways-see-ocean-ocean-bioluminescence
+- 分类：天空与大气
+- 浪漫句：冬天的瀑布，借来太阳最后一束火色。
+- 科学解释：优胜美地国家公园El Capitan东侧的马尾瀑布，在特定冬季日落时，低角度阳光穿过瀑布水流，可能使水体呈现橙红色。这种现象依赖瀑布有水、天空晴朗和太阳角度合适。
+- 观赏提示：通常在2月中下旬的晴朗日落时段有机会出现；具体年份受水量、云层和日落角度影响。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告。
+- 来源入口：Yosemite National Park (NPS): https://www.nps.gov/yose/planyourvisit/horsetailfall.htm
 
 ## 25. 蘑菇生物发光
 - ID: wonder-025

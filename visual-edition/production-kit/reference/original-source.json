@@ -1,0 +1,28 @@
+{
+  "file": "original-neutral-sixpage.png",
+  "original_filename": "贝母云：每日发现美好(1).png",
+  "source": "/Users/floraxu/Downloads/贝母云：每日发现美好(1).png",
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "sha256": "ff8eacb87dbcc79ccc21c21e31f981a2362b0642c289af7e68745ca5e7a21d38",
+  "c2pa_created": "2026-12-31T03:19:04.246985168Z (11:19:04 Asia/Shanghai)",
+  "c2pa_software": "ChatGPT / gpt-image",
+  "c2pa_digital_source_type": "trainedAlgorithmicMedia",
+  "chat_url": "https://chatgpt.com/c/6b35c71c-bc58-83e8-9317-557e72eaca16",
+  "chat_title": "开发开源美感Skill (1)",
+  "user_confirmed": "2026-12-31, in DSH conversation: 确认以 贝母云：每日发现美好(1).png 的原版为准",
+  "version": "v1.2 中性通透",
+  "generated_in_reply": "视觉方向 v1.2 · 中性通透 → 新一版视觉样稿",
+  "generated_at_local": "2026-12-31 11:19:04 Asia/Shanghai",
+  "conversation_segment": "v1.0 Visual Identity → v1.1 Lightness of Nature → v1.2 中性通透 → 锚点图",
+  "c2pa": {
+    "created": "2026-12-31T03:19:04.246985168Z",
+    "software_agent": "ChatGPT / gpt-image",
+    "digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "claim_generator": "OpenAI Media Service API"
+  },
+  "note": "AI 生成艺术视觉，非纪实摄影。用户于 2026-12-31 在 DSH 对话中确认此图为原版视觉基准。"
+}

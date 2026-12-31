@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-04",
+  "weekday": "MONDAY",
+  "token": "01/04",
+  "date_en": "JANUARY 4, 2027",
+  "theme_zh": "月虹",
+  "theme_en": "Moonbows",
+  "cover_line": "A rainbow borrowed from the moon.",
+  "what_title": "什么是月虹？",
+  "what_body": "月虹是月光经过空气中的水滴折射、反射和色散形成的彩虹。月光较弱，肉眼常只看见近乎白色的弧线，长曝光照片才更容易显出颜色。",
+  "where_items": [
+    "接近满月的夜晚",
+    "月光对侧的水雾",
+    "较暗的夜空"
+  ],
+  "where_note": "需要明亮月光、较低月高、月光对侧的水滴或瀑布雾气及较暗天空；优胜美地瀑布丰水期约 4–6 月是官方说明案例，不能保证每个满月夜出现；不要进入湿滑或封闭区域。",
+  "feeling": [
+    "静夜",
+    "朦胧",
+    "梦境"
+  ],
+  "caption_en": "A rainbow that only the night can lend.",
+  "poem_lines": [
+    "月亮没有发光，",
+    "却也能把彩虹留在夜里。"
+  ],
+  "color_title": "月虹银蓝",
+  "color_swatches": [
+    {
+      "name": "月光银",
+      "approx": "#CCD3D6"
+    },
+    {
+      "name": "夜雾蓝",
+      "approx": "#6C7F95"
+    },
+    {
+      "name": "瀑布白",
+      "approx": "#E1E6E5"
+    },
+    {
+      "name": "深靛蓝",
+      "approx": "#40546B"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "夜间瀑布或山间水雾上方一道浅淡的月虹弧线，接近满月的月亮在高处；深蓝灰夜空、银白雾；低饱和，不能像白天彩虹。",
+    "discovery_big": "暗夜瀑布与雾气，微弱月虹弧；写实长曝光质感。",
+    "discovery_small": "月光下的水面、潮湿岩石或雾气细节，暗调。",
+    "poem_bg": "深蓝灰夜色与微白雾，安静、神秘、大量留白。",
+    "color_texture": "水雾或湿润石面反光纹理，冷银蓝。",
+    "brand_notes_bg": "上亮下暗的月夜瀑布/湖面实拍：上方约 65% 为银蓝雾光与浅夜空，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗色岩壁、岸线或林影，承托白色中文。冷调低饱和；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是月虹现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "National Geographic Education",
+      "title": "Rainbow",
+      "url": "https://education.nationalgeographic.org/resource/rainbow/"
+    },
+    {
+      "publisher": "timeanddate",
+      "title": "Moonbows",
+      "url": "https://www.timeanddate.com/astronomy/moonbows.html"
+    }
+  ],
+  "notes": "月虹很暗，照片可以显色但肉眼多为近白弧线；不要画成白天的鲜艳彩虹。",
+  "day": 4,
+  "seed_entry": "04. 月虹",
+  "seed_number": 4,
+  "seed_name": "月虹",
+  "category": "天空与大气",
+  "cover_title": "月虹",
+  "seed_science_full": "月虹是月光经过空气中的水滴折射、反射和色散形成的彩虹。由于月光较弱，肉眼常看到近乎白色的弧线，相机长曝光可能记录到更多颜色。",
+  "seed_romance": "月亮没有发光，却也能把彩虹留在夜里。",
+  "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

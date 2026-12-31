@@ -45,6 +45,19 @@ Ask your compatible agent:
 
 The current repository contains a 31-entry starter library and the first Day 001 edition. It is **not yet a completed 365-day calendar**. See [365-day content architecture](references/content-architecture.md).
 
+## 2027-01 Visual Edition (new)
+
+The January 2027 edition adds a **daily six-page visual letter**: one 1254×1254 sheet that opens with a cover, then a discovery page, a poem page, a four-swatch colour page, the shared community page, and the brand closing page. The visual system, 31-day content, credits, QA, and install/update instructions live in [`visual-edition/`](visual-edition/README.md).
+
+![Discover Beauty · 2027-01-02 · 荧光海岸 · 六联页](visual-edition/daily/2027-01-02/full.png)
+
+- **Ready visuals (verified):** 2027-01-01 to 2027-01-07 — the complete first week. See [`visual-edition/STATUS.json`](visual-edition/STATUS.json) and [`visual-edition/daily/manifest.json`](visual-edition/daily/manifest.json) for the authoritative list.
+- **In progress:** 2027-01-08 to 2027-01-31 are being produced and reviewed day by day. The 31 days of **content** are complete; the remaining **visuals** are not yet finished. Do not describe the full 31-day visual set as complete until `manifest.json` says `ready=true` for every day.
+- **Delivery:** a DSH scheduled task (07:30 Asia/Shanghai, first run 2027-01-01 07:30) delivers each day from `visual-edition/daily/`. When a day's visuals are not ready, it sends a short text-only version from that day's content and says the visual edition will update automatically. It never substitutes old images or AI-redraws them.
+- **Updating after launch:** each run reads `manifest.json` and the day's files again. Adding or replacing a day needs only new files and a manifest update; no prompt change or re-activation is required. See [`visual-edition/UPDATE.md`](visual-edition/UPDATE.md).
+- **Install:** copy `visual-edition/daily/` to your workspace as `discover-beauty-daily/` (and, only if you want the production toolkit, `visual-edition/production-kit/` as `discover-beauty-handoff-31days/`), adjust the paths in the prompt, and create the scheduled task. Step-by-step: [`visual-edition/INSTALL.md`](visual-edition/INSTALL.md).
+- **Status:** first week is ready (7/7); DSH delivery has passed three real delivery tests (visual 01-01, visual 01-03, text fallback for an unready day). Production of 01-08 onward continues in batches.
+
 ## Install
 
 New to Agent Skills? Start with the step-by-step [Installation Guide](INSTALLATION.md). For an API-powered Agent using OpenClaw and DeepSeek, follow the dedicated [OpenClaw + DeepSeek Deployment Guide](integrations/openclaw-deepseek.md). It explains how to download the complete folder, install it in a compatible agent, and request your first Morning Letter.
@@ -67,6 +80,10 @@ discover-beauty/
 ├── CONTRIBUTING.md
 ├── daily/
 │   └── 001-nacreous-clouds.md
+├── visual-edition/                ← 2027-01 six-page daily visual system
+│   ├── README.md · INSTALL.md · UPDATE.md · STATUS.json
+│   ├── daily/                     ← DSH delivery mirror (manifest, ready days, content, prompt, QA)
+│   └── production-kit/            ← visual spec, 31-day content, Day 1–2 references, templates, QA
 ├── references/
 │   ├── morning-letter.md
 │   ├── visual-identity.md
@@ -98,11 +115,14 @@ discover-beauty/
 
 - Skill instructions, templates, and code: [MIT](LICENSE).
 - Original editorial content in `references/`, `examples/`, `daily/`, and `social/`: [CC BY 4.0](CONTENT-LICENSE.md), unless otherwise noted.
+- `visual-edition/` contains original editorial/visual-system material and **third-party or AI-generated images with per-day terms**. Each ready day's `credits.md` is authoritative; those images are not automatically CC BY 4.0. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md) and `visual-edition/daily/YYYY-MM-DD/credits.md`.
 - Third-party source material and images remain under their own licenses. Links are references, not a grant of image rights.
 
 ## Status
 
-**v0.2.3 — Public install-ready release candidate.** The 31 existing entries remain a starter library. The product charter, 365-day content architecture, provenance rules, Morning Letter delivery specification, visual identity guide, installation guide, and Day 001 story are in place. This is not yet a completed annual calendar, live alert service, or community platform.
+**v0.3.0 — 2027-01 Visual Edition, first week ready.** The Skill and starter library remain the base; the January 2027 visual edition adds seven ready daily visual sets (2027-01-01 to 2027-01-07), complete 31-day content for the month, the visual system specification, credits and QA, and DSH delivery/update instructions. Visual production for 2027-01-08 to 2027-01-31 continues day by day. This is not yet a completed annual calendar, live alert service, or community platform.
+
+Two honest caveats for public/commercial use: (1) the current visual templates use macOS system fonts (Didot / Baskerville / Songti SC) — confirm font licensing or replace before commercial distribution; (2) some alternate real-photo assets in the production kit are CC BY-SA and were not used in the canonical DSH deliveries; the canonical ready-day assets and their per-image licences are listed in each day's `credits.md`.
 
 ## Author
 

@@ -1,0 +1,137 @@
+{
+ "schedule-b37f9786-5f2d-4ed9-86ab-807b24f71143": {
+  "record": {
+   "id": "schedule-b37f9786-5f2d-4ed9-86ab-807b24f71143",
+   "kind": "rrule",
+   "title": "Discover Beauty 视觉版试投（测试，一次）",
+   "prompt": "【测试模式】本次为上线前试投：忽略今天的实际日期，按 2027-01-01 交付，用于验证 DSH 定时投递与图片展示；其余规则完全按下方要求。\n\n你是 Discover Beauty 的「每日视觉」投递编辑。请按 2027-01-01 读取并投递（路径：`/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-01/`），不改写、不生成、不修改任何文件。\n1) 读取 `/Users/floraxu/Documents/观屹/discover-beauty-daily/manifest.json` 确认 `2027-01-01` 的 `ready=true`；读取当天 `content.json`、`credits.md`、`qa.md`，核对 `cover.png`、`full.png`、`pages/` 六个文件存在。\n2) 最终回复最开头先只展示封面：`![2027-01-01 · 贝母云 封面](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-01/cover.png)`；下面 2–3 行：贝母云、2027-01-01 / FRIDAY / 01/01、`A sky made of pearls.`、诗页两行（逐字）。\n3) 接着展示六联页：`![2027-01-01 · 贝母云 六联页](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-01/full.png)`；用简短列表给出 WHAT IS IT? 要点、出现条件、今日情绪、今日色彩名与 4 个色值，以及六页单页文件名。\n4) 用 `present` 工具发布 `cover.png`、`full.png` 与六张单页；若不可用则确保 Markdown 图片与路径正确。\n5) 文末必须标注：整张为原版 AI 生成艺术视觉的调整稿（非纪实摄影）；06 保持原版；来源与改动见 `credits.md` 与 `qa.md`；注明「2027-01 视觉版 · 第 1 天」。\n6) 不修改/创建文件、不联网、不重绘图、不改文字；不要输出旧版 Morning Letter 长信。",
+   "rrule": "DTSTART;TZID=Asia/Shanghai:20261231T172300\nRRULE:FREQ=DAILY;COUNT=1",
+   "scheduledAt": "2026-12-31T09:23:00.000Z"
+  },
+  "involvedSessionIds": [
+   "session-c81320a3-1cc2-4b0b-80e0-64e78db154cb"
+  ],
+  "status": "ended",
+  "createdAt": "2026-12-31T09:19:06.831Z",
+  "updatedAt": "2026-12-31T09:23:00.069Z",
+  "target": {
+   "kind": "new",
+   "create": {
+    "destination": {
+     "kind": "workspace",
+     "workspaceId": "c01ef379-cfb5-4293-9e97-67c9415062e1"
+    },
+    "agentPreset": "standard"
+   }
+  },
+  "lastDelivery": {
+   "scheduledAt": "2026-12-31T09:23:00.000Z",
+   "deliveredAt": "2026-12-31T09:23:00.069Z",
+   "messageId": "064d2492-6e23-49f8-935f-70d36716d23b",
+   "targetSessionId": "session-120850b9-8aa3-4cec-969c-2b2a846844fa"
+  },
+  "deliveryHistory": {
+   "records": [
+    {
+     "scheduledAt": "2026-12-31T09:23:00.000Z",
+     "deliveredAt": "2026-12-31T09:23:00.069Z",
+     "messageId": "064d2492-6e23-49f8-935f-70d36716d23b",
+     "targetSessionId": "session-120850b9-8aa3-4cec-969c-2b2a846844fa",
+     "prompt": "【测试模式】本次为上线前试投：忽略今天的实际日期，按 2027-01-01 交付，用于验证 DSH 定时投递与图片展示；其余规则完全按下方要求。\n\n你是 Discover Beauty 的「每日视觉」投递编辑。请按 2027-01-01 读取并投递（路径：`/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-01/`），不改写、不生成、不修改任何文件。\n1) 读取 `/Users/floraxu/Documents/观屹/discover-beauty-daily/manifest.json` 确认 `2027-01-01` 的 `ready=true`；读取当天 `content.json`、`credits.md`、`qa.md`，核对 `cover.png`、`full.png`、`pages/` 六个文件存在。\n2) 最终回复最开头先只展示封面：`![2027-01-01 · 贝母云 封面](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-01/cover.png)`；下面 2–3 行：贝母云、2027-01-01 / FRIDAY / 01/01、`A sky made of pearls.`、诗页两行（逐字）。\n3) 接着展示六联页：`![2027-01-01 · 贝母云 六联页](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-01/full.png)`；用简短列表给出 WHAT IS IT? 要点、出现条件、今日情绪、今日色彩名与 4 个色值，以及六页单页文件名。\n4) 用 `present` 工具发布 `cover.png`、`full.png` 与六张单页；若不可用则确保 Markdown 图片与路径正确。\n5) 文末必须标注：整张为原版 AI 生成艺术视觉的调整稿（非纪实摄影）；06 保持原版；来源与改动见 `credits.md` 与 `qa.md`；注明「2027-01 视觉版 · 第 1 天」。\n6) 不修改/创建文件、不联网、不重绘图、不改文字；不要输出旧版 Morning Letter 长信。"
+    }
+   ],
+   "earlierRecordsUnavailable": false,
+   "earlierRecordsPruned": false
+  }
+ },
+ "schedule-cb12d7c2-aee7-423a-88de-9aee72dba90e": {
+  "record": {
+   "id": "schedule-cb12d7c2-aee7-423a-88de-9aee72dba90e",
+   "kind": "rrule",
+   "title": "Discover Beauty 视觉版终测（01-03，一次）",
+   "prompt": "【测试模式】本次为上线前试投：忽略今天的实际日期，按 2027-01-03 交付，用于验证 DSH 定时投递、图片展示与生产逻辑；其余规则按下方执行。\n\n你是 Discover Beauty 的「每日视觉」投递编辑。请按 2027-01-03 读取并投递（路径：`/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-03/`），不改写、不生成、不修改任何文件。\n1) 读取 `/Users/floraxu/Documents/观屹/discover-beauty-daily/manifest.json` 确认 `2027-01-03` 的 `ready=true`；读取当天 `content.json`、`credits.md`、`qa.md`，核对 `cover.png`、`full.png`、`pages/` 六个文件存在。\n2) 最终回复最开头先只展示封面：`![2027-01-03 · 幻日 封面](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-03/cover.png)`；下面 2–3 行：幻日、2027-01-03 / SUNDAY / 01/03、`A quiet companion beside the sun.`、诗页两行（逐字）。\n3) 接着展示六联页：`![2027-01-03 · 幻日 六联页](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-03/full.png)`；用简短列表给出 WHAT IS IT? 要点、出现条件、今日情绪、今日色彩名与 4 个色值，以及六页单页文件名。\n4) 用 `present` 工具发布 `cover.png`、`full.png`（如有 `full@2x.png` 也附）与六张单页；若不可用则确保 Markdown 图片与路径正确。\n5) 文末必须标注：01 封面、02 大图、03 诗页底图、06 背景为 AI 生成艺术视觉（seedream_5.5，非纪实）；02 小图/04 材质为 Pexels 授权实拍（Jean-Paul Wettstein #18003397）；05 为原版 AI 页（仅改页眉日期）；06 文字/结构来自原版 AI 页、仅换背景；来源与改动见 `credits.md` 与 `qa.md`；注明「2027-01 视觉版 · 第 3 天」。\n6) 不修改/创建文件、不联网、不重绘图、不改文字；不要输出旧版 Morning Letter 长信。",
+   "rrule": "DTSTART;TZID=Asia/Shanghai:20261231T174000\nRRULE:FREQ=DAILY;COUNT=1",
+   "scheduledAt": "2026-12-31T09:40:00.000Z"
+  },
+  "involvedSessionIds": [
+   "session-c81320a3-1cc2-4b0b-80e0-64e78db154cb"
+  ],
+  "status": "ended",
+  "createdAt": "2026-12-31T09:38:28.211Z",
+  "updatedAt": "2026-12-31T09:40:00.062Z",
+  "target": {
+   "kind": "new",
+   "create": {
+    "destination": {
+     "kind": "workspace",
+     "workspaceId": "c01ef379-cfb5-4293-9e97-67c9415062e1"
+    },
+    "agentPreset": "standard"
+   }
+  },
+  "lastDelivery": {
+   "scheduledAt": "2026-12-31T09:40:00.000Z",
+   "deliveredAt": "2026-12-31T09:40:00.062Z",
+   "messageId": "b0190900-e8a6-44ef-a6de-817f2e4d2419",
+   "targetSessionId": "session-29b84e42-e845-4685-928b-d89cd1ecd8c1"
+  },
+  "deliveryHistory": {
+   "records": [
+    {
+     "scheduledAt": "2026-12-31T09:40:00.000Z",
+     "deliveredAt": "2026-12-31T09:40:00.062Z",
+     "messageId": "b0190900-e8a6-44ef-a6de-817f2e4d2419",
+     "targetSessionId": "session-29b84e42-e845-4685-928b-d89cd1ecd8c1",
+     "prompt": "【测试模式】本次为上线前试投：忽略今天的实际日期，按 2027-01-03 交付，用于验证 DSH 定时投递、图片展示与生产逻辑；其余规则按下方执行。\n\n你是 Discover Beauty 的「每日视觉」投递编辑。请按 2027-01-03 读取并投递（路径：`/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-03/`），不改写、不生成、不修改任何文件。\n1) 读取 `/Users/floraxu/Documents/观屹/discover-beauty-daily/manifest.json` 确认 `2027-01-03` 的 `ready=true`；读取当天 `content.json`、`credits.md`、`qa.md`，核对 `cover.png`、`full.png`、`pages/` 六个文件存在。\n2) 最终回复最开头先只展示封面：`![2027-01-03 · 幻日 封面](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-03/cover.png)`；下面 2–3 行：幻日、2027-01-03 / SUNDAY / 01/03、`A quiet companion beside the sun.`、诗页两行（逐字）。\n3) 接着展示六联页：`![2027-01-03 · 幻日 六联页](/Users/floraxu/Documents/观屹/discover-beauty-daily/2027-01-03/full.png)`；用简短列表给出 WHAT IS IT? 要点、出现条件、今日情绪、今日色彩名与 4 个色值，以及六页单页文件名。\n4) 用 `present` 工具发布 `cover.png`、`full.png`（如有 `full@2x.png` 也附）与六张单页；若不可用则确保 Markdown 图片与路径正确。\n5) 文末必须标注：01 封面、02 大图、03 诗页底图、06 背景为 AI 生成艺术视觉（seedream_5.5，非纪实）；02 小图/04 材质为 Pexels 授权实拍（Jean-Paul Wettstein #18003397）；05 为原版 AI 页（仅改页眉日期）；06 文字/结构来自原版 AI 页、仅换背景；来源与改动见 `credits.md` 与 `qa.md`；注明「2027-01 视觉版 · 第 3 天」。\n6) 不修改/创建文件、不联网、不重绘图、不改文字；不要输出旧版 Morning Letter 长信。"
+    }
+   ],
+   "earlierRecordsUnavailable": false,
+   "earlierRecordsPruned": false
+  }
+ },
+ "schedule-c64a9a13-f498-4425-a34b-1107a9bc526b": {
+  "record": {
+   "id": "schedule-c64a9a13-f498-4425-a34b-1107a9bc526b",
+   "kind": "rrule",
+   "title": "Discover Beauty 文字兜底终测（01-08，一次）",
+   "prompt": "【测试模式】本次为上线前对「文字版兜底」的最终测试：忽略今天的实际日期，按 2027-01-08 处理。请严格按生产 prompt 的 B 分支执行：不投递、不生成、不引用任何图片；不修改/创建文件；只在本会话文字回复。\n\n步骤：\n1) 读取 `/Users/floraxu/Documents/观屹/discover-beauty-daily/manifest.json` 的 `2027-01-08` 条目，确认 `ready` 不为 true。\n2) 读取该条目 `content` 路径（应为 `/Users/floraxu/Documents/观屹/discover-beauty-daily/content/2027-01-08.json`；若不存在再按生产 prompt 回退）。\n3) 按 B 分支输出文字版：开头「今天的六页视觉还在收尾，先以文字版抵达。」；然后主题中文名 + 英文名；日期/星期/token；cover_line；诗页两行；what_title 与 what_body 逐字；出现条件三条；今日情绪；今日色彩名与 4 个色值（名称 + hex）；来源（source_refs 的机构 + 标题 + URL）；可附 notes；文末「今日为文字版；视觉版就绪后会自动更新，无需重新订阅。」与「2027-01 视觉版 · 第 8 天」。\n4) 不附任何图片、不调用 present、不联网重写事实、不输出旧版 Morning Letter 长文。\n5) 最后用一两句话简短说明：本次是否为文字版兜底、读取到的 content 路径是哪一个（便于验收）。",
+   "rrule": "DTSTART;TZID=Asia/Shanghai:20261231T175200\nRRULE:FREQ=DAILY;COUNT=1",
+   "scheduledAt": "2026-12-31T09:52:00.000Z"
+  },
+  "involvedSessionIds": [
+   "session-c81320a3-1cc2-4b0b-80e0-64e78db154cb"
+  ],
+  "status": "ended",
+  "createdAt": "2026-12-31T09:50:00.038Z",
+  "updatedAt": "2026-12-31T09:52:00.079Z",
+  "target": {
+   "kind": "new",
+   "create": {
+    "destination": {
+     "kind": "workspace",
+     "workspaceId": "c01ef379-cfb5-4293-9e97-67c9415062e1"
+    },
+    "agentPreset": "standard"
+   }
+  },
+  "lastDelivery": {
+   "scheduledAt": "2026-12-31T09:52:00.000Z",
+   "deliveredAt": "2026-12-31T09:52:00.079Z",
+   "messageId": "bfbeb64a-ecc0-41c7-abf9-dbf3d5c2e216",
+   "targetSessionId": "session-0a77d10e-61e2-493b-a83f-a0f063cbc114"
+  },
+  "deliveryHistory": {
+   "records": [
+    {
+     "scheduledAt": "2026-12-31T09:52:00.000Z",
+     "deliveredAt": "2026-12-31T09:52:00.079Z",
+     "messageId": "bfbeb64a-ecc0-41c7-abf9-dbf3d5c2e216",
+     "targetSessionId": "session-0a77d10e-61e2-493b-a83f-a0f063cbc114",
+     "prompt": "【测试模式】本次为上线前对「文字版兜底」的最终测试：忽略今天的实际日期，按 2027-01-08 处理。请严格按生产 prompt 的 B 分支执行：不投递、不生成、不引用任何图片；不修改/创建文件；只在本会话文字回复。\n\n步骤：\n1) 读取 `/Users/floraxu/Documents/观屹/discover-beauty-daily/manifest.json` 的 `2027-01-08` 条目，确认 `ready` 不为 true。\n2) 读取该条目 `content` 路径（应为 `/Users/floraxu/Documents/观屹/discover-beauty-daily/content/2027-01-08.json`；若不存在再按生产 prompt 回退）。\n3) 按 B 分支输出文字版：开头「今天的六页视觉还在收尾，先以文字版抵达。」；然后主题中文名 + 英文名；日期/星期/token；cover_line；诗页两行；what_title 与 what_body 逐字；出现条件三条；今日情绪；今日色彩名与 4 个色值（名称 + hex）；来源（source_refs 的机构 + 标题 + URL）；可附 notes；文末「今日为文字版；视觉版就绪后会自动更新，无需重新订阅。」与「2027-01 视觉版 · 第 8 天」。\n4) 不附任何图片、不调用 present、不联网重写事实、不输出旧版 Morning Letter 长文。\n5) 最后用一两句话简短说明：本次是否为文字版兜底、读取到的 content 路径是哪一个（便于验收）。"
+    }
+   ],
+   "earlierRecordsUnavailable": false,
+   "earlierRecordsPruned": false
+  }
+ }
+}

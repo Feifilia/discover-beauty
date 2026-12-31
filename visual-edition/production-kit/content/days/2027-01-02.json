@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-02",
+  "weekday": "SATURDAY",
+  "token": "01/02",
+  "date_en": "JANUARY 2, 2027",
+  "theme_zh": "荧光海岸",
+  "seed_entry": "17. 荧光海（海洋生物发光）",
+  "seed_name": "荧光海（海洋生物发光）",
+  "theme_en": "Bioluminescent Coast",
+  "cover_line": "Where the waves keep starlight.",
+  "what_title": "什么是荧光海岸？",
+  "what_body": "荧光海岸多由海水中的发光浮游生物受海浪或水流扰动而发出蓝光形成。并非所有发光海水都来自同一种生物，亮度也随种群、水温与海况而变。",
+  "where_items": [
+    "海湾或海岸",
+    "水温与海况合适",
+    "无月或月亮未升起"
+  ],
+  "where_note": "没有全球通用季节。以加州 Point Reyes / Tomales Bay 为例，夏秋、无月或月亮未升起的暗夜较有利；能否看到取决于当地发光生物种群、水温、海况与水体扰动，不承诺可见；不要触碰、饮用或涉入不明藻华水体。",
+  "feeling": [
+    "神秘",
+    "幽蓝",
+    "温柔"
+  ],
+  "caption_en": "Some light rises from the water, not the sky.",
+  "poem_lines": [
+    "有些浪花，",
+    "把星星借到了岸边。"
+  ],
+  "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+  "color_title": "荧光夜蓝",
+  "color_swatches": [
+    {
+      "name": "浮游蓝",
+      "approx": "#3D8DD2"
+    },
+    {
+      "name": "雾海蓝",
+      "approx": "#7897A5"
+    },
+    {
+      "name": "月光浅蓝",
+      "approx": "#C4D1D5"
+    },
+    {
+      "name": "深海夜蓝",
+      "approx": "#173E55"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "夜间海岸，海浪与礁石间发出电光蓝的生物光；暗色岩石或海岸剪影；大面积暗部与幽蓝光带；真实长曝光质感；不要用星空、银河或霓虹替代主题。",
+    "discovery_big": "宽幅夜间海岸：发光海水漫过礁石，远处有岸边灯火或暮色余光；冷蓝是唯一高饱和色。",
+    "discovery_small": "近岸浅水中受扰动的蓝色光点与水面反光；真实细节，不要夸张成蓝色灯泡。",
+    "poem_bg": "暮色或蓝调时刻的平静海面，天空占画面大部分，柔和留白，可叠深色文字；不要过粉。",
+    "color_texture": "夜间发光海水漫过礁石的蓝调纹理；电光蓝、雾蓝、浅月蓝与深海蓝的层次。",
+    "brand_notes_bg": "原版 06 文字/结构叠层 + Atahan Demir 暮光海岸实拍（Pexels #11623802，冷调校色 + 顶部轻雾）；上方约 65% 明亮承托深色字标，下方 y≈400–455 偏暗承托白色中文。仅换背景、不改文字与结构；氛围图，不是荧光海现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Smithsonian Ocean",
+      "title": "Six Ways to See Ocean Bioluminescence",
+      "url": "https://ocean.si.edu/ocean-life/six-ways-see-ocean-ocean-bioluminescence"
+    },
+    {
+      "publisher": "NOAA Ocean Exploration",
+      "title": "What is bioluminescence?",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/"
+    },
+    {
+      "publisher": "NPS Point Reyes National Seashore",
+      "title": "Other Life Forms — Dinoflagellates and Bioluminescence",
+      "url": "https://www.nps.gov/pore/learn/nature/otherlifeforms.htm"
+    }
+  ],
+  "photo_credits": [
+    {
+      "photographer": "Chasing Lyu",
+      "title": "Blue Lights over Rocks on Sea Coast",
+      "pexels_id": "26794597",
+      "url": "https://www.pexels.com/photo/blue-lights-over-rocks-on-sea-coast-26794597/",
+      "license": "Pexels License",
+      "used": "封面、发现页大图"
+    },
+    {
+      "photographer": "Maldives Local Adventure",
+      "title": "Mer sombre lac rive（Rasdhoo 夜间发光海浪）",
+      "pexels_id": "17272605",
+      "url": "https://www.pexels.com/photo/17272605/",
+      "license": "Pexels License",
+      "used": "发现页小图"
+    },
+    {
+      "photographer": "Magda Ehlers",
+      "title": "Peaceful Sunset over Calm Ocean Waters",
+      "pexels_id": "38943010",
+      "url": "https://www.pexels.com/photo/peaceful-sunset-over-calm-ocean-waters-38943010/",
+      "license": "Pexels License",
+      "used": "诗页底图（冷调校色，氛围图，非荧光海现场）"
+    },
+    {
+      "photographer": "Chasing Lyu",
+      "title": "View of Illuminated Blue Water",
+      "pexels_id": "26794598",
+      "url": "https://www.pexels.com/photo/view-of-illuminated-blue-water-26794598/",
+      "license": "Pexels License",
+      "used": "Color Collection 材质图"
+    },
+    {
+      "photographer": "Atahan Demir",
+      "title": "Silhouette of Mountain during Sunset",
+      "pexels_id": "11623802",
+      "url": "https://www.pexels.com/photo/silhouette-of-mountain-during-sunset-11623802/",
+      "license": "Pexels License",
+      "used": "06 Brand Notes 背景（冷调校色 + 顶部轻雾；文字/结构仍为原版叠层）"
+    }
+  ],
+  "production_method": "2027-01-02 已按原版锚点版式重建一版样张（discover-beauty-day-02）：01–04 为 Pexels 授权真实摄影 + HTML/CSS 排版（03 冷调校色）；05 沿用原版（页眉 01/02）；06 原版文字/结构叠加层 + 新背景 Atahan Demir #11623802（冷调校色 + 顶部轻雾）。封面删序号、日期用 01/02。不是 ChatGPT 原图生成。待用户确认是否作为后续生产路线。",
+  "notes": "按用户 2026-12-31 确认：用仓库 31 条种子、仅调序，Day 2 与 Day 17 对调，Day 2 = 荧光海（封面题作「荧光海岸」），Day 17 = 夜光云。色卡按锚点实际 4 枚；出现条件按审校口径写成条件式，不把「夏秋」当作全球规律。封面删序号、日期用 01/02；06 保持原版文字/结构、只换背景。详细来源与 AI/实拍标注见 discover-beauty-day-02/SOURCES.md。",
+  "brand_notes_bg": {
+    "rule": "06 Brand Notes 保持原版版式、文字与结构；每天只替换背景图。",
+    "day2_photo": "Atahan Demir — Silhouette of Mountain during Sunset (#11623802, Pexels License)",
+    "grade": "饱和度 0.50、通道 R×0.94/G×0.99/B×1.08、暗部 +5%、gamma 0.90；顶部最高 30% 浅蓝灰雾渐隐至 y=400；原版深色字与白色中文均保持可读。",
+    "nature": "氛围图，不是荧光海现场；文字/线条为原版 AI 页叠层，背景为真实摄影（调色）。"
+  },
+  "day": 2,
+  "seed_number": 17,
+  "category": "海洋与水",
+  "cover_title": "荧光海岸",
+  "seed_science_full": "部分浮游生物受到机械刺激时会发出生物光，海浪或船桨扰动水体时可能出现蓝色闪光。并非所有发光海水都来自同一种生物。",
+  "seed_romance": "有些浪花，把星星借到了岸边。",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

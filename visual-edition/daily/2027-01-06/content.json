@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-06",
+  "weekday": "WEDNESDAY",
+  "token": "01/06",
+  "date_en": "JANUARY 6, 2027",
+  "theme_zh": "22 度日晕",
+  "theme_en": "22° Halo",
+  "cover_line": "A quiet ring around the sun.",
+  "what_title": "什么是 22 度日晕？",
+  "what_body": "22 度日晕是围绕太阳或月亮的光环，通常由高空卷云中的六角形冰晶折射形成；它与太阳两侧的幻日相关，但不是同一种现象。",
+  "where_items": [
+    "高空卷云或卷层云",
+    "太阳或月亮较亮时",
+    "薄云覆盖天空"
+  ],
+  "where_note": "高空卷云或卷层云含六角冰晶时可见；不是可靠的天气预报；不要直视太阳，可用建筑或树遮挡后观察。",
+  "feeling": [
+    "圆满",
+    "清冷",
+    "澄明"
+  ],
+  "caption_en": "A perfect circle, drawn by ice and light.",
+  "poem_lines": [
+    "有时天空会替太阳",
+    "画一个看不见的圆。"
+  ],
+  "color_title": "日晕冰环",
+  "color_swatches": [
+    {
+      "name": "冰晶白",
+      "approx": "#E5E3DD"
+    },
+    {
+      "name": "日晕金",
+      "approx": "#D6C49D"
+    },
+    {
+      "name": "晴空蓝",
+      "approx": "#9BB3C7"
+    },
+    {
+      "name": "薄云灰",
+      "approx": "#C9CAC7"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "薄卷云天空，太阳周围一圈完整的 22 度晕环；太阳可被树或建筑局部遮挡；冷蓝灰调，安静；不是魔法阵或霓虹圆圈。",
+    "discovery_big": "清晰的 22 度日晕与薄云，地面雪或山作为比例；真实天空质感。",
+    "discovery_small": "卷云或卷层云细节，或月晕；冷调。",
+    "poem_bg": "淡色薄云天空与柔和光环片段，大面积留白。",
+    "color_texture": "六角冰晶或霜的微距纹理，冷白与浅金。",
+    "brand_notes_bg": "上亮下暗的薄云天空与雪原/远山实拍：上方约 65% 为明亮浅灰蓝天空（淡淡薄云，不要求出现晕环），承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗山脊或雪林，承托白色中文。避免直视太阳；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是日晕现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Met Office",
+      "title": "Optical effects",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects"
+    },
+    {
+      "publisher": "Royal Meteorological Society",
+      "title": "Haloes and sun dogs",
+      "url": "https://www.rmets.org/metmatters/haloes-and-sun-dogs"
+    }
+  ],
+  "notes": "22 度日晕是完整光环，幻日是两侧亮斑；不要混同。图中不要出现直视太阳的人眼特写。",
+  "day": 6,
+  "seed_entry": "06. 22 度日晕",
+  "seed_number": 6,
+  "seed_name": "22度日晕",
+  "category": "天空与大气",
+  "cover_title": "22 度日晕",
+  "seed_science_full": "22度日晕是围绕太阳或月亮的光环，通常由高空卷云中的六角形冰晶折射形成。它与出现在太阳两侧的幻日（parhelia）是相关但不同的光学现象。它不是天气预报的确定信号。",
+  "seed_romance": "有时天空会替太阳画一个看不见的圆。",
+  "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

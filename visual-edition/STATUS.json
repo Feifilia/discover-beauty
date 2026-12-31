@@ -1,0 +1,90 @@
+{
+  "package": "Discover Beauty · 2027 年 1 月视觉版安装包",
+  "version": "2027-01-install-v1.0",
+  "built_at": "2026-12-31T17:54:50+08:00",
+  "timezone": "Asia/Shanghai",
+  "series": {
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "days": 31
+  },
+  "content": {
+    "days": 31,
+    "status": "01-07 定稿；08-31 待复核稿（基于已审校种子库）",
+    "source": "production-kit/content/31-day-content.json"
+  },
+  "visuals": {
+    "total_days": 31,
+    "ready_days": [
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07"
+    ],
+    "pending_days": [
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31"
+    ],
+    "ready_count": 7,
+    "note": "仅 ready=true 的日期已制作并通过验收；其余日期按日滚动补齐。未就绪日在 DSH 中以当天文字版兜底。"
+  },
+  "dsh_task": {
+    "id": "schedule-614f70e1-3103-44f1-a806-c808b7703b00",
+    "title": "Discover Beauty Morning Letter",
+    "status": "active",
+    "rrule": "DTSTART;TZID=Asia/Shanghai:20270101T073000\nRRULE:FREQ=DAILY",
+    "first_run": "2027-01-01T07:30:00+08:00",
+    "daily_time": "07:30",
+    "target": "new session",
+    "fallback": "未 ready 的日期发送当天文字版并注明视觉就绪后自动更新；不附图、不重绘、不用旧内容顶替。"
+  },
+  "delivery": {
+    "prompt": "daily/DSH_VISUAL_EDITION_PROMPT.md",
+    "manifest": "daily/manifest.json",
+    "register_tool": "daily/_tools/register_day.py",
+    "qa_report": "daily/_qa/DSH_TEST_REPORT_2026-12-31.md"
+  },
+  "repo": {
+    "path": "discover-beauty/visual-edition",
+    "mirrors_this_package": true,
+    "version": "v0.3.0",
+    "pushed": false,
+    "note": "本地仓库已同步；推送/打 tag 需要 GitHub 写权限（当前环境未配置凭据，待用户授权/提供凭据后推送）。"
+  },
+  "files": {
+    "daily": "daily/",
+    "production_kit": "production-kit/",
+    "hashes": "HASHES.sha256"
+  },
+  "license_and_caveats": [
+    "图片与来源许可见各日 credits.md；AI 生成画面已明确标注、不冒充纪实。",
+    "字体 Didot / Baskerville / Songti SC 商用授权仍待确认。",
+    "上游 GitHub discover-beauty 仓库未在本包中改动、未推送。",
+    "日期为内容排期，不是天象发生日期；不写今晚可见/本日发生。"
+  ]
+}

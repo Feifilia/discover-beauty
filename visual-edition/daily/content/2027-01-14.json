@@ -1,0 +1,78 @@
+{
+  "day": 14,
+  "date": "2027-01-14",
+  "weekday": "THURSDAY",
+  "token": "01/14",
+  "date_en": "JANUARY 14, 2027",
+  "seed_entry": "14. 冰泡湖",
+  "seed_number": 14,
+  "seed_name": "冰泡湖",
+  "category": "冰雪与极地",
+  "theme_zh": "冰泡湖",
+  "theme_en": "Ice Bubbles Lake",
+  "cover_title": "冰泡湖",
+  "cover_line": "Winter's breath, sealed in ice.",
+  "what_title": "什么是冰泡湖？",
+  "what_body": "湖底有机物分解产生的甲烷气泡上升，在湖面结冰时被困在不同冰层中，形成层叠气泡；冰面安全性不能仅凭外观判断。",
+  "seed_science_full": "湖底有机物分解产生的甲烷气泡上升，在湖面结冰时被困在不同冰层中，形成层叠气泡。冰面安全性不能仅凭外观判断。",
+  "seed_romance": "湖水把冬天的呼吸，一层一层封存在冰里。",
+  "where_items": [
+    "加拿大阿尔伯塔",
+    "冬季结冰期",
+    "仅岸边或安全区域"
+  ],
+  "where_note": "加拿大阿尔伯塔 Abraham Lake 是具体案例，通常在冬季结冰期观察；每年结冰状况不同。只能从岸边或经当地专业人员确认的安全区域观赏；冰面安全不能凭外观判断。",
+  "feeling": [
+    "清冷",
+    "惊叹",
+    "静谧"
+  ],
+  "caption_en": "Every bubble holds a breath of winter.",
+  "poem_lines": [
+    "湖水把冬天的呼吸，",
+    "一层一层封存在冰里。"
+  ],
+  "color_title": "冰泡湖蓝",
+  "color_swatches": [
+    {
+      "name": "冰层白",
+      "approx": "#E2E8E6"
+    },
+    {
+      "name": "浅湖青",
+      "approx": "#A7C6CB"
+    },
+    {
+      "name": "深湖蓝",
+      "approx": "#456B7A"
+    },
+    {
+      "name": "气泡银",
+      "approx": "#C9D3D5"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "俯拍结冰湖面下的层叠甲烷气泡，乳白与湖蓝分层，冰面有细密裂纹；仅用官方/科研影像风格、不出现游客接近危险区（授权实拍），不安排任何人上冰。避免把气泡画成霓虹圆点、雪花或星空。",
+    "discovery_big": "科研影像风格的宽幅俯视：不同深度冰层里冻结成串的气泡层层叠叠，远处岸线覆雪；冷蓝与乳白，安静。避免出现人物、车辆或脚印。",
+    "discovery_small": "透明冰层中的单串层叠气泡微距，气泡被冰层层层包裹，冰体有细纹与白色霜点；仅科研/官方影像质感。避免人物鞋底、冰爪或夸张光斑。",
+    "poem_bg": "淡蓝灰的结冰湖面与远岸雪林，天空占画面上部，大面积留白可叠深色文字；安静、低饱和。避免人物、车辆与高饱和蓝。",
+    "color_texture": "冰层、气泡与细裂纹的微距纹理，冰层白、浅湖青、深湖蓝与气泡银的层次；真实冰质感。避免塑料、玻璃珠或亮片贴图。",
+    "brand_notes_bg": "上亮下暗的冬季冰湖实拍/调色背景：上方约 65% 为明亮的冬季冰湖天光与远岸雪色，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深蓝灰冰面与远岸剪影，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人上冰；避免顶部过暗或底部过亮导致文字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NASA Earth Expeditions",
+      "title": "Lasers and Bubbles: Solving the Arctic's Methane Puzzle",
+      "url": "https://science.nasa.gov/blogs/earth-expeditions/2020/06/18/lasers-and-bubbles-solving-the-arctics-methane-puzzle/"
+    },
+    {
+      "publisher": "Nature Canada",
+      "title": "The Story Behind This Alberta Lake's Frozen Bubbles",
+      "url": "https://naturecanada.ca/news/blog/the-story-behind-this-alberta-lakes-frozen-bubbles-and-what-they-say-about-our-changing-planet/"
+    }
+  ],
+  "notes": "冰面安全不能凭外观判断；不安排、不鼓励任何人上冰，观赏与拍摄只限岸边或经当地专业人员确认的安全区域。影像仅用官方/科研影像风格、不出现游客接近危险区（授权实拍）；气泡是湖底有机物分解产生的甲烷被封存在冰层里，不要误画成雪或星点。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

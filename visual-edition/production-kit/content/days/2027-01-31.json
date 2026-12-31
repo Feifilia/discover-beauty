@@ -1,0 +1,78 @@
+{
+  "day": 31,
+  "date": "2027-01-31",
+  "weekday": "SUNDAY",
+  "token": "01/31",
+  "date_en": "JANUARY 31, 2027",
+  "seed_entry": "31. 月食",
+  "seed_number": 31,
+  "seed_name": "月食",
+  "category": "天文与宇宙",
+  "theme_zh": "月食",
+  "theme_en": "Lunar Eclipse",
+  "cover_title": "月食",
+  "cover_line": "The earth's shadow, softly copper.",
+  "what_title": "什么是月食？",
+  "what_body": "地球位于太阳和月球之间、影子投到月球表面时发生。月全食时月面可能呈红铜色，颜色取决于地球大气对阳光的散射和折射。",
+  "seed_science_full": "月食发生在地球位于太阳和月球之间、地球影子投到月球表面时。月全食时月面可能呈红铜色，颜色取决于地球大气对阳光的散射和折射。",
+  "seed_romance": "地球的影子经过月亮，夜晚便多了一层颜色。",
+  "where_items": [
+    "满月时的夜半球",
+    "核对本地月出月落",
+    "半影变暗可能微弱"
+  ],
+  "where_note": "月食发生在满月时，可从地球夜半球的相应区域观测；按NASA历表核对本地月出/月落和阶段。半影月食的变暗可能很微弱。",
+  "feeling": [
+    "静谧",
+    "神秘",
+    "温润"
+  ],
+  "caption_en": "The earth's shadow, warm upon the moon.",
+  "poem_lines": [
+    "地球的影子经过月亮，",
+    "夜晚便多了一层颜色。"
+  ],
+  "color_title": "铜红月影",
+  "color_swatches": [
+    {
+      "name": "铜月红",
+      "approx": "#B0685A"
+    },
+    {
+      "name": "月影褐",
+      "approx": "#6E4A44"
+    },
+    {
+      "name": "夜穹蓝",
+      "approx": "#1E2A40"
+    },
+    {
+      "name": "月缘银",
+      "approx": "#C9C2B8"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "满月夜进入地球影子的月食特写：月面部分或全部呈柔和红铜色，深蓝夜空与薄云；真实天文摄影质感，月面细节清晰、色彩不过饱和；避免霓虹红与魔幻血月，也不暗示每次月食都如此明显。",
+    "discovery_big": "夜半球相应区域的广角月食画面：铜红或偏暗的月亮与远山/城市剪影，体现需按 NASA 历表核对本地月出月落与阶段；写实克制，不承诺红月全食。",
+    "discovery_small": "月面细节与地球影子边缘的明暗过渡，或半影阶段非常微弱的变暗对比；诚实呈现半影月食的微弱，不夸张。",
+    "poem_bg": "深蓝夜空与一轮柔和铜红或微暗的满月，大面积留白，可叠浅色文字；不要过艳或巨大月亮。",
+    "color_texture": "月面色斑与铜红、月影褐、夜穹蓝的渐变纹理，低饱和；可参考月面环形山肌理，不用贴图感素材。",
+    "brand_notes_bg": "06 背景：月夜或暮色下的远山与云层实拍方向，上方约 65% 为较亮的灰蓝暮光天光与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的山脊与暗云，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NASA Science — An Almost Total Lunar Eclipse",
+      "title": "An Almost Total Lunar Eclipse",
+      "url": "https://science.nasa.gov/solar-system/moon/an-almost-total-lunar-eclipse/"
+    },
+    {
+      "publisher": "NASA Eclipses",
+      "title": "Eclipses",
+      "url": "https://science.nasa.gov/eclipses/"
+    }
+  ],
+  "notes": "月食发生在满月时，可见范围是地球夜半球的相应区域；必须按 NASA 历表核对本地月出/月落与各阶段时间。半影月食变暗可能很微弱，不要画成每次都是明显红月；本日期为内容排期，不代表当天发生月食。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -52,6 +52,10 @@ for md in ROOT.rglob("*.md"):
         target = target.strip().split("#", 1)[0]
         if not target or re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", target) or target.startswith("#"):
             continue
+        # Prompt templates contain example paths such as YYYY-MM-DD/cover.png;
+        # these are placeholders for the installed copy, not repository links.
+        if "YYYY-MM-DD" in target:
+            continue
         path = (md.parent / target).resolve()
         require(path.exists(), f"Broken local link in {md.relative_to(ROOT)}: {target}")
 

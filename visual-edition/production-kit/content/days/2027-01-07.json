@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-07",
+  "weekday": "THURSDAY",
+  "token": "01/07",
+  "date_en": "JANUARY 7, 2027",
+  "theme_zh": "环地平弧",
+  "theme_en": "Circumhorizontal Arc",
+  "cover_line": "A ribbon of fire, hidden in ice.",
+  "what_title": "什么是环地平弧？",
+  "what_body": "环地平弧是阳光穿过高空、水平取向的板状冰晶折射形成的彩色弧。它常被俗称为“火彩虹”，但它不是火，也不是普通的彩虹。",
+  "where_items": [
+    "太阳高度超过 58°",
+    "高空板状冰晶",
+    "中低纬度近正午"
+  ],
+  "where_note": "太阳高度必须超过 58°，约 68° 时通常最明亮；纬度约 55° 以上通常看不到；不要直视太阳；“火彩虹”只是俗称。",
+  "feeling": [
+    "轻盈",
+    "火彩",
+    "珍贵"
+  ],
+  "caption_en": "A fire that is only light.",
+  "poem_lines": [
+    "天空把一小段彩虹，",
+    "放在了云的边缘。"
+  ],
+  "color_title": "云边火彩",
+  "color_swatches": [
+    {
+      "name": "虹彩蓝",
+      "approx": "#A9C0D4"
+    },
+    {
+      "name": "薄荷绿",
+      "approx": "#B8CDBF"
+    },
+    {
+      "name": "日光金",
+      "approx": "#D7C59E"
+    },
+    {
+      "name": "薄云白",
+      "approx": "#E5E2DB"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "高空薄卷云边缘一条水平的彩色光带（环地平弧），太阳高悬、天空明亮；冷蓝与浅彩，克制；不要火焰、不要普通彩虹。",
+    "discovery_big": "高空卷云与水平彩弧的宽幅视野，地平线或远山；真实大气光学感。",
+    "discovery_small": "卷云丝缕细节或高太阳光照下的薄云，冷白。",
+    "poem_bg": "淡蓝天空与一小段水平彩色弧，留白、安静。",
+    "color_texture": "板状冰晶或薄云微距的虹彩纹理，低饱和。",
+    "brand_notes_bg": "上亮下暗的晴空/暮色海岸或山脊实拍：上方约 65% 为浅蓝天空与淡淡水平云带，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗色山影或海面，承托白色中文。不要火焰；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是环地平弧现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "American Meteorological Society Glossary",
+      "title": "Circumhorizontal arc",
+      "url": "https://glossary.ametsoc.org/wiki/circumhorizontal-arc/"
+    }
+  ],
+  "notes": "俗称“火彩虹”但不是火，也不是普通彩虹；关键条件是太阳高度超过 58°，纬度约 55° 以上通常看不到。",
+  "day": 7,
+  "seed_entry": "07. 环地平弧（火彩虹）",
+  "seed_number": 7,
+  "seed_name": "环地平弧（火彩虹）",
+  "category": "天空与大气",
+  "cover_title": "环地平弧",
+  "seed_science_full": "环地平弧是阳光穿过高空、水平取向的板状冰晶折射形成的彩色弧。它常被俗称为“火彩虹”，但并不是火，也不是普通彩虹。",
+  "seed_romance": "天空把一小段彩虹，放在了云的边缘。",
+  "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

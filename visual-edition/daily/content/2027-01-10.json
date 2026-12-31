@@ -1,0 +1,73 @@
+{
+  "day": 10,
+  "date": "2027-01-10",
+  "weekday": "SUNDAY",
+  "token": "01/10",
+  "date_en": "JANUARY 10, 2027",
+  "seed_entry": "10. 乳状云",
+  "seed_number": 10,
+  "seed_name": "乳状云",
+  "category": "天空与大气",
+  "theme_zh": "乳状云",
+  "theme_en": "Mammatus Clouds",
+  "cover_title": "乳状云",
+  "cover_line": "Soft pockets hanging from the sky.",
+  "what_title": "什么是乳状云？",
+  "what_body": "乳状云是云底呈袋状或乳头状下垂的结构，常与强对流天气系统附近的云层相关，但它的出现本身并不意味着龙卷风即将发生。",
+  "seed_science_full": "乳状云是云底呈袋状或乳头状下垂的结构，常与强对流天气系统附近的云层相关。它本身并不意味着龙卷风即将发生。",
+  "seed_romance": "天空垂下许多柔软的口袋，像云在呼吸。",
+  "where_items": [
+    "雷暴砧状云底部",
+    "远距离观看",
+    "遵循天气警报"
+  ],
+  "where_note": "常见于雷暴砧状云底部，也可出现在其他云系；没有稳定的旅游季节。乳状云本身不产生恶劣天气，但可能伴随强雷暴，应远距离并遵循天气警报。",
+  "feeling": [
+    "柔软",
+    "奇幻",
+    "静谧"
+  ],
+  "caption_en": "The sky exhales soft pockets of cloud.",
+  "poem_lines": [
+    "天空垂下许多",
+    "柔软的口袋，像云在呼吸。"
+  ],
+  "color_title": "乳云暖金",
+  "color_swatches": [
+    {
+      "name": "暮霞粉",
+      "approx": "#D6B4AE"
+    },
+    {
+      "name": "云袋金",
+      "approx": "#D9BE95"
+    },
+    {
+      "name": "雷云灰",
+      "approx": "#808A96"
+    },
+    {
+      "name": "雨幕蓝",
+      "approx": "#5B6B7C"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "傍晚雷暴砧状云底部垂下一排排袋状乳状云，云底被落日照成暖金与粉橘，上方天空冷蓝灰；广角远望、地平线压低。避免出现龙卷风、漏斗云或末日特效，也不要画成棉花糖或气泡。",
+    "discovery_big": "宽幅暮色天空，乳状云袋状下垂、层层排列，云底暖光与深灰雨云交界清晰；下方是远处田野或城镇剪影。避免风暴追逐者入镜或人物冒险摆拍。",
+    "discovery_small": "单个云袋下垂的柔和细节，暖光与深灰的过渡质感；真实长焦、克制。避免做成平滑 CG 或立体泡泡。",
+    "poem_bg": "淡暖粉与灰蓝过渡的暮色云层，云袋隐约、大面积留白，适合叠深色文字；低饱和。避免过饱和的橘红晚霞。",
+    "color_texture": "傍晚云层与暖光的微距纹理，粉金、灰蓝与深雨云层次；柔和不刺眼。避免金属感或火焰纹理。",
+    "brand_notes_bg": "真实摄影：上方约 65% 为明亮的暮色天空与浅金粉云层，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的厚云与远山剪影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免前景过暗或整体过饱和导致字标与白字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NOAA National Weather Service Glossary",
+      "title": "Mammatus",
+      "url": "https://forecast.weather.gov/glossary.php?word=mammatus"
+    }
+  ],
+  "notes": "乳状云本身不意味着龙卷风，画面与文案都不要出现漏斗云或龙卷；它可能伴随强雷暴，观赏应远距离并遵循天气警报，不承诺可见。暮色金粉为克制造色，不整组霓虹。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

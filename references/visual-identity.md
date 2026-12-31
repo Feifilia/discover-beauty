@@ -1,5 +1,7 @@
 # Visual Identity — v1
 
+> **January 2027 visual edition:** the daily six-page visual system is specified in [`../visual-edition/production-kit/VISUAL_SYSTEM_SPEC.md`](../visual-edition/production-kit/VISUAL_SYSTEM_SPEC.md) and built in [`../visual-edition/`](../visual-edition/README.md). When a user asks for the visual edition, follow that specification and its per-day credits; this document remains the general editorial-direction reference for the Skill.
+
 ## Editorial direction
 
 Discover Beauty should feel like a private natural-art journal: editorial composition with the confidence of an art magazine, balanced by the warmth and restraint of contemporary Eastern natural aesthetics.

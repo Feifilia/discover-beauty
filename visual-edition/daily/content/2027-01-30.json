@@ -1,0 +1,73 @@
+{
+  "day": 30,
+  "date": "2027-01-30",
+  "weekday": "SATURDAY",
+  "token": "01/30",
+  "date_en": "JANUARY 30, 2027",
+  "seed_entry": "30. 流星雨",
+  "seed_number": 30,
+  "seed_name": "流星雨",
+  "category": "天文与宇宙",
+  "theme_zh": "流星雨",
+  "theme_en": "Meteor Shower",
+  "cover_title": "流星雨",
+  "cover_line": "Old dust, lit for a passing second.",
+  "what_title": "什么是流星雨？",
+  "what_body": "当地球穿过彗星或小行星留下的尘埃流时，颗粒进入大气并因高速运动而发光，通常形成流星雨；观测窗口取决于具体流星雨每年的峰值日期。",
+  "seed_science_full": "流星雨通常发生在地球穿过彗星或小行星留下的尘埃流时，颗粒进入大气并因高速运动产生发光现象。",
+  "seed_romance": "夜空经过一片旧彗星留下的尘埃，便有了短暂的光。",
+  "where_items": [
+    "远离光污染",
+    "天空晴朗月光弱",
+    "深夜至黎明前"
+  ],
+  "where_note": "观测窗口取决于具体流星雨每年的峰值日期；选择远离光污染、天空晴朗且月光较弱的地点，通常在辐射点升高后的深夜至黎明前更有利。",
+  "feeling": [
+    "浪漫",
+    "短暂",
+    "辽阔"
+  ],
+  "caption_en": "Brief light from an old comet's dust.",
+  "poem_lines": [
+    "夜空经过旧彗星的尘埃，",
+    "便有了短暂的光。"
+  ],
+  "color_title": "彗尘微光",
+  "color_swatches": [
+    {
+      "name": "夜空深蓝",
+      "approx": "#1F2C45"
+    },
+    {
+      "name": "流星暖白",
+      "approx": "#E6DCC8"
+    },
+    {
+      "name": "星光银",
+      "approx": "#BFC7D1"
+    },
+    {
+      "name": "地平靛",
+      "approx": "#3A4666"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "远离光污染的暗夜星空，长曝光下几道细而短的流星划过，银河或暗色山脊剪影作底；真实天文摄影质感，流星稀疏克制，避免密集烟花式火球雨与夸张拖尾，不承诺当晚可见。",
+    "discovery_big": "开阔荒野或高地的暗夜，辐射点附近星空与数道流星，地面压暗、天空层次细腻；无城市光污染；写实安静，展示远离光污染与晴朗月光弱的条件。",
+    "discovery_small": "单帧流星划过树梢或远山上空，或星点密布的夜空细节；克制写实，不合成过多流星。",
+    "poem_bg": "深蓝夜空与一两条极淡的流星痕，大面积留白，可叠浅色文字；避免密集光点与夸张光效。",
+    "color_texture": "夜空渐变、星点与长曝光星轨的细腻纹理，深蓝到暖白，低饱和；不用现成星座贴图。",
+    "brand_notes_bg": "06 背景：暮色将尽或黎明前的开阔旷野星空实拍方向，上方约 65% 为较亮的蓝紫暮光天空与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的远山与旷野剪影，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NASA Science — Meteor Showers",
+      "title": "Meteor Showers",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/"
+    }
+  ],
+  "notes": "观测窗口取决于具体流星雨每年的峰值日期，本日期为内容排期，不代表当晚有流星雨峰值；需远离光污染、天空晴朗且月光弱，辐射点升高后的深夜至黎明前更有利。配图不夸大成分密集流星雨或火球雨。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -36,6 +36,10 @@ The experience should begin with wonder, then offer enough context to deepen it.
 6. **Respect the world and its observers.** Include safety, access, ecological care, privacy, attribution, and image-rights notes where relevant.
 7. **A little is enough.** The default daily experience should feel like a small gift, not a research assignment.
 
+### January 2027 visual edition
+
+For January 2027 the project also offers a visual form of the same promise: one six-page sheet per day, led by a cover image and a short poetic line. It keeps the same principles — wonder first, honest labels, no manufactured urgency — and adds explicit image provenance. Ready days are delivered from `visual-edition/daily/`; if a day's visuals are still being made, the text version arrives instead and says so. AI-generated visuals are labelled and are never presented as documentary photographs. See [`visual-edition/README.md`](visual-edition/README.md).
+
 ## The daily experience
 
 A typical Daily Wonder contains:

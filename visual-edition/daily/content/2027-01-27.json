@@ -1,0 +1,78 @@
+{
+  "day": 27,
+  "date": "2027-01-27",
+  "weekday": "WEDNESDAY",
+  "token": "01/27",
+  "date_en": "JANUARY 27, 2027",
+  "seed_entry": "27. 卡塔通博闪电",
+  "seed_number": 27,
+  "seed_name": "卡塔通博闪电",
+  "category": "天空与大气",
+  "theme_zh": "卡塔通博闪电",
+  "theme_en": "Catatumbo Lightning",
+  "cover_title": "卡塔通博闪电",
+  "cover_line": "The distant sky keeps lighting up.",
+  "what_title": "什么是卡塔通博闪电？",
+  "what_body": "委内瑞拉马拉开波湖西南部附近，因地形、湿度与大气条件等因素，雷暴活动较频繁；其频率随季节和气候条件而变化。",
+  "seed_science_full": "委内瑞拉马拉开波湖西南部附近因地形、湿度和大气条件等因素，雷暴活动较频繁。其频率随季节和气候条件变化。",
+  "seed_romance": "有些夜晚，远方的天空会反复亮起。",
+  "where_items": [
+    "马拉开波湖西南部",
+    "雷暴强度逐年变化",
+    "不建议暴雨中追逐"
+  ],
+  "where_note": "委内瑞拉马拉开波湖西南部附近是著名区域；雷暴活动受地形、湿度和季节性气候影响，具体强度与年份变化。雷暴危险，不建议在暴雨、岸边开阔地或船上追逐观赏。",
+  "feeling": [
+    "震撼",
+    "敬畏",
+    "遥远"
+  ],
+  "caption_en": "Some nights are written in flashes.",
+  "poem_lines": [
+    "有些夜晚，",
+    "远方的天空会反复亮起。"
+  ],
+  "color_title": "夜雷湖光",
+  "color_swatches": [
+    {
+      "name": "夜雷蓝",
+      "approx": "#2E3B50"
+    },
+    {
+      "name": "电光紫白",
+      "approx": "#C9C6DC"
+    },
+    {
+      "name": "湖面灰青",
+      "approx": "#4A6167"
+    },
+    {
+      "name": "远天微橙",
+      "approx": "#C29A72"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "仅用官方/科研影像风格：马拉开波湖西南部上空远处的雷暴云与云中闪电，暗蓝雨幕、远岸与湖面剪影；不出现游客在暴雨、岸边开阔地或船上追逐的画面，不承诺闪电频率或可见性；避免把闪电画成连续不断的霓虹光。",
+    "discovery_big": "仅用官方/科研影像风格的宽幅雷暴云砧与远处闪电，湖面低反光、夜空层次；保持远距离与安全距离感，不设计观景游客或船只靠近闪电。",
+    "discovery_small": "仅用官方/科研影像风格：雷暴云结构细节、雨幕，或卫星/雷达云图纹理；冷暗克制的蓝紫色，不出现游客与危险摆拍。",
+    "poem_bg": "仅用官方/科研影像风格：暗蓝紫的远方雷暴夜空与云隙微光，湖面在下方压暗，大面积留白可叠浅色文字；不出现游客，避免闪电占满画面与冒险元素。",
+    "color_texture": "仅用官方/科研影像风格：雷暴云体、雨幕或卫星云图的纹理，低饱和蓝紫与一点暖橙天光；不出现游客，避免虚构电弧图腾。",
+    "brand_notes_bg": "06 背景：暮色或蓝调时刻的远方雷暴云远景实拍方向，上方约 65% 为较亮的灰蓝天光与云砧亮边，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的湖岸与雨幕，承托白色中文「与美好，不期而遇。」。仅用官方/科研影像风格、不出现游客；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Geophysical Research Letters (2025)",
+      "title": "Catatumbo lightning",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JD044030"
+    },
+    {
+      "publisher": "Journal of Atmospheric and Solar-Terrestrial Physics (2012)",
+      "title": "Catatumbo lightning",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364682612000272"
+    }
+  ],
+  "notes": "雷暴危险，观赏提示保留种子原文：不建议在暴雨、岸边开阔地或船上追逐观赏，也不承诺闪电频率或可见性。配图仅用官方/科研影像风格，不出现游客接近危险区或冒险摆拍；本日期为内容排期，不代表当日雷暴强度。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -1,0 +1,73 @@
+{
+  "day": 18,
+  "date": "2027-01-18",
+  "weekday": "MONDAY",
+  "token": "01/18",
+  "date_en": "JANUARY 18, 2027",
+  "seed_entry": "18. 火体虫发光",
+  "seed_number": 18,
+  "seed_name": "火体虫发光",
+  "category": "海洋与水",
+  "theme_zh": "火体虫发光",
+  "theme_en": "Pyrosome Bioluminescence",
+  "cover_title": "火体虫发光",
+  "cover_line": "A string of slow lights in the sea.",
+  "what_title": "什么是火体虫发光？",
+  "what_body": "火体虫（Pyrosomes）是由许多个体组成的群体被囊动物，有些种类能发出生物光；它们并不是真正的水母。",
+  "seed_science_full": "火体虫（Pyrosomes）是由许多个体组成的群体被囊动物，有些种类能够发出生物光。它们并非真正的水母。",
+  "seed_romance": "海里有些生命，像一串缓慢漂浮的灯。",
+  "where_items": [
+    "洋流与水团影响",
+    "无可靠年度窗口",
+    "需水下观察记录"
+  ],
+  "where_note": "分布受洋流和水团影响，局部海域会出现数量变化；没有可靠的年度观赏窗口，通常需要水下观察或科研记录，不应承诺岸边可见。",
+  "feeling": [
+    "幽蓝",
+    "漂浮",
+    "神秘"
+  ],
+  "caption_en": "Quiet lights drifting through the blue.",
+  "poem_lines": [
+    "海里有些生命，",
+    "像一串缓慢漂浮的灯。"
+  ],
+  "color_title": "深海浮光",
+  "color_swatches": [
+    {
+      "name": "幽光青",
+      "approx": "#66B7B5"
+    },
+    {
+      "name": "深水蓝",
+      "approx": "#244A5E"
+    },
+    {
+      "name": "雾海蓝",
+      "approx": "#6E93A3"
+    },
+    {
+      "name": "浅水青",
+      "approx": "#B4D3D2"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "深蓝海水中一串半透明的管状火体虫群体，幽青生物光沿群体隐约亮起，周围有细微悬浮颗粒；水下科研影像质感，安静。避免画成水母、海蛇、霓虹灯串或卡通发光。",
+    "discovery_big": "宽幅水下画面：火体虫群体在深蓝海水中缓慢漂浮，背景渐暗，远处有细小鱼群与悬浮颗粒；冷调、低饱和。避免夸张发光、卡通化与游客触摸。",
+    "discovery_small": "火体虫群体表面微距，可见由许多个体组成的管壁质感与微弱幽光；科研影像风格。避免画成单体水母、珊瑚或霓虹灯。",
+    "poem_bg": "深蓝到青蓝的平静海水渐变，几粒悬浮微粒与一丝柔光，大面积留白可叠文字。避免过亮、荧光过饱和与鱼群抢镜。",
+    "color_texture": "海水与生物光的纹理：幽光青、深水蓝、雾海蓝与浅水青的细腻层次；真实水体感。避免霓虹渐变、亮片或抽象光斑。",
+    "brand_notes_bg": "上亮下暗的海水实拍/调色背景：上方约 65% 为明亮通透的浅海蓝绿天光，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深海蓝，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；不出现人物，不安排游客下水；避免顶部过暗或底部过亮导致文字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NOAA Fisheries",
+      "title": "Pyrosomes",
+      "url": "https://cd3-www.fisheries.noaa.gov/science-blog/pyrosomes"
+    }
+  ],
+  "notes": "火体虫不是水母；只有部分种类能发光，分布受洋流和水团影响，没有可靠的年度观赏窗口，不应承诺岸边可见。影像按水下观察或科研记录处理，不设计游客下水、触摸或把群体画成霓虹灯串。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

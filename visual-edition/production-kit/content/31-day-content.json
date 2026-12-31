@@ -1,0 +1,2442 @@
+{
+  "version": "2027-01-31day-content-v1",
+  "generated": "2026-12-31",
+  "status_note": "01–07 为定稿内容；08–31 为待复核稿：科学解释/观赏提示来自已审校的种子库原文，创意字段（英文句、诗、色名、色卡、图意）为初稿。发布前请由主编辑复核。",
+  "rules_ref": "VISUAL_SYSTEM_SPEC.md",
+  "order_ref": "content/month-2027-01-order.json",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "weekday": "FRIDAY",
+      "token": "01/01",
+      "date_en": "JANUARY 1, 2027",
+      "theme_zh": "贝母云",
+      "theme_en": "Nacreous Clouds",
+      "cover_line": "A sky made of pearls.",
+      "what_title": "什么是贝母云？",
+      "what_body": "贝母云（Nacreous Clouds）是一种出现在极地平流层的罕见云，由极冷的冰晶在阳光下产生衍射，呈现出珍珠般的彩色光泽。",
+      "where_items": [
+        "高纬度地区",
+        "冬季至初春",
+        "日出前或日落后"
+      ],
+      "where_note": "形成需要极冷的平流层条件，目击并不常见；日出前或日落后、太阳位于地平线下数度时更容易显色。",
+      "feeling": [
+        "惊喜",
+        "浪漫",
+        "珍珠虹彩"
+      ],
+      "caption_en": "In the coldest corners of the sky, beauty appears in the most unexpected way.",
+      "poem_lines": [
+        "有些美好，",
+        "隔着山海，也会抵达。"
+      ],
+      "color_title": "珍珠虹彩",
+      "color_swatches": [
+        {
+          "name": "雾蓝",
+          "approx": "#BBC4CE"
+        },
+        {
+          "name": "灰苔绿",
+          "approx": "#BCC4BD"
+        },
+        {
+          "name": "浅砂金",
+          "approx": "#D8C5B0"
+        },
+        {
+          "name": "石灰灰",
+          "approx": "#CDC9C2"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "蓝灰暮色天空中的珍珠虹彩贝母云，下方深色雪山；大面积天空留白；安静、空灵、低饱和；即基准图封面。",
+        "discovery_big": "横向展开的贝母云与珍珠虹彩；柔和的蓝灰天空。",
+        "discovery_small": "远山之上的低空与薄云，或雪原细节；冷调、安静。",
+        "poem_bg": "淡蓝灰与浅粉虹彩的柔和天空，大量留白。",
+        "color_texture": "珍珠母/贝壳的蓝灰、米金与虹彩微距纹理。",
+        "brand_notes_bg": "保持原版 06（雾山、文字与结构原样）；本张为原稿基准日，未换背景。"
+      },
+      "source_refs": [
+        {
+          "publisher": "WMO International Cloud Atlas",
+          "title": "Nacreous clouds",
+          "url": "https://cloudatlas.wmo.int/en/nacreous-clouds.html"
+        },
+        {
+          "publisher": "Met Office",
+          "title": "Unusual cloud formations",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations"
+        }
+      ],
+      "notes": "基准日；已按 2026-12-31 最新规则重出「原稿调整版」：封面删掉 001 — 序号、右上 · 01/01、内页页眉 01/01、左下 JANUARY 1, 2027；06 保持原版。见 samples/2027-01-01/（旧 01.01 点号版归档在 superseded-dot-token/）。色卡按锚点实际 4 枚校正。",
+      "brand_notes_bg": {
+        "rule": "06 Brand Notes 保持原版版式、文字与结构；每天只替换背景图。",
+        "day1": "2027-01-01 为原稿基准日，06 保持原版雾山（未替换）。"
+      },
+      "day": 1,
+      "seed_entry": "01. 贝母云",
+      "seed_number": 1,
+      "seed_name": "贝母云",
+      "category": "天空与大气",
+      "cover_title": "贝母云",
+      "seed_science_full": "贝母云（极地平流层云）形成于非常寒冷的平流层，细小冰晶对光产生衍射与干涉，形成珍珠般的虹彩，常呈现粉色、紫色等色彩。它们常在高纬度冬季、日落后或日出前被看见。",
+      "seed_romance": "有些光，要等太阳落下去才肯出现。",
+      "poem_source": "原版锚点确认版诗句（原版 贝母云；种子 01 浪漫句为另一版本，未替换原版）",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "SATURDAY",
+      "token": "01/02",
+      "date_en": "JANUARY 2, 2027",
+      "theme_zh": "荧光海岸",
+      "seed_entry": "17. 荧光海（海洋生物发光）",
+      "seed_name": "荧光海（海洋生物发光）",
+      "theme_en": "Bioluminescent Coast",
+      "cover_line": "Where the waves keep starlight.",
+      "what_title": "什么是荧光海岸？",
+      "what_body": "荧光海岸多由海水中的发光浮游生物受海浪或水流扰动而发出蓝光形成。并非所有发光海水都来自同一种生物，亮度也随种群、水温与海况而变。",
+      "where_items": [
+        "海湾或海岸",
+        "水温与海况合适",
+        "无月或月亮未升起"
+      ],
+      "where_note": "没有全球通用季节。以加州 Point Reyes / Tomales Bay 为例，夏秋、无月或月亮未升起的暗夜较有利；能否看到取决于当地发光生物种群、水温、海况与水体扰动，不承诺可见；不要触碰、饮用或涉入不明藻华水体。",
+      "feeling": [
+        "神秘",
+        "幽蓝",
+        "温柔"
+      ],
+      "caption_en": "Some light rises from the water, not the sky.",
+      "poem_lines": [
+        "有些浪花，",
+        "把星星借到了岸边。"
+      ],
+      "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+      "color_title": "荧光夜蓝",
+      "color_swatches": [
+        {
+          "name": "浮游蓝",
+          "approx": "#3D8DD2"
+        },
+        {
+          "name": "雾海蓝",
+          "approx": "#7897A5"
+        },
+        {
+          "name": "月光浅蓝",
+          "approx": "#C4D1D5"
+        },
+        {
+          "name": "深海夜蓝",
+          "approx": "#173E55"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "夜间海岸，海浪与礁石间发出电光蓝的生物光；暗色岩石或海岸剪影；大面积暗部与幽蓝光带；真实长曝光质感；不要用星空、银河或霓虹替代主题。",
+        "discovery_big": "宽幅夜间海岸：发光海水漫过礁石，远处有岸边灯火或暮色余光；冷蓝是唯一高饱和色。",
+        "discovery_small": "近岸浅水中受扰动的蓝色光点与水面反光；真实细节，不要夸张成蓝色灯泡。",
+        "poem_bg": "暮色或蓝调时刻的平静海面，天空占画面大部分，柔和留白，可叠深色文字；不要过粉。",
+        "color_texture": "夜间发光海水漫过礁石的蓝调纹理；电光蓝、雾蓝、浅月蓝与深海蓝的层次。",
+        "brand_notes_bg": "原版 06 文字/结构叠层 + Atahan Demir 暮光海岸实拍（Pexels #11623802，冷调校色 + 顶部轻雾）；上方约 65% 明亮承托深色字标，下方 y≈400–455 偏暗承托白色中文。仅换背景、不改文字与结构；氛围图，不是荧光海现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Smithsonian Ocean",
+          "title": "Six Ways to See Ocean Bioluminescence",
+          "url": "https://ocean.si.edu/ocean-life/six-ways-see-ocean-ocean-bioluminescence"
+        },
+        {
+          "publisher": "NOAA Ocean Exploration",
+          "title": "What is bioluminescence?",
+          "url": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/"
+        },
+        {
+          "publisher": "NPS Point Reyes National Seashore",
+          "title": "Other Life Forms — Dinoflagellates and Bioluminescence",
+          "url": "https://www.nps.gov/pore/learn/nature/otherlifeforms.htm"
+        }
+      ],
+      "photo_credits": [
+        {
+          "photographer": "Chasing Lyu",
+          "title": "Blue Lights over Rocks on Sea Coast",
+          "pexels_id": "26794597",
+          "url": "https://www.pexels.com/photo/blue-lights-over-rocks-on-sea-coast-26794597/",
+          "license": "Pexels License",
+          "used": "封面、发现页大图"
+        },
+        {
+          "photographer": "Maldives Local Adventure",
+          "title": "Mer sombre lac rive（Rasdhoo 夜间发光海浪）",
+          "pexels_id": "17272605",
+          "url": "https://www.pexels.com/photo/17272605/",
+          "license": "Pexels License",
+          "used": "发现页小图"
+        },
+        {
+          "photographer": "Magda Ehlers",
+          "title": "Peaceful Sunset over Calm Ocean Waters",
+          "pexels_id": "38943010",
+          "url": "https://www.pexels.com/photo/peaceful-sunset-over-calm-ocean-waters-38943010/",
+          "license": "Pexels License",
+          "used": "诗页底图（冷调校色，氛围图，非荧光海现场）"
+        },
+        {
+          "photographer": "Chasing Lyu",
+          "title": "View of Illuminated Blue Water",
+          "pexels_id": "26794598",
+          "url": "https://www.pexels.com/photo/view-of-illuminated-blue-water-26794598/",
+          "license": "Pexels License",
+          "used": "Color Collection 材质图"
+        },
+        {
+          "photographer": "Atahan Demir",
+          "title": "Silhouette of Mountain during Sunset",
+          "pexels_id": "11623802",
+          "url": "https://www.pexels.com/photo/silhouette-of-mountain-during-sunset-11623802/",
+          "license": "Pexels License",
+          "used": "06 Brand Notes 背景（冷调校色 + 顶部轻雾；文字/结构仍为原版叠层）"
+        }
+      ],
+      "production_method": "2027-01-02 已按原版锚点版式重建一版样张（discover-beauty-day-02）：01–04 为 Pexels 授权真实摄影 + HTML/CSS 排版（03 冷调校色）；05 沿用原版（页眉 01/02）；06 原版文字/结构叠加层 + 新背景 Atahan Demir #11623802（冷调校色 + 顶部轻雾）。封面删序号、日期用 01/02。不是 ChatGPT 原图生成。待用户确认是否作为后续生产路线。",
+      "notes": "按用户 2026-12-31 确认：用仓库 31 条种子、仅调序，Day 2 与 Day 17 对调，Day 2 = 荧光海（封面题作「荧光海岸」），Day 17 = 夜光云。色卡按锚点实际 4 枚；出现条件按审校口径写成条件式，不把「夏秋」当作全球规律。封面删序号、日期用 01/02；06 保持原版文字/结构、只换背景。详细来源与 AI/实拍标注见 discover-beauty-day-02/SOURCES.md。",
+      "brand_notes_bg": {
+        "rule": "06 Brand Notes 保持原版版式、文字与结构；每天只替换背景图。",
+        "day2_photo": "Atahan Demir — Silhouette of Mountain during Sunset (#11623802, Pexels License)",
+        "grade": "饱和度 0.50、通道 R×0.94/G×0.99/B×1.08、暗部 +5%、gamma 0.90；顶部最高 30% 浅蓝灰雾渐隐至 y=400；原版深色字与白色中文均保持可读。",
+        "nature": "氛围图，不是荧光海现场；文字/线条为原版 AI 页叠层，背景为真实摄影（调色）。"
+      },
+      "day": 2,
+      "seed_number": 17,
+      "category": "海洋与水",
+      "cover_title": "荧光海岸",
+      "seed_science_full": "部分浮游生物受到机械刺激时会发出生物光，海浪或船桨扰动水体时可能出现蓝色闪光。并非所有发光海水都来自同一种生物。",
+      "seed_romance": "有些浪花，把星星借到了岸边。",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "SUNDAY",
+      "token": "01/03",
+      "date_en": "JANUARY 3, 2027",
+      "theme_zh": "幻日",
+      "theme_en": "Sun Dogs",
+      "cover_line": "A quiet companion beside the sun.",
+      "what_title": "什么是幻日？",
+      "what_body": "幻日通常出现在太阳两侧，是阳光穿过大气中的六角形冰晶后发生折射形成的亮斑，常与薄卷云或冰晶云相伴。",
+      "where_items": [
+        "太阳较低时",
+        "薄卷云或冰晶",
+        "极地 · 高山"
+      ],
+      "where_note": "不是冬季专属；太阳较低、空气中有冰晶或存在卷云时更易出现；避免直视太阳。",
+      "feeling": [
+        "清冷",
+        "惊喜",
+        "微光"
+      ],
+      "caption_en": "A little light, bent by ice.",
+      "poem_lines": [
+        "太阳身旁，",
+        "偶尔有两位安静的同行者。"
+      ],
+      "color_title": "幻日冰金",
+      "color_swatches": [
+        {
+          "name": "冰晶银",
+          "approx": "#C9D0D3"
+        },
+        {
+          "name": "日光金",
+          "approx": "#D9C69F"
+        },
+        {
+          "name": "晴空蓝",
+          "approx": "#9CB1C4"
+        },
+        {
+          "name": "寒雾白",
+          "approx": "#E4E2DC"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "低角度冬日太阳两侧各有一个明亮幻日，薄卷云与淡淡的晕弧可见；下雪原或暗树林剪影；大面积冷蓝灰天空；真实光学现象感，不要科幻双日。",
+        "discovery_big": "完整幻日与晕弧的宽幅天空，低太阳被云、树或山部分遮挡；冷调。",
+        "discovery_small": "雪面或结霜树枝的细小冰晶特写。",
+        "poem_bg": "淡冷天空中的幻日光点与薄云，柔和留白。",
+        "color_texture": "冰晶或霜花微距，冷白与浅金反光。",
+        "brand_notes_bg": "上亮下暗的冬日晨昏雪原/远山实拍：上方约 65% 为淡蓝灰天空与薄云，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗色雪林或山脊剪影，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是幻日现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Hong Kong Observatory",
+          "title": "Sun Dogs",
+          "url": "https://www.weather.gov.hk/en/education/earth-science/optical-phenomena/00140-sun-dogs.html"
+        },
+        {
+          "publisher": "Met Office",
+          "title": "Optical effects",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects"
+        }
+      ],
+      "notes": "与 22 度日晕相关但不同；幻日是太阳两侧亮斑，不要把两者画成同一个东西。",
+      "day": 3,
+      "seed_entry": "03. 幻日",
+      "seed_number": 3,
+      "seed_name": "幻日",
+      "category": "天空与大气",
+      "cover_title": "幻日",
+      "seed_science_full": "幻日通常出现在太阳两侧，是阳光穿过大气中的六角形冰晶后发生折射形成的亮斑。它常与薄卷云或冰晶云有关。",
+      "seed_romance": "太阳身旁，偶尔也会有两位安静的同行者。",
+      "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "MONDAY",
+      "token": "01/04",
+      "date_en": "JANUARY 4, 2027",
+      "theme_zh": "月虹",
+      "theme_en": "Moonbows",
+      "cover_line": "A rainbow borrowed from the moon.",
+      "what_title": "什么是月虹？",
+      "what_body": "月虹是月光经过空气中的水滴折射、反射和色散形成的彩虹。月光较弱，肉眼常只看见近乎白色的弧线，长曝光照片才更容易显出颜色。",
+      "where_items": [
+        "接近满月的夜晚",
+        "月光对侧的水雾",
+        "较暗的夜空"
+      ],
+      "where_note": "需要明亮月光、较低月高、月光对侧的水滴或瀑布雾气及较暗天空；优胜美地瀑布丰水期约 4–6 月是官方说明案例，不能保证每个满月夜出现；不要进入湿滑或封闭区域。",
+      "feeling": [
+        "静夜",
+        "朦胧",
+        "梦境"
+      ],
+      "caption_en": "A rainbow that only the night can lend.",
+      "poem_lines": [
+        "月亮没有发光，",
+        "却也能把彩虹留在夜里。"
+      ],
+      "color_title": "月虹银蓝",
+      "color_swatches": [
+        {
+          "name": "月光银",
+          "approx": "#CCD3D6"
+        },
+        {
+          "name": "夜雾蓝",
+          "approx": "#6C7F95"
+        },
+        {
+          "name": "瀑布白",
+          "approx": "#E1E6E5"
+        },
+        {
+          "name": "深靛蓝",
+          "approx": "#40546B"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "夜间瀑布或山间水雾上方一道浅淡的月虹弧线，接近满月的月亮在高处；深蓝灰夜空、银白雾；低饱和，不能像白天彩虹。",
+        "discovery_big": "暗夜瀑布与雾气，微弱月虹弧；写实长曝光质感。",
+        "discovery_small": "月光下的水面、潮湿岩石或雾气细节，暗调。",
+        "poem_bg": "深蓝灰夜色与微白雾，安静、神秘、大量留白。",
+        "color_texture": "水雾或湿润石面反光纹理，冷银蓝。",
+        "brand_notes_bg": "上亮下暗的月夜瀑布/湖面实拍：上方约 65% 为银蓝雾光与浅夜空，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗色岩壁、岸线或林影，承托白色中文。冷调低饱和；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是月虹现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "National Geographic Education",
+          "title": "Rainbow",
+          "url": "https://education.nationalgeographic.org/resource/rainbow/"
+        },
+        {
+          "publisher": "timeanddate",
+          "title": "Moonbows",
+          "url": "https://www.timeanddate.com/astronomy/moonbows.html"
+        }
+      ],
+      "notes": "月虹很暗，照片可以显色但肉眼多为近白弧线；不要画成白天的鲜艳彩虹。",
+      "day": 4,
+      "seed_entry": "04. 月虹",
+      "seed_number": 4,
+      "seed_name": "月虹",
+      "category": "天空与大气",
+      "cover_title": "月虹",
+      "seed_science_full": "月虹是月光经过空气中的水滴折射、反射和色散形成的彩虹。由于月光较弱，肉眼常看到近乎白色的弧线，相机长曝光可能记录到更多颜色。",
+      "seed_romance": "月亮没有发光，却也能把彩虹留在夜里。",
+      "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "TUESDAY",
+      "token": "01/05",
+      "date_en": "JANUARY 5, 2027",
+      "theme_zh": "钻石尘",
+      "theme_en": "Diamond Dust",
+      "cover_line": "The air itself begins to sparkle.",
+      "what_title": "什么是钻石尘？",
+      "what_body": "钻石尘由悬浮在近地面空气中的微小冰晶组成，阳光照射时会闪闪发亮，常发生在非常寒冷、相对稳定的空气中。",
+      "where_items": [
+        "晴朗、平静、严寒",
+        "极地 · 高山",
+        "约低于 −10°C"
+      ],
+      "where_note": "WMO 指出常见于晴朗、平静、寒冷环境，典型气温低于约 −10°C；阳光照射时更容易看见闪光；不要把普通降雪或雾误认作钻石尘。",
+      "feeling": [
+        "凛冽",
+        "晶莹",
+        "静默"
+      ],
+      "caption_en": "Tiny crystals of ice, caught in the winter light.",
+      "poem_lines": [
+        "晴朗的空气里，",
+        "也会落下一场细小的雪。"
+      ],
+      "color_title": "霜晶微光",
+      "color_swatches": [
+        {
+          "name": "霜晶白",
+          "approx": "#E2E5E4"
+        },
+        {
+          "name": "寒空蓝",
+          "approx": "#8EA7BD"
+        },
+        {
+          "name": "霜银",
+          "approx": "#BFC6C9"
+        },
+        {
+          "name": "浅金",
+          "approx": "#D4C6AA"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "极寒晴朗清晨，低角度阳光照亮空气中悬浮的细冰晶，像细小钻石闪烁；雪地或暗树剪影；冷蓝白，干净、克制。",
+        "discovery_big": "阳光中闪烁的钻石尘，广角霜原或雪地；真实的微小光点，不要假亮片。",
+        "discovery_small": "树枝、衣物或睫毛上的霜晶微距细节。",
+        "poem_bg": "浅冷灰蓝的冬日雪原与光点，大面积留白。",
+        "color_texture": "冰晶或霜面微距，细碎光点与冷银纹理。",
+        "brand_notes_bg": "上亮下暗的极寒清晨雪原实拍：上方约 65% 为泛白冷蓝天空与低阳光薄雾，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗雪丘或林线，承托白色中文。冷银蓝调；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是钻石尘现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "WMO International Cloud Atlas",
+          "title": "Diamond dust",
+          "url": "https://cloudatlas.wmo.int/en/diamond-dust.html"
+        }
+      ],
+      "notes": "钻石尘是近地面微小冰晶，不是普通降雪；不要画成亮片或魔法粉。",
+      "day": 5,
+      "seed_entry": "05. 钻石尘",
+      "seed_number": 5,
+      "seed_name": "钻石尘",
+      "category": "冰雪与极地",
+      "cover_title": "钻石尘",
+      "seed_science_full": "钻石尘由悬浮在近地面空气中的微小冰晶组成，阳光照射时会闪闪发亮。它常发生在非常寒冷、相对稳定的空气中。",
+      "seed_romance": "晴朗的空气里，也会落下一场细小的雪。",
+      "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "WEDNESDAY",
+      "token": "01/06",
+      "date_en": "JANUARY 6, 2027",
+      "theme_zh": "22 度日晕",
+      "theme_en": "22° Halo",
+      "cover_line": "A quiet ring around the sun.",
+      "what_title": "什么是 22 度日晕？",
+      "what_body": "22 度日晕是围绕太阳或月亮的光环，通常由高空卷云中的六角形冰晶折射形成；它与太阳两侧的幻日相关，但不是同一种现象。",
+      "where_items": [
+        "高空卷云或卷层云",
+        "太阳或月亮较亮时",
+        "薄云覆盖天空"
+      ],
+      "where_note": "高空卷云或卷层云含六角冰晶时可见；不是可靠的天气预报；不要直视太阳，可用建筑或树遮挡后观察。",
+      "feeling": [
+        "圆满",
+        "清冷",
+        "澄明"
+      ],
+      "caption_en": "A perfect circle, drawn by ice and light.",
+      "poem_lines": [
+        "有时天空会替太阳",
+        "画一个看不见的圆。"
+      ],
+      "color_title": "日晕冰环",
+      "color_swatches": [
+        {
+          "name": "冰晶白",
+          "approx": "#E5E3DD"
+        },
+        {
+          "name": "日晕金",
+          "approx": "#D6C49D"
+        },
+        {
+          "name": "晴空蓝",
+          "approx": "#9BB3C7"
+        },
+        {
+          "name": "薄云灰",
+          "approx": "#C9CAC7"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "薄卷云天空，太阳周围一圈完整的 22 度晕环；太阳可被树或建筑局部遮挡；冷蓝灰调，安静；不是魔法阵或霓虹圆圈。",
+        "discovery_big": "清晰的 22 度日晕与薄云，地面雪或山作为比例；真实天空质感。",
+        "discovery_small": "卷云或卷层云细节，或月晕；冷调。",
+        "poem_bg": "淡色薄云天空与柔和光环片段，大面积留白。",
+        "color_texture": "六角冰晶或霜的微距纹理，冷白与浅金。",
+        "brand_notes_bg": "上亮下暗的薄云天空与雪原/远山实拍：上方约 65% 为明亮浅灰蓝天空（淡淡薄云，不要求出现晕环），承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗山脊或雪林，承托白色中文。避免直视太阳；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是日晕现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Met Office",
+          "title": "Optical effects",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects"
+        },
+        {
+          "publisher": "Royal Meteorological Society",
+          "title": "Haloes and sun dogs",
+          "url": "https://www.rmets.org/metmatters/haloes-and-sun-dogs"
+        }
+      ],
+      "notes": "22 度日晕是完整光环，幻日是两侧亮斑；不要混同。图中不要出现直视太阳的人眼特写。",
+      "day": 6,
+      "seed_entry": "06. 22 度日晕",
+      "seed_number": 6,
+      "seed_name": "22度日晕",
+      "category": "天空与大气",
+      "cover_title": "22 度日晕",
+      "seed_science_full": "22度日晕是围绕太阳或月亮的光环，通常由高空卷云中的六角形冰晶折射形成。它与出现在太阳两侧的幻日（parhelia）是相关但不同的光学现象。它不是天气预报的确定信号。",
+      "seed_romance": "有时天空会替太阳画一个看不见的圆。",
+      "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "THURSDAY",
+      "token": "01/07",
+      "date_en": "JANUARY 7, 2027",
+      "theme_zh": "环地平弧",
+      "theme_en": "Circumhorizontal Arc",
+      "cover_line": "A ribbon of fire, hidden in ice.",
+      "what_title": "什么是环地平弧？",
+      "what_body": "环地平弧是阳光穿过高空、水平取向的板状冰晶折射形成的彩色弧。它常被俗称为“火彩虹”，但它不是火，也不是普通的彩虹。",
+      "where_items": [
+        "太阳高度超过 58°",
+        "高空板状冰晶",
+        "中低纬度近正午"
+      ],
+      "where_note": "太阳高度必须超过 58°，约 68° 时通常最明亮；纬度约 55° 以上通常看不到；不要直视太阳；“火彩虹”只是俗称。",
+      "feeling": [
+        "轻盈",
+        "火彩",
+        "珍贵"
+      ],
+      "caption_en": "A fire that is only light.",
+      "poem_lines": [
+        "天空把一小段彩虹，",
+        "放在了云的边缘。"
+      ],
+      "color_title": "云边火彩",
+      "color_swatches": [
+        {
+          "name": "虹彩蓝",
+          "approx": "#A9C0D4"
+        },
+        {
+          "name": "薄荷绿",
+          "approx": "#B8CDBF"
+        },
+        {
+          "name": "日光金",
+          "approx": "#D7C59E"
+        },
+        {
+          "name": "薄云白",
+          "approx": "#E5E2DB"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "高空薄卷云边缘一条水平的彩色光带（环地平弧），太阳高悬、天空明亮；冷蓝与浅彩，克制；不要火焰、不要普通彩虹。",
+        "discovery_big": "高空卷云与水平彩弧的宽幅视野，地平线或远山；真实大气光学感。",
+        "discovery_small": "卷云丝缕细节或高太阳光照下的薄云，冷白。",
+        "poem_bg": "淡蓝天空与一小段水平彩色弧，留白、安静。",
+        "color_texture": "板状冰晶或薄云微距的虹彩纹理，低饱和。",
+        "brand_notes_bg": "上亮下暗的晴空/暮色海岸或山脊实拍：上方约 65% 为浅蓝天空与淡淡水平云带，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗色山影或海面，承托白色中文。不要火焰；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是环地平弧现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "American Meteorological Society Glossary",
+          "title": "Circumhorizontal arc",
+          "url": "https://glossary.ametsoc.org/wiki/circumhorizontal-arc/"
+        }
+      ],
+      "notes": "俗称“火彩虹”但不是火，也不是普通彩虹；关键条件是太阳高度超过 58°，纬度约 55° 以上通常看不到。",
+      "day": 7,
+      "seed_entry": "07. 环地平弧（火彩虹）",
+      "seed_number": 7,
+      "seed_name": "环地平弧（火彩虹）",
+      "category": "天空与大气",
+      "cover_title": "环地平弧",
+      "seed_science_full": "环地平弧是阳光穿过高空、水平取向的板状冰晶折射形成的彩色弧。它常被俗称为“火彩虹”，但并不是火，也不是普通彩虹。",
+      "seed_romance": "天空把一小段彩虹，放在了云的边缘。",
+      "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+      "content_status": "final",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+    },
+    {
+      "day": 8,
+      "date": "2027-01-08",
+      "weekday": "FRIDAY",
+      "token": "01/08",
+      "date_en": "JANUARY 8, 2027",
+      "seed_entry": "08. 虹彩云",
+      "seed_number": 8,
+      "seed_name": "虹彩云",
+      "category": "天空与大气",
+      "theme_zh": "虹彩云",
+      "theme_en": "Iridescent Clouds",
+      "cover_title": "虹彩云",
+      "cover_line": "Clouds wear a thin shell of colour.",
+      "what_title": "什么是虹彩云？",
+      "what_body": "虹彩云的颜色来自云中微小水滴或冰晶对光的衍射，常呈现柔和的粉色、绿色等色彩，多出现在太阳附近的薄云中。",
+      "seed_science_full": "虹彩云的颜色来自云中微小水滴或冰晶对光的衍射，常呈现柔和的粉色、绿色等色彩。它通常出现在太阳附近的薄云中。",
+      "seed_romance": "云边缘有时会像一层薄薄的贝壳。",
+      "where_items": [
+        "微滴大小均匀",
+        "靠近太阳视角",
+        "用建筑遮挡太阳"
+      ],
+      "where_note": "薄云、大小较均匀的微小水滴或冰晶，以及靠近太阳的视角有利于观察。观察时用建筑物遮挡太阳，切勿直视太阳。",
+      "feeling": [
+        "轻盈",
+        "幻彩",
+        "温柔"
+      ],
+      "caption_en": "A shell of colour, worn by the cloud.",
+      "poem_lines": [
+        "云边缘有时会像",
+        "一层薄薄的贝壳。"
+      ],
+      "color_title": "虹彩薄云",
+      "color_swatches": [
+        {
+          "name": "云母粉",
+          "approx": "#D8BFC4"
+        },
+        {
+          "name": "薄云绿",
+          "approx": "#B9CDBF"
+        },
+        {
+          "name": "天光蓝",
+          "approx": "#A9C1D2"
+        },
+        {
+          "name": "暮云灰",
+          "approx": "#7F8C96"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "薄云边缘浮现柔和的粉、绿、浅金虹彩，太阳被建筑屋檐或山脊遮挡，只露出带虹彩的薄云；冷蓝灰天空、低饱和、大面积留白。避免把整片云涂成彩虹、避免霓虹饱和，也不要出现直视太阳的人眼。",
+        "discovery_big": "太阳附近的薄云横贯画面，云缘有细窄的粉绿衍射色带，下方压一条远山或屋顶剪影作比例；真实光学质感。避免太阳直射镜头产生夸张光斑，也不要做成极光或彩绘效果。",
+        "discovery_small": "高积云或卷云边缘的局部虹彩特写，色彩细腻、粉绿相间，背景为浅蓝灰天空；安静、克制。避免高饱和渐变和明显后期笔触。",
+        "poem_bg": "淡粉绿虹彩与浅蓝灰天空柔和过渡，云层轻薄、大面积留白，可叠深色文字；低饱和、通透。避免强对比和抢眼色彩。",
+        "color_texture": "贝壳内壁或薄云微距的珠光纹理，粉、绿、蓝灰层次柔和；低饱和、通透。避免金属镭射感和纯霓虹色。",
+        "brand_notes_bg": "真实摄影：上方约 65% 为明亮的浅蓝灰薄云天空，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的云影与远山，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免整幅过暗、过饱和或使用未授权图片。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Hong Kong Observatory",
+          "title": "Iridescent cloud",
+          "url": "https://www.weather.gov.hk/en/education/weather/clouds/00467-iridescent-cloud.html"
+        },
+        {
+          "publisher": "NOAA NESDIS",
+          "title": "What are rainbow clouds?",
+          "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-are-rainbow-clouds"
+        }
+      ],
+      "notes": "虹彩云靠微小水滴或冰晶对光的衍射显色，不是整片彩虹；观赏时用建筑遮挡太阳，画面不出现直视太阳的人眼。色卡以低饱和粉绿灰为主，保留柔和虹彩感，不做霓虹。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 9,
+      "date": "2027-01-09",
+      "weekday": "SATURDAY",
+      "token": "01/09",
+      "date_en": "JANUARY 9, 2027",
+      "seed_entry": "09. 布罗肯幽灵",
+      "seed_number": 9,
+      "seed_name": "布罗肯幽灵",
+      "category": "天空与大气",
+      "theme_zh": "布罗肯幽灵",
+      "theme_en": "Brocken Spectre",
+      "cover_title": "布罗肯幽灵",
+      "cover_line": "Your shadow, a giant in the mist.",
+      "what_title": "什么是布罗肯幽灵？",
+      "what_body": "当观察者背对太阳，影子投到雾或云上时可能被放大，形成被称为布罗肯幽灵的影像；若周围水滴产生光环，还会出现类似光冠的彩环。",
+      "seed_science_full": "当观察者背对太阳，影子投射到雾或云上时，可能出现放大的影像；若周围水滴产生光环，还会形成类似光冠的彩色环。",
+      "seed_romance": "山雾里，自己的影子也可能变成一座巨人。",
+      "where_items": [
+        "高处位于云雾上方",
+        "太阳在身后",
+        "只在安全观景点"
+      ],
+      "where_note": "山顶或高处位于云雾上方、太阳在观察者身后、影子投向前方雾或云时可能出现；有时伴随独立的光环（glory）。只在安全观景点观察。",
+      "feeling": [
+        "朦胧",
+        "敬畏",
+        "静默"
+      ],
+      "caption_en": "Your shadow learns to be a giant.",
+      "poem_lines": [
+        "山雾里，自己的影子",
+        "也可能变成一座巨人。"
+      ],
+      "color_title": "山雾幻影",
+      "color_swatches": [
+        {
+          "name": "雾霭灰",
+          "approx": "#B9C1C5"
+        },
+        {
+          "name": "山影蓝",
+          "approx": "#8296A4"
+        },
+        {
+          "name": "晨光金",
+          "approx": "#D6C8AC"
+        },
+        {
+          "name": "光冠粉",
+          "approx": "#CBB9C4"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "高山安全观景点的远景：脚下云海与晨雾铺开，阳光从观察者身后斜照，雾幕上投下被放大的细长人影轮廓，周围隐约一圈淡淡彩色光冠；冷灰蓝调、雾气柔和。避免游客站在悬崖边缘或冒险摆拍，画面只取远景剪影。",
+        "discovery_big": "背光的高山云雾与云海，雾中放大的人影和轻微光冠，构图开阔、大量留白，山脊压住画面下缘；真实大气光学质感。避免把影子画成实体巨人，也不要设计探险摆拍。",
+        "discovery_small": "雾中光冠的柔和彩环细节，或草叶露珠的微距，冷灰蓝与浅金；安静、克制。避免彩虹色带过艳。",
+        "poem_bg": "浅灰蓝山雾与淡金逆光，云层柔和、大面积留白，适合叠深色文字；低饱和。避免夸张的梦幻滤镜。",
+        "color_texture": "湿润雾气或露珠的微距纹理，冷灰蓝、浅金与淡淡光冠粉；通透、低饱和。避免磨砂玻璃式的假质感。",
+        "brand_notes_bg": "真实摄影：上方约 65% 为明亮的高山云雾与晨光，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的山脊与云影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免山脊过亮、云雾过曝导致下部白字不可读。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Met Office",
+          "title": "Optical effects",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects"
+        }
+      ],
+      "notes": "布罗肯幽灵是背对太阳时影子投在雾或云上被放大的影像，不是独立的巨物；伴随的光环（glory）是水滴产生的光学环，不要画成普通彩虹。观赏只在安全观景点，画面避免悬崖边或冒险摆拍。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 10,
+      "date": "2027-01-10",
+      "weekday": "SUNDAY",
+      "token": "01/10",
+      "date_en": "JANUARY 10, 2027",
+      "seed_entry": "10. 乳状云",
+      "seed_number": 10,
+      "seed_name": "乳状云",
+      "category": "天空与大气",
+      "theme_zh": "乳状云",
+      "theme_en": "Mammatus Clouds",
+      "cover_title": "乳状云",
+      "cover_line": "Soft pockets hanging from the sky.",
+      "what_title": "什么是乳状云？",
+      "what_body": "乳状云是云底呈袋状或乳头状下垂的结构，常与强对流天气系统附近的云层相关，但它的出现本身并不意味着龙卷风即将发生。",
+      "seed_science_full": "乳状云是云底呈袋状或乳头状下垂的结构，常与强对流天气系统附近的云层相关。它本身并不意味着龙卷风即将发生。",
+      "seed_romance": "天空垂下许多柔软的口袋，像云在呼吸。",
+      "where_items": [
+        "雷暴砧状云底部",
+        "远距离观看",
+        "遵循天气警报"
+      ],
+      "where_note": "常见于雷暴砧状云底部，也可出现在其他云系；没有稳定的旅游季节。乳状云本身不产生恶劣天气，但可能伴随强雷暴，应远距离并遵循天气警报。",
+      "feeling": [
+        "柔软",
+        "奇幻",
+        "静谧"
+      ],
+      "caption_en": "The sky exhales soft pockets of cloud.",
+      "poem_lines": [
+        "天空垂下许多",
+        "柔软的口袋，像云在呼吸。"
+      ],
+      "color_title": "乳云暖金",
+      "color_swatches": [
+        {
+          "name": "暮霞粉",
+          "approx": "#D6B4AE"
+        },
+        {
+          "name": "云袋金",
+          "approx": "#D9BE95"
+        },
+        {
+          "name": "雷云灰",
+          "approx": "#808A96"
+        },
+        {
+          "name": "雨幕蓝",
+          "approx": "#5B6B7C"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "傍晚雷暴砧状云底部垂下一排排袋状乳状云，云底被落日照成暖金与粉橘，上方天空冷蓝灰；广角远望、地平线压低。避免出现龙卷风、漏斗云或末日特效，也不要画成棉花糖或气泡。",
+        "discovery_big": "宽幅暮色天空，乳状云袋状下垂、层层排列，云底暖光与深灰雨云交界清晰；下方是远处田野或城镇剪影。避免风暴追逐者入镜或人物冒险摆拍。",
+        "discovery_small": "单个云袋下垂的柔和细节，暖光与深灰的过渡质感；真实长焦、克制。避免做成平滑 CG 或立体泡泡。",
+        "poem_bg": "淡暖粉与灰蓝过渡的暮色云层，云袋隐约、大面积留白，适合叠深色文字；低饱和。避免过饱和的橘红晚霞。",
+        "color_texture": "傍晚云层与暖光的微距纹理，粉金、灰蓝与深雨云层次；柔和不刺眼。避免金属感或火焰纹理。",
+        "brand_notes_bg": "真实摄影：上方约 65% 为明亮的暮色天空与浅金粉云层，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的厚云与远山剪影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免前景过暗或整体过饱和导致字标与白字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NOAA National Weather Service Glossary",
+          "title": "Mammatus",
+          "url": "https://forecast.weather.gov/glossary.php?word=mammatus"
+        }
+      ],
+      "notes": "乳状云本身不意味着龙卷风，画面与文案都不要出现漏斗云或龙卷；它可能伴随强雷暴，观赏应远距离并遵循天气警报，不承诺可见。暮色金粉为克制造色，不整组霓虹。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 11,
+      "date": "2027-01-11",
+      "weekday": "MONDAY",
+      "token": "01/11",
+      "date_en": "JANUARY 11, 2027",
+      "seed_entry": "11. 火山闪电",
+      "seed_number": 11,
+      "seed_name": "火山闪电",
+      "category": "大地与火山",
+      "theme_zh": "火山闪电",
+      "theme_en": "Volcanic Lightning",
+      "cover_title": "火山闪电",
+      "cover_line": "Where ash rises, light answers.",
+      "what_title": "什么是火山闪电？",
+      "what_body": "火山喷发柱中的火山灰、冰粒和碎屑相互碰撞并分离电荷，可能形成闪电；机制与雷暴有相似之处，但环境更复杂。",
+      "seed_science_full": "火山喷发柱中的火山灰、冰粒和碎屑相互碰撞、分离电荷，可能形成闪电。其发生机制与雷暴有相似之处，但环境更复杂。",
+      "seed_romance": "火山把灰烬送向天空，电光在其中亮起。",
+      "where_items": [
+        "特定喷发条件",
+        "无公众观赏点",
+        "仅看官方影像"
+      ],
+      "where_note": "只在特定喷发柱与颗粒/冰相条件下发生；没有适合公众自行接近的固定观赏点或季节。仅使用官方监测影像和安全通告。",
+      "feeling": [
+        "炽烈",
+        "幽暗",
+        "敬畏"
+      ],
+      "caption_en": "The mountain speaks in ash and light.",
+      "poem_lines": [
+        "火山把灰烬送向天空，",
+        "电光在其中亮起。"
+      ],
+      "color_title": "火山电光",
+      "color_swatches": [
+        {
+          "name": "灰烬灰",
+          "approx": "#8C8580"
+        },
+        {
+          "name": "烟柱灰",
+          "approx": "#4A4A4F"
+        },
+        {
+          "name": "电光紫",
+          "approx": "#A99BBC"
+        },
+        {
+          "name": "熔岩橙",
+          "approx": "#E08A4A"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "官方监测风格的夜间火山喷发柱远景：深灰火山灰云与烟柱中几道分叉闪电亮起，山体只见暗色轮廓；低饱和暗调，一道暖橙电光作点缀。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免科幻能量球、末日特效，也不承诺可见。",
+        "discovery_big": "官方/科研监测机位远距离拍摄的喷发柱与火山闪电宽幅：灰黑云团、细电光与火山灰层次分明，构图克制安静。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免摆拍探险者和火山口近距离机位。",
+        "discovery_small": "官方科研影像风格的喷发柱局部或火山灰、火山弹细节，灰黑与微弱电光，无人物。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免熔岩近景和探险者。",
+        "poem_bg": "深灰紫的火山灰夜空与隐约电光，云层压低、大面积留白，适合叠文字；低饱和、克制。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免末日火光。",
+        "color_texture": "火山灰、火山岩或闪电云层的科研影像微距纹理，灰黑、灰紫与一抹熔岩橙。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免过度提亮。",
+        "brand_notes_bg": "授权实拍/调色（官方科研影像风格或等效授权素材）：上方约 65% 为较明亮的灰紫暮色与薄火山灰云，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的火山山脊与烟柱剪影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免上部过暗或文字叠压。"
+      },
+      "source_refs": [
+        {
+          "publisher": "USGS Volcano Hazards Program — Lightning",
+          "title": "Lightning",
+          "url": "https://volcanoes.usgs.gov/volcanic_ash/lightning.html"
+        },
+        {
+          "publisher": "USGS Science Snippet",
+          "title": "来源页",
+          "url": "https://www.usgs.gov/news/science-snippet/hazard-guess-riskiest-science-quiz-you-will-ever-take-14"
+        }
+      ],
+      "notes": "危险主题：火山闪电只在特定喷发柱与颗粒/冰相条件下可能发生，没有适合公众自行接近的固定观赏点或季节，不承诺可见；仅以官方监测影像与安全通告为准。全部画面用官方/科研影像风格，不出现游客接近火山或熔岩；不要把闪电写成每次喷发都会出现。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 12,
+      "date": "2027-01-12",
+      "weekday": "TUESDAY",
+      "token": "01/12",
+      "date_en": "JANUARY 12, 2027",
+      "seed_entry": "12. 熔岩湖",
+      "seed_number": 12,
+      "seed_name": "熔岩湖",
+      "category": "大地与火山",
+      "theme_zh": "熔岩湖",
+      "theme_en": "Lava Lake",
+      "cover_title": "熔岩湖",
+      "cover_line": "The earth opens one warm eye.",
+      "what_title": "什么是熔岩湖？",
+      "what_body": "熔岩湖是火山口或火山通道内持续或间歇存在的熔融岩浆；它的液面、气泡和对流，都会随火山活动的变化而改变。",
+      "seed_science_full": "熔岩湖是火山口或火山通道内持续或间歇存在的熔融岩浆。它的液面、气泡和对流会随火山活动变化。",
+      "seed_romance": "大地深处的热，偶尔会在地表露出一只眼睛。",
+      "where_items": [
+        "少数活火山",
+        "特定活动阶段",
+        "优先远程影像"
+      ],
+      "where_note": "只在少数活火山的特定活动阶段存在，位置、持续时间和公众可达性变化很大。现场建议必须先查实时火山状态与官方开放信息；优先远程影像。",
+      "feeling": [
+        "炽热",
+        "幽深",
+        "敬畏"
+      ],
+      "caption_en": "Deep heat, briefly an eye on the surface.",
+      "poem_lines": [
+        "大地深处的热，",
+        "偶尔会露出一只眼睛。"
+      ],
+      "color_title": "熔岩炽橙",
+      "color_swatches": [
+        {
+          "name": "熔岩橙",
+          "approx": "#E2793E"
+        },
+        {
+          "name": "余烬红",
+          "approx": "#B5513C"
+        },
+        {
+          "name": "玄武黑",
+          "approx": "#3B3A3D"
+        },
+        {
+          "name": "火山灰",
+          "approx": "#8A8179"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "官方监测风格的火山口熔岩湖远景：暗色火山口壁环绕一片炽橙熔岩，表面有冷却结壳与细裂纹，上方飘着薄烟；低饱和暗调，熔岩橙为唯一亮色。仅用官方/科研影像风格，不出现游客接近熔岩或火山；避免近景人物、探险摆拍，也不承诺可见。",
+        "discovery_big": "官方/科研机位远距离拍摄的熔岩湖宽幅：火山口内熔岩湖液面、结壳与细微气泡纹理，周围是暗色岩壁与烟尘；真实监测影像质感。仅用官方/科研影像风格，不出现游客接近熔岩或火山；避免把熔岩画成发光魔法池。",
+        "discovery_small": "官方科研影像风格的冷却熔岩壳或火山岩细节，暗黑玄武岩缝隙透出暗橙，或遥感视角的火山口纹理；无人物。仅用官方/科研影像风格，不出现游客接近熔岩或火山；避免近距熔岩飞溅画面。",
+        "poem_bg": "深灰黑与暗橙的火山地貌远景，山脊压低、大面积留白，适合叠文字；低饱和、克制。仅用官方/科研影像风格，不出现游客接近熔岩或火山；避免末日火光。",
+        "color_texture": "玄武岩、冷却熔岩壳或火山灰的科研影像微距纹理，黑灰、暗红与一道亮橙；低饱和为主。仅用官方/科研影像风格，不出现游客接近熔岩或火山；避免火焰滤镜。",
+        "brand_notes_bg": "授权实拍/调色（官方科研影像风格或等效授权素材）：上方约 65% 为较明亮的灰褐暮色与火山烟尘天空，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的玄武岩山脊与冷却熔岩剪影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格，不出现游客接近熔岩或火山；避免上部过暗或文字叠压。"
+      },
+      "source_refs": [
+        {
+          "publisher": "USGS Volcano Hazards Program Glossary",
+          "title": "Lava lake",
+          "url": "https://volcanoes.usgs.gov/vsc/glossary/lavalake.html"
+        }
+      ],
+      "notes": "危险主题：熔岩湖只在少数活火山的特定活动阶段存在，位置、持续时间和公众可达性变化很大；现场须先查实时火山状态与官方开放信息，优先远程影像，不承诺可见。全部画面用官方/科研影像风格，不出现游客接近熔岩；不要写成可近距离打卡的景点。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 13,
+      "date": "2027-01-13",
+      "weekday": "WEDNESDAY",
+      "token": "01/13",
+      "date_en": "JANUARY 13, 2027",
+      "seed_entry": "13. 冰川蓝冰",
+      "seed_number": 13,
+      "seed_name": "冰川蓝冰",
+      "category": "冰雪与极地",
+      "theme_zh": "冰川蓝冰",
+      "theme_en": "Glacier Blue Ice",
+      "cover_title": "冰川蓝冰",
+      "cover_line": "Time pressed deep, and blue appears.",
+      "what_title": "什么是冰川蓝冰？",
+      "what_body": "较厚、较致密且气泡较少的冰会吸收更多红光，使透射或反射光呈现蓝色；冰川的蓝色还受冰体结构、光照和表面条件影响。",
+      "seed_science_full": "较厚、较致密且气泡较少的冰会吸收更多红光，使透射或反射光呈现蓝色。冰川蓝色还受冰体结构、光照和表面条件影响。",
+      "seed_romance": "冰把时间压得很深，于是蓝色慢慢显现。",
+      "where_items": [
+        "冰川与冰山",
+        "冰体密度与气泡",
+        "仅合规向导活动"
+      ],
+      "where_note": "冰川、冰山及部分冰洞可见；颜色受冰体密度、气泡、厚度和光照影响。冰洞和冰壁可能突然坍塌；仅参加合规向导活动，不自行进入冰洞或冰川。",
+      "feeling": [
+        "清冽",
+        "深邃",
+        "静默"
+      ],
+      "caption_en": "Blue is the colour of time held still.",
+      "poem_lines": [
+        "冰把时间压得很深，",
+        "于是蓝色慢慢显现。"
+      ],
+      "color_title": "冰川湛蓝",
+      "color_swatches": [
+        {
+          "name": "冰川蓝",
+          "approx": "#5C9AC0"
+        },
+        {
+          "name": "深隙蓝",
+          "approx": "#2E5E82"
+        },
+        {
+          "name": "雪面白",
+          "approx": "#E4EBEF"
+        },
+        {
+          "name": "冰芯青",
+          "approx": "#A6C8DB"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "官方/科研影像风格的冰川或冰山蓝色冰壁：致密冰体透出清亮湛蓝，表面有细腻裂纹与少量积雪，背景是柔和冷灰天空或远山；冷调、通透、低饱和。仅用官方/科研影像风格，不出现游客接近危险区；避免塑料蓝、发光水晶感，也不要出现攀爬或自行进入冰洞的人。",
+        "discovery_big": "官方/科研影像风格的宽幅冰川蓝冰：冰壁、冰裂隙与冰面层层递进，从浅青到深蓝自然过渡，自然光下的真实质感。仅用官方/科研影像风格，不出现游客接近危险区；避免游客攀爬冰壁或进入冰洞的摆拍，也不要过度加饱和。",
+        "discovery_small": "官方/科研影像风格的冰面气泡、冰裂纹或冰壁融水纹理微距特写，通透蓝色细节；简洁克制。仅用官方/科研影像风格，不出现游客接近危险区；避免人造玻璃或树脂质感。",
+        "poem_bg": "官方/科研影像风格的冰川蓝冰与雪面柔和渐变，冰体隐约、大面积留白，适合叠深色文字；冷调通透。仅用官方/科研影像风格，不出现游客接近危险区；避免深黑背景和荧光蓝。",
+        "color_texture": "致密蓝冰的官方/科研影像微距纹理，冰晶裂纹与气泡层次，清亮湛蓝到雪白；低饱和为主，保留一个清亮主色。仅用官方/科研影像风格，不出现游客接近危险区；避免塑料感与过曝高光。",
+        "brand_notes_bg": "授权实拍/调色（官方科研影像风格或合规向导安全视角素材）：上方约 65% 为明亮的冰川雪面与浅冷蓝天空，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的冰川蓝冰壁与山体阴影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格，不出现游客接近危险区；避免上部过暗或蓝冰过曝导致字标对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "National Snow and Ice Data Center",
+          "title": "Glacier Quick Facts",
+          "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/glacier-quick-facts"
+        }
+      ],
+      "notes": "不是所有冰都呈蓝色，蓝色取决于冰的厚度、致密度、气泡和光照；冰洞和冰壁可能突然坍塌，仅参加合规向导活动，不自行进入冰洞或冰川。画面不出现自行进入冰洞或攀爬冰壁的人。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 14,
+      "date": "2027-01-14",
+      "weekday": "THURSDAY",
+      "token": "01/14",
+      "date_en": "JANUARY 14, 2027",
+      "seed_entry": "14. 冰泡湖",
+      "seed_number": 14,
+      "seed_name": "冰泡湖",
+      "category": "冰雪与极地",
+      "theme_zh": "冰泡湖",
+      "theme_en": "Ice Bubbles Lake",
+      "cover_title": "冰泡湖",
+      "cover_line": "Winter's breath, sealed in ice.",
+      "what_title": "什么是冰泡湖？",
+      "what_body": "湖底有机物分解产生的甲烷气泡上升，在湖面结冰时被困在不同冰层中，形成层叠气泡；冰面安全性不能仅凭外观判断。",
+      "seed_science_full": "湖底有机物分解产生的甲烷气泡上升，在湖面结冰时被困在不同冰层中，形成层叠气泡。冰面安全性不能仅凭外观判断。",
+      "seed_romance": "湖水把冬天的呼吸，一层一层封存在冰里。",
+      "where_items": [
+        "加拿大阿尔伯塔",
+        "冬季结冰期",
+        "仅岸边或安全区域"
+      ],
+      "where_note": "加拿大阿尔伯塔 Abraham Lake 是具体案例，通常在冬季结冰期观察；每年结冰状况不同。只能从岸边或经当地专业人员确认的安全区域观赏；冰面安全不能凭外观判断。",
+      "feeling": [
+        "清冷",
+        "惊叹",
+        "静谧"
+      ],
+      "caption_en": "Every bubble holds a breath of winter.",
+      "poem_lines": [
+        "湖水把冬天的呼吸，",
+        "一层一层封存在冰里。"
+      ],
+      "color_title": "冰泡湖蓝",
+      "color_swatches": [
+        {
+          "name": "冰层白",
+          "approx": "#E2E8E6"
+        },
+        {
+          "name": "浅湖青",
+          "approx": "#A7C6CB"
+        },
+        {
+          "name": "深湖蓝",
+          "approx": "#456B7A"
+        },
+        {
+          "name": "气泡银",
+          "approx": "#C9D3D5"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "俯拍结冰湖面下的层叠甲烷气泡，乳白与湖蓝分层，冰面有细密裂纹；仅用官方/科研影像风格、不出现游客接近危险区（授权实拍），不安排任何人上冰。避免把气泡画成霓虹圆点、雪花或星空。",
+        "discovery_big": "科研影像风格的宽幅俯视：不同深度冰层里冻结成串的气泡层层叠叠，远处岸线覆雪；冷蓝与乳白，安静。避免出现人物、车辆或脚印。",
+        "discovery_small": "透明冰层中的单串层叠气泡微距，气泡被冰层层层包裹，冰体有细纹与白色霜点；仅科研/官方影像质感。避免人物鞋底、冰爪或夸张光斑。",
+        "poem_bg": "淡蓝灰的结冰湖面与远岸雪林，天空占画面上部，大面积留白可叠深色文字；安静、低饱和。避免人物、车辆与高饱和蓝。",
+        "color_texture": "冰层、气泡与细裂纹的微距纹理，冰层白、浅湖青、深湖蓝与气泡银的层次；真实冰质感。避免塑料、玻璃珠或亮片贴图。",
+        "brand_notes_bg": "上亮下暗的冬季冰湖实拍/调色背景：上方约 65% 为明亮的冬季冰湖天光与远岸雪色，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深蓝灰冰面与远岸剪影，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人上冰；避免顶部过暗或底部过亮导致文字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NASA Earth Expeditions",
+          "title": "Lasers and Bubbles: Solving the Arctic's Methane Puzzle",
+          "url": "https://science.nasa.gov/blogs/earth-expeditions/2020/06/18/lasers-and-bubbles-solving-the-arctics-methane-puzzle/"
+        },
+        {
+          "publisher": "Nature Canada",
+          "title": "The Story Behind This Alberta Lake's Frozen Bubbles",
+          "url": "https://naturecanada.ca/news/blog/the-story-behind-this-alberta-lakes-frozen-bubbles-and-what-they-say-about-our-changing-planet/"
+        }
+      ],
+      "notes": "冰面安全不能凭外观判断；不安排、不鼓励任何人上冰，观赏与拍摄只限岸边或经当地专业人员确认的安全区域。影像仅用官方/科研影像风格、不出现游客接近危险区（授权实拍）；气泡是湖底有机物分解产生的甲烷被封存在冰层里，不要误画成雪或星点。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 15,
+      "date": "2027-01-15",
+      "weekday": "FRIDAY",
+      "token": "01/15",
+      "date_en": "JANUARY 15, 2027",
+      "seed_entry": "15. 冰花",
+      "seed_number": 15,
+      "seed_name": "冰花",
+      "category": "冰雪与极地",
+      "theme_zh": "冰花",
+      "theme_en": "Frost Flowers",
+      "cover_title": "冰花",
+      "cover_line": "The thinnest ice still blooms.",
+      "what_title": "什么是冰花？",
+      "what_body": "海冰或极冷水面上的冰花，可在特定温湿度条件下形成；盐分、温度和水汽交换会影响其形态，不同资料中的“冰花”也可能指不同冰晶结构。",
+      "seed_science_full": "海冰或极冷水面上的冰花可在特定温湿度条件下形成，盐分、温度和水汽交换会影响其形态。不同资料中“冰花”也可能指不同冰晶结构。",
+      "seed_romance": "最薄的冰，也能长出像花一样的枝条。",
+      "where_items": [
+        "极地新生薄海冰",
+        "极冷且风弱",
+        "仅远观不踏海冰"
+      ],
+      "where_note": "多形成于新生、较薄的海冰表面，需要极冷空气、合适水汽条件和较弱风；形成后可能很快消失。属于极地海冰环境，不要自行踏上海冰。",
+      "feeling": [
+        "清冷",
+        "纤薄",
+        "易逝"
+      ],
+      "caption_en": "Even the thinnest ice can flower.",
+      "poem_lines": [
+        "最薄的冰，",
+        "也能长出像花一样的枝条。"
+      ],
+      "color_title": "冰花霜白",
+      "color_swatches": [
+        {
+          "name": "霜花白",
+          "approx": "#E8EBEA"
+        },
+        {
+          "name": "薄冰蓝",
+          "approx": "#B9CDD6"
+        },
+        {
+          "name": "海雾灰",
+          "approx": "#93A8B1"
+        },
+        {
+          "name": "极夜蓝",
+          "approx": "#4E6577"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "微距呈现新生薄海冰表面如花枝般生长的冰花，霜白与淡蓝，晶体纤细；仅用官方/科研影像风格、不出现游客接近危险区（授权实拍），不安排任何人踏上或靠近海冰。避免画成陆地霜花、雪绒或假雪花。",
+        "discovery_big": "科研影像风格的宽幅：极地海面新生薄冰上成片冰花，低角度冷光，远处浮冰与暗色海面；冷白、淡蓝，安静开阔。避免出现人物、游客或脚印。",
+        "discovery_small": "单簇冰花晶体微距，纤细如枝条的冰晶结构附着在薄冰表面；冷白与淡蓝，真实科研影像质感。避免人物、手套或假雪花贴图。",
+        "poem_bg": "冷蓝灰的极地海面与薄冰，远处一线浮冰，天空与海面大面积留白可叠深色文字。避免人物、高饱和蓝与过重纹理。",
+        "color_texture": "冰花晶簇与薄冰表面的微距纹理，霜花白、薄冰蓝、海雾灰与极夜蓝的层次；真实晶体感。避免亮片、玻璃纤维或雪花贴图。",
+        "brand_notes_bg": "上亮下暗的极地海冰实拍/调色背景：上方约 65% 为明亮冷白的极地天光与远处冰原，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深蓝灰海冰与海面，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人踏上冰面；避免顶部过暗或底部过亮导致文字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "National Snow and Ice Data Center",
+          "title": "Science of Sea Ice",
+          "url": "https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice"
+        }
+      ],
+      "notes": "冰花属于极地海冰环境，不要自行踏上海冰，也不要把一般霜花当作冰花；不同资料中的“冰花”可能指不同冰晶结构。影像仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人上冰或靠近；形成后可能很快消失，不作保证性描述。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 16,
+      "date": "2027-01-16",
+      "weekday": "SATURDAY",
+      "token": "01/16",
+      "date_en": "JANUARY 16, 2027",
+      "seed_entry": "16. 雪卷",
+      "seed_number": 16,
+      "seed_name": "雪卷",
+      "category": "冰雪与极地",
+      "theme_zh": "雪卷",
+      "theme_en": "Snow Rollers",
+      "cover_title": "雪卷",
+      "cover_line": "Wind rolls winter into white.",
+      "what_title": "什么是雪卷？",
+      "what_body": "雪卷（Snow Rollers）是风推动松散雪层在地面滚动形成的自然结构，通常需要合适的雪况、风力和地表条件。",
+      "seed_science_full": "雪卷是风推动松散雪层在地面滚动形成的自然结构，通常需要合适的雪况、风力和地表条件。",
+      "seed_romance": "风把雪轻轻卷起，留下一个空心的白色圆筒。",
+      "where_items": [
+        "冰壳或硬雪层",
+        "湿松薄雪与阵风",
+        "开阔平地或缓坡"
+      ],
+      "where_note": "需要地面有冰壳或硬雪层、上方有薄层湿而松的雪，以及持续阵风；开阔平地或缓坡较有利。",
+      "feeling": [
+        "轻盈",
+        "俏皮",
+        "清冽"
+      ],
+      "caption_en": "A small white secret left by the wind.",
+      "poem_lines": [
+        "风把雪轻轻卷起，",
+        "留下一个空心的白色圆筒。"
+      ],
+      "color_title": "风卷雪白",
+      "color_swatches": [
+        {
+          "name": "新雪白",
+          "approx": "#ECEFF0"
+        },
+        {
+          "name": "雪影蓝",
+          "approx": "#C3D2DA"
+        },
+        {
+          "name": "晴空灰蓝",
+          "approx": "#9DB2BF"
+        },
+        {
+          "name": "冰壳灰",
+          "approx": "#7E909B"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "开阔雪原上一排自然滚成的空心雪卷，表面有薄雪与雪层纹理，低角度冬日阳光拉出淡蓝阴影；真实雪质，安静留白。避免画成雪人、雪球、人工堆砌或巨环。",
+        "discovery_big": "缓坡雪原上大小不一的雪卷与滚动留下的轨迹，远处暗色树林与淡蓝天空；宽幅构图，冷白为主。避免夸张成巨大雪环或出现人物。",
+        "discovery_small": "单个雪卷的侧面微距，能看出空心的螺旋层次、薄雪壳与内部阴影；真实细节。避免光滑塑料感或人工雪。",
+        "poem_bg": "淡蓝灰雪原与零散雪卷，天空占上部，大面积留白可叠深色文字；安静、低饱和。避免人物、车辆与暖黄滤镜。",
+        "color_texture": "雪卷截面与薄雪壳的纹理微距，新雪白、雪影蓝、晴空灰蓝与冰壳灰的层次。避免闪粉、泡沫或人造雪质感。",
+        "brand_notes_bg": "上亮下暗的冬日雪原实拍/调色背景：上方约 65% 为明亮的冬日雪原天光与淡蓝天空，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的蓝灰雪坡与暗色树林，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；不出现人物或游客；避免顶部过暗或底部过亮导致文字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Royal Meteorological Society",
+          "title": "Snow rollers spotted in UK",
+          "url": "https://www.rmets.org/metmatters/snow-rollers-spotted-uk"
+        }
+      ],
+      "notes": "雪卷需要冰壳或硬雪层、薄层湿而松的雪与持续阵风同时配合，形成条件较苛刻。不要把雪卷画成人工雪球、雪人或整齐摆拍；本主题不涉及上冰风险，画面仍保持无人、真实。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 17,
+      "date": "2027-01-17",
+      "weekday": "SUNDAY",
+      "token": "01/17",
+      "date_en": "JANUARY 17, 2027",
+      "seed_entry": "02. 夜光云",
+      "seed_number": 2,
+      "seed_name": "夜光云",
+      "category": "天空与大气",
+      "theme_zh": "夜光云",
+      "theme_en": "Noctilucent Clouds",
+      "cover_title": "夜光云",
+      "cover_line": "The highest clouds keep the blue.",
+      "what_title": "什么是夜光云？",
+      "what_body": "夜光云是地球大气中已知云层里位置最高的一类，位于中间层顶部附近，由微小冰晶反射太阳光，常在夏季暮光时分出现在高纬度地平线上。",
+      "seed_science_full": "夜光云是地球大气中已知云层里位置最高的一类，位于中间层顶部附近。它们由微小冰晶反射太阳光，常在夏季暮光时分出现在高纬度地平线上。",
+      "seed_romance": "当天空已经睡去，最高处的云还留着一点蓝。",
+      "where_items": [
+        "高纬度地区",
+        "晚春至夏季",
+        "暮色时分"
+      ],
+      "where_note": "北半球通常在晚春至夏季；日落后约30–60分钟，面向西方地平线观察。主要见于高纬度，较低纬度偶尔也可能出现。",
+      "feeling": [
+        "幽蓝",
+        "静谧",
+        "遥远"
+      ],
+      "caption_en": "At the edge of space, evening lingers.",
+      "poem_lines": [
+        "当天空已经睡去，",
+        "最高处的云还留着一点蓝。"
+      ],
+      "color_title": "夜光幽蓝",
+      "color_swatches": [
+        {
+          "name": "夜光蓝",
+          "approx": "#5E7F9F"
+        },
+        {
+          "name": "雾霭青",
+          "approx": "#86A3AC"
+        },
+        {
+          "name": "月光银",
+          "approx": "#D7DDE0"
+        },
+        {
+          "name": "深海蓝",
+          "approx": "#3E5A78"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "深蓝极地暮色天空，地平线上方细薄的银蓝色夜光云波纹，下方暗色山脊或海面剪影；大面积夜空留白，安静、低饱和。避免画成极光、银河、白日卷云或霓虹光带。",
+        "discovery_big": "高纬度暮色中横向铺开的夜光云，银蓝波纹在深蓝天空层层延展，地平线留一线微光；宽幅构图。避免霓虹饱和、星点堆砌与极光化处理。",
+        "discovery_small": "暗色湖面或海面映出微亮夜空与远山，天边淡淡一抹夜光云；安静细节。避免倒影过亮、镜面塑料感或人物。",
+        "poem_bg": "冷蓝灰暮色与细薄夜光云，天空占画面大部，大面积留白可叠深色文字；柔和、低饱和。避免过暗、过花或极光绿。",
+        "color_texture": "透光蓝白冰晶或薄云微距纹理，夜光蓝、雾霭青、月光银与深海蓝的层次；细腻真实。避免亮片、水晶贴图与霓虹渐变。",
+        "brand_notes_bg": "上亮下暗的极地暮色实拍/调色背景：上方约 65% 为较明亮的冷蓝暮色天空与薄云，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为较暗的远山或海面剪影，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；不出现人物或游客；避免顶部过暗、底部过亮或霓虹化导致文字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NASA Earth Observatory",
+          "title": "Polar Mesospheric Clouds, South Pacific Ocean",
+          "url": "https://science.nasa.gov/earth/earth-observatory/polar-mesospheric-clouds-south-pacific-ocean-80217/"
+        },
+        {
+          "publisher": "NASA",
+          "title": "Space Station View of Noctilucent Clouds",
+          "url": "https://www.nasa.gov/image-article/space-station-view-of-noctilucent-clouds/"
+        }
+      ],
+      "notes": "夜光云是夏季高纬度暮色现象，日落后约 30–60 分钟面向西方地平线更容易看到；1 月发布只是排期，不代表当季可见。它既不是极光，也不是普通卷云；影像按冷蓝暮色与细薄云丝处理，避免霓虹化或星空化。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 18,
+      "date": "2027-01-18",
+      "weekday": "MONDAY",
+      "token": "01/18",
+      "date_en": "JANUARY 18, 2027",
+      "seed_entry": "18. 火体虫发光",
+      "seed_number": 18,
+      "seed_name": "火体虫发光",
+      "category": "海洋与水",
+      "theme_zh": "火体虫发光",
+      "theme_en": "Pyrosome Bioluminescence",
+      "cover_title": "火体虫发光",
+      "cover_line": "A string of slow lights in the sea.",
+      "what_title": "什么是火体虫发光？",
+      "what_body": "火体虫（Pyrosomes）是由许多个体组成的群体被囊动物，有些种类能发出生物光；它们并不是真正的水母。",
+      "seed_science_full": "火体虫（Pyrosomes）是由许多个体组成的群体被囊动物，有些种类能够发出生物光。它们并非真正的水母。",
+      "seed_romance": "海里有些生命，像一串缓慢漂浮的灯。",
+      "where_items": [
+        "洋流与水团影响",
+        "无可靠年度窗口",
+        "需水下观察记录"
+      ],
+      "where_note": "分布受洋流和水团影响，局部海域会出现数量变化；没有可靠的年度观赏窗口，通常需要水下观察或科研记录，不应承诺岸边可见。",
+      "feeling": [
+        "幽蓝",
+        "漂浮",
+        "神秘"
+      ],
+      "caption_en": "Quiet lights drifting through the blue.",
+      "poem_lines": [
+        "海里有些生命，",
+        "像一串缓慢漂浮的灯。"
+      ],
+      "color_title": "深海浮光",
+      "color_swatches": [
+        {
+          "name": "幽光青",
+          "approx": "#66B7B5"
+        },
+        {
+          "name": "深水蓝",
+          "approx": "#244A5E"
+        },
+        {
+          "name": "雾海蓝",
+          "approx": "#6E93A3"
+        },
+        {
+          "name": "浅水青",
+          "approx": "#B4D3D2"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "深蓝海水中一串半透明的管状火体虫群体，幽青生物光沿群体隐约亮起，周围有细微悬浮颗粒；水下科研影像质感，安静。避免画成水母、海蛇、霓虹灯串或卡通发光。",
+        "discovery_big": "宽幅水下画面：火体虫群体在深蓝海水中缓慢漂浮，背景渐暗，远处有细小鱼群与悬浮颗粒；冷调、低饱和。避免夸张发光、卡通化与游客触摸。",
+        "discovery_small": "火体虫群体表面微距，可见由许多个体组成的管壁质感与微弱幽光；科研影像风格。避免画成单体水母、珊瑚或霓虹灯。",
+        "poem_bg": "深蓝到青蓝的平静海水渐变，几粒悬浮微粒与一丝柔光，大面积留白可叠文字。避免过亮、荧光过饱和与鱼群抢镜。",
+        "color_texture": "海水与生物光的纹理：幽光青、深水蓝、雾海蓝与浅水青的细腻层次；真实水体感。避免霓虹渐变、亮片或抽象光斑。",
+        "brand_notes_bg": "上亮下暗的海水实拍/调色背景：上方约 65% 为明亮通透的浅海蓝绿天光，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深海蓝，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；不出现人物，不安排游客下水；避免顶部过暗或底部过亮导致文字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NOAA Fisheries",
+          "title": "Pyrosomes",
+          "url": "https://cd3-www.fisheries.noaa.gov/science-blog/pyrosomes"
+        }
+      ],
+      "notes": "火体虫不是水母；只有部分种类能发光，分布受洋流和水团影响，没有可靠的年度观赏窗口，不应承诺岸边可见。影像按水下观察或科研记录处理，不设计游客下水、触摸或把群体画成霓虹灯串。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 19,
+      "date": "2027-01-19",
+      "weekday": "TUESDAY",
+      "token": "01/19",
+      "date_en": "JANUARY 19, 2027",
+      "seed_entry": "19. 海底盐水池",
+      "seed_number": 19,
+      "seed_name": "海底盐水池",
+      "category": "海洋与水",
+      "theme_zh": "海底盐水池",
+      "theme_en": "Brine Pool",
+      "cover_title": "海底盐水池",
+      "cover_line": "A lake that lies beneath the sea.",
+      "what_title": "什么是海底盐水池？",
+      "what_body": "海底盐水池是高盐度、密度较大的水体聚集在海床低洼处形成的区域，与周围海水之间可能存在一层清晰的界面。",
+      "seed_science_full": "海底盐水池是高盐度、密度较大的水体聚集在海床低洼处形成的区域，与周围海水之间可能存在清晰界面。",
+      "seed_romance": "海底也有湖泊，只是湖水比海水更重。",
+      "where_items": [
+        "深海海床高盐区",
+        "仅科研潜水器记录",
+        "无普通岸上观测点"
+      ],
+      "where_note": "深海海床的高盐度水体聚集区，主要由潜水器或遥控潜水器记录；没有普通岸上观测地点。",
+      "feeling": [
+        "深邃",
+        "静谧",
+        "神秘"
+      ],
+      "caption_en": "A heavier lake lies under the sea.",
+      "poem_lines": [
+        "海底也有湖泊，",
+        "只是湖水比海水更重。"
+      ],
+      "color_title": "盐水深蓝",
+      "color_swatches": [
+        {
+          "name": "卤水浅青",
+          "approx": "#B7CDD0"
+        },
+        {
+          "name": "盐池青灰",
+          "approx": "#8CA7AE"
+        },
+        {
+          "name": "深海墨蓝",
+          "approx": "#203645"
+        },
+        {
+          "name": "海床砂灰",
+          "approx": "#6D7E84"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "深海海床上的盐水池：高盐度水体在海床低洼处汇成暗色池塘，与周围海水形成清晰界面，池边有白色盐晶与沉积纹理；仅用官方/科研影像风格、不出现游客接近危险区（潜水器或遥控潜水器记录），不安排任何人接近或下水。避免画成浅海海滩、温泉或泳池。",
+        "discovery_big": "宽幅深海海床：盐水池如暗色湖泊嵌在海床低洼处，池面反光与周围海床形成界线，冷蓝灰调；科研深潜影像质感。避免出现游客、人物或把池水画成明亮蓝绿。",
+        "discovery_small": "盐水池边缘的盐晶、沉积物与水体界面微距，青灰、浅盐白与墨蓝层次；科研影像风格。避免出现人物、手部或卡通生物。",
+        "poem_bg": "深蓝灰的深海海水与隐约池面反光，大面积安静留白适合叠放诗行，低饱和。避免过亮、荧光色与生物抢镜。",
+        "color_texture": "盐晶、卤水与海床沉积的微距纹理，卤水浅青、盐池青灰、深海墨蓝与海床砂灰的层次；科研影像质感。避免卡通、霓虹渐变或塑料质感。",
+        "brand_notes_bg": "上亮下暗的深海水体影像/调色背景：上方约 65% 为明亮通透的浅蓝绿海水渐变（可调色提亮），承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深海墨蓝与海床剪影，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人接近或下水；避免顶部过暗或底部过亮导致文字对比不足。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NOAA Ocean Exploration",
+          "title": "Daily Image Media (2020-07-20)",
+          "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/"
+        },
+        {
+          "publisher": "Smithsonian Ocean",
+          "title": "Deep Sea",
+          "url": "https://ocean.si.edu/ecosystems/deep-sea/deep-sea"
+        }
+      ],
+      "notes": "海底盐水池位于深海海床，没有普通岸上观测地点，只能依靠潜水器或遥控潜水器记录。影像仅用官方/科研影像风格、不出现游客接近危险区（潜水器或遥控潜水器记录），不安排任何人接近或下水；不要把盐水池画成浅海海滩、温泉或泳池。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 20,
+      "date": "2027-01-20",
+      "weekday": "WEDNESDAY",
+      "token": "01/20",
+      "date_en": "JANUARY 20, 2027",
+      "seed_entry": "20. 海雪",
+      "seed_number": 20,
+      "seed_name": "海雪",
+      "category": "海洋与水",
+      "seed_science_full": "海雪是从海洋上层向深海沉降的有机碎屑、微生物和其他颗粒，为深海生态系统输送能量。它不是冰雪。",
+      "seed_romance": "深海的雪，不从天空来。",
+      "where_note": "全球深海持续发生，颗粒从上层海洋向下沉降；通常由水下摄像和科学观测记录。",
+      "theme_zh": "海雪",
+      "theme_en": "Marine Snow",
+      "cover_title": "海雪",
+      "cover_line": "The deep has its own snowfall.",
+      "what_title": "什么是海雪？",
+      "what_body": "海雪是从海洋上层向深海沉降的有机碎屑、微生物和其他颗粒，为深海生态系统持续输送能量；它不是雪，也不是冰。",
+      "where_items": [
+        "全球深海持续发生",
+        "颗粒向下沉降",
+        "水下摄像与观测"
+      ],
+      "feeling": [
+        "幽深",
+        "静谧",
+        "微尘"
+      ],
+      "caption_en": "Snow that never fell from the sky.",
+      "poem_lines": [
+        "深海的雪，",
+        "不从天空来。"
+      ],
+      "color_title": "深海雪尘",
+      "color_swatches": [
+        {
+          "name": "海雪白",
+          "approx": "#DCE3E1"
+        },
+        {
+          "name": "雾青",
+          "approx": "#8FA8AB"
+        },
+        {
+          "name": "深海蓝",
+          "approx": "#2E5368"
+        },
+        {
+          "name": "夜渊蓝",
+          "approx": "#172E3B"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "深海暗水中，半透明絮状的有机碎屑与微生物如细雪般缓缓下沉，冷青蓝水下光，暗部占多。仅用官方/科研影像风格、不出现游客接近危险区；避免拍成冬季雪景、雪花或亮片。",
+        "discovery_big": "宽幅深海水体，成片细碎白色颗粒从上层缓缓飘落，背景幽暗，有柔和悬浮质感。仅用官方/科研影像风格、不出现游客接近危险区；避免潜水员近景摆拍、游客冒险或梦幻银河化。",
+        "discovery_small": "近景悬浮海雪颗粒的微距细节，半透明絮状与细屑，冷青蓝光。仅用官方/科研影像风格、不出现游客接近危险区；避免画成冰晶、雪花或雪地纹理。",
+        "poem_bg": "深蓝至青灰的海水渐变，少量虚化白色颗粒漂浮，上方与中央大面积留白以承托诗句。仅用官方/科研影像风格、不出现游客接近危险区；避免颗粒过密或强光束。",
+        "color_texture": "水下悬浮颗粒与暗蓝海水的抽象纹理，细碎白点、雾青过渡，深海蓝到夜渊蓝的层次，微距失焦质感。仅用官方/科研影像风格、不出现游客接近危险区；避免雪地或霜花纹理。",
+        "brand_notes_bg": "上亮下暗的深海蓝青实拍/调色背景：上方约 65% 为明亮柔和的水下蓝青光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至夜渊蓝，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NOAA Ocean Service",
+          "title": "What is marine snow?",
+          "url": "https://oceanservice.noaa.gov/facts/marinesnow.html"
+        },
+        {
+          "publisher": "NOAA Ocean Exploration",
+          "title": "What is marine snow?",
+          "url": "https://oceanexplorer.noaa.gov/ocean-fact/marinesnow/"
+        }
+      ],
+      "notes": "海雪是从海洋上层向深海沉降的有机碎屑、微生物和其他颗粒，不是冰雪，也不是冬季天气。全球深海持续发生，通常由水下摄像和科学观测记录，没有普通游客可接近的观赏点；图片只用官方/科研影像风格，不设计游客冒险画面。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 21,
+      "date": "2027-01-21",
+      "weekday": "THURSDAY",
+      "token": "01/21",
+      "date_en": "JANUARY 21, 2027",
+      "seed_entry": "21. 冰柱（海底冰指 / Brinicle）",
+      "seed_number": 21,
+      "seed_name": "冰柱（海底冰指 / Brinicle）",
+      "category": "海洋与水",
+      "seed_science_full": "海底冰指可在极冷海冰下形成：富含盐分的低温卤水向下流动，周围海水结冰，逐渐形成向下延伸的冰管。它需要特殊海冰条件。",
+      "seed_romance": "海面之下，冬天伸出一根透明的手指。",
+      "where_note": "需要极冷海冰下方的盐水排出与特定水体条件，主要发生在极地海冰环境；不是一般游客可接近的景点。",
+      "theme_zh": "海底冰指",
+      "theme_en": "Brinicle",
+      "cover_title": "海底冰指",
+      "cover_line": "Winter, pointing one finger down.",
+      "what_title": "什么是海底冰指？",
+      "what_body": "海底冰指可在极冷海冰下形成：富含盐分的低温卤水向下流动，周围海水结冰，逐渐形成向下延伸的冰管。它需要特殊海冰条件。",
+      "where_items": [
+        "极冷海冰下方",
+        "特定水体条件",
+        "非游客可接近"
+      ],
+      "feeling": [
+        "极寒",
+        "剔透",
+        "静默"
+      ],
+      "caption_en": "Winter reaches down beneath the ice.",
+      "poem_lines": [
+        "海面之下，",
+        "冬天伸出一根透明的手指。"
+      ],
+      "color_title": "极地冰指",
+      "color_swatches": [
+        {
+          "name": "冰指白",
+          "approx": "#DCE6E8"
+        },
+        {
+          "name": "极地蓝",
+          "approx": "#9FB9C6"
+        },
+        {
+          "name": "卤水青",
+          "approx": "#6F9799"
+        },
+        {
+          "name": "深海墨",
+          "approx": "#1E3A46"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "极地海冰下方的水下科研影像：一根半透明冰管从海冰底部向下延伸，周围是幽暗冷海水与冰下微光。仅用官方/科研影像风格、不出现游客接近危险区；避免拍成洞穴冰柱或游客探险。",
+        "discovery_big": "宽幅冰下世界，向下延伸的冰指与海冰底面、暗色海床形成纵深，冷蓝青低饱和，科研记录质感。仅用官方/科研影像风格、不出现游客接近危险区；避免潜水员近距离摆拍或夸张特效光。",
+        "discovery_small": "冰指表面冰晶与卤水渗流的近景细节，冷白与青蓝，克制写实。仅用官方/科研影像风格、不出现游客接近危险区；避免画成普通悬挂冰凌或水晶灯。",
+        "poem_bg": "极地冰下的深蓝青渐变，隐约一根虚化冰指与细碎冰晶，大面积留白可叠文字。仅用官方/科研影像风格、不出现游客接近危险区；避免强对比、尖刺感或过亮光束。",
+        "color_texture": "半透明海冰与冰管表面的裂纹、霜纹微距，冰白、极地蓝、卤水青到深海墨的层次。仅用官方/科研影像风格、不出现游客接近危险区；避免普通冰凌或玻璃质感。",
+        "brand_notes_bg": "上亮下暗的极地冰下实拍/调色背景：上方约 65% 为明亮柔和的冰青蓝（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深海墨蓝，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区。"
+      },
+      "source_refs": [
+        {
+          "publisher": "The Cryosphere (2024), peer-reviewed research",
+          "title": "Experimental modelling of the growth of tubular ice brinicles from brine flows under sea ice",
+          "url": "https://tc.copernicus.org/articles/18/2195/2024/"
+        },
+        {
+          "publisher": "PubMed",
+          "title": "Brinicles as a case of inverse chemical gardens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23551166/"
+        }
+      ],
+      "notes": "海底冰指可在极冷海冰下形成，需要特殊海冰条件，主要发生在极地海冰环境，不是一般游客可接近的景点，不承诺可见。图片仅用官方/科研影像风格，不出现游客接近危险区，也不宜画成洞穴里的普通冰柱。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 22,
+      "date": "2027-01-22",
+      "weekday": "FRIDAY",
+      "token": "01/22",
+      "date_en": "JANUARY 22, 2027",
+      "seed_entry": "22. 同步萤火虫",
+      "seed_number": 22,
+      "seed_name": "同步萤火虫",
+      "category": "生物奇观",
+      "seed_science_full": "某些萤火虫种群的雄虫会出现群体同步闪光，具体同步机制与物种和环境有关。并非所有萤火虫都会同步。",
+      "seed_romance": "几千个小生命，约好了同一秒心动。",
+      "where_note": "美国大烟山国家公园Elkmont的代表性窗口通常在5月下旬至6月上旬，繁殖活动约持续2–3周，具体日期每年随土壤温度和天气变化。公园高峰观赏期可能实行预约/抽签和指定路线；不捕捉、不离开步道。",
+      "theme_zh": "同步萤火虫",
+      "theme_en": "Synchronous Fireflies",
+      "cover_title": "同步萤火虫",
+      "cover_line": "Small lights, one shared heartbeat.",
+      "what_title": "什么是同步萤火虫？",
+      "what_body": "在特定季节与地点，某些萤火虫种群的雄虫会出现群体同步闪光，同步机制与物种和环境有关；并非所有萤火虫都会同步。",
+      "where_items": [
+        "大烟山国家公园",
+        "5月底至6月初",
+        "不捕捉不离步道"
+      ],
+      "feeling": [
+        "微光",
+        "默契",
+        "心动"
+      ],
+      "caption_en": "A thousand small lights, one heartbeat.",
+      "poem_lines": [
+        "几千个小生命，",
+        "约好了同一秒心动。"
+      ],
+      "color_title": "夏夜萤光",
+      "color_swatches": [
+        {
+          "name": "萤火黄绿",
+          "approx": "#C9D37A"
+        },
+        {
+          "name": "苔藓绿",
+          "approx": "#5C7057"
+        },
+        {
+          "name": "夜林墨绿",
+          "approx": "#1F2E26"
+        },
+        {
+          "name": "暮蓝",
+          "approx": "#2E3B4E"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "初夏夜间森林，黑暗的树木与灌丛间点点黄绿色萤火虫光，光点有节奏地明灭成片，长曝光真实摄影质感，低饱和暗调。避免把光点堆成银河、灯串或彩虹色；不出现捕捉萤火虫的手、游客离道进入草丛的画面。",
+        "discovery_big": "宽幅夜间林间步道旁，成片同步闪烁的黄绿光点，前景以步道或木栈道暗示守规观赏。不承诺可见；避免把光点夸张成遍布全林的荧光，也不要出现游客离开步道或捕捉萤火虫。",
+        "discovery_small": "萤火虫停在叶尖附近的微距特写，腹部透出柔和黄绿光，背景深暗虚化。写实克制；避免夸张到照亮整片森林或画成 LED 灯珠。",
+        "poem_bg": "深绿近黑的夜间树林虚化背景，少量散落的黄绿光点，上方与中央大面积留白可叠浅色文字。避免霓虹与过密光斑。",
+        "color_texture": "潮湿苔藓、树皮与暗叶的微距纹理，叠少量柔焦黄绿光点，从苔藓绿过渡到夜林墨绿。避免塑料感与过饱和荧光绿。",
+        "brand_notes_bg": "上亮下暗的初夏林间暮色实拍/调色背景：上方约 65% 为明亮柔和的雾绿天光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深绿墨色，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现游客离开步道或捕捉萤火虫。"
+      },
+      "source_refs": [
+        {
+          "publisher": "National Park Service — Great Smoky Mountains",
+          "title": "Synchronous Fireflies",
+          "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+        },
+        {
+          "publisher": "Congaree NP",
+          "title": "Synchronous Fireflies at Congaree",
+          "url": "https://www.nps.gov/cong/learn/nature/synchronous-fireflies-at-congaree.htm"
+        }
+      ],
+      "notes": "并非所有萤火虫都会同步闪光；美国大烟山国家公园 Elkmont 的代表性窗口通常在 5 月下旬至 6 月上旬，且随土壤温度与天气逐年变化，01/22 是本页日期，不是观赏窗口，不承诺可见。高峰观赏期可能实行预约/抽签和指定路线，须查当年官方通告；不捕捉、不离开步道，图片不要出现离道或捕捉的画面。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 23,
+      "date": "2027-01-23",
+      "weekday": "SATURDAY",
+      "token": "01/23",
+      "date_en": "JANUARY 23, 2027",
+      "seed_entry": "23. 帝王蝶迁徙",
+      "seed_number": 23,
+      "seed_name": "帝王蝶迁徙",
+      "category": "生物奇观",
+      "seed_science_full": "北美东部帝王蝶会进行跨世代迁徙，部分个体飞往墨西哥中部越冬。迁徙路径和种群数量受到栖息地、气候等因素影响。",
+      "seed_romance": "一只蝴蝶很轻，许多只便能把季节带向远方。",
+      "where_note": "北美东部种群秋季迁往墨西哥中部越冬；西部种群则在加州沿海及下加利福尼亚部分林地越冬。保护区开放与访问规定需查当年官方信息。",
+      "theme_zh": "帝王蝶迁徙",
+      "theme_en": "Monarch Migration",
+      "cover_title": "帝王蝶迁徙",
+      "cover_line": "Many wings can carry a season.",
+      "what_title": "什么是帝王蝶迁徙？",
+      "what_body": "北美东部帝王蝶会进行跨世代迁徙，部分个体飞往墨西哥中部越冬；迁徙路径和种群数量受栖息地、气候等因素影响。",
+      "where_items": [
+        "墨西哥中部越冬",
+        "加州沿海林地",
+        "查当年开放规定"
+      ],
+      "feeling": [
+        "轻盈",
+        "壮阔",
+        "远方"
+      ],
+      "caption_en": "So light, yet they carry the season.",
+      "poem_lines": [
+        "一只蝴蝶很轻，",
+        "许多只，便能把季节带远。"
+      ],
+      "color_title": "帝王橙金",
+      "color_swatches": [
+        {
+          "name": "帝王橙",
+          "approx": "#D08A45"
+        },
+        {
+          "name": "蝶翼黑",
+          "approx": "#2B2624"
+        },
+        {
+          "name": "橄榄绿",
+          "approx": "#7C8763"
+        },
+        {
+          "name": "晨雾米",
+          "approx": "#E3D8C3"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "成群帝王蝶停满林木枝干，橙黑翅面在柔和晨光下层叠，背景深绿虚化，真实生态摄影质感，低饱和。避免游客触摸、摇晃树枝或摆拍蝴蝶落在手上。",
+        "discovery_big": "宽幅山林与成群帝王蝶栖息的树冠，橙黑翅点如薄片铺开，晨雾与深绿林影相伴。写实克制；避免夸张成橙色花海或特效光点。",
+        "discovery_small": "一只帝王蝶停在花或树皮上的微距特写，翅脉与橙黑边缘清晰，晨光柔和。避免人为抓握、摆拍或画面中出现游客手部。",
+        "poem_bg": "冬日林间薄雾与深绿林木的虚化背景，少量橙黑蝶翅光斑，大面积留白可叠文字。低饱和；避免密集蝶群或高饱和橙色。",
+        "color_texture": "蝶翅橙黑翅脉的微距纹理，或松针、枯叶的肌理，帝王橙、蝶翼黑、橄榄绿到晨雾米的层次。避免塑料亮片质感。",
+        "brand_notes_bg": "上亮下暗的清晨山林实拍/调色背景：上方约 65% 为明亮柔和的晨雾米灰天光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深松绿，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现游客触碰或捕捉蝴蝶。"
+      },
+      "source_refs": [
+        {
+          "publisher": "U.S. Fish & Wildlife Service",
+          "title": "Monarch (Danaus plexippus)",
+          "url": "https://www.fws.gov/species/monarch-danaus-plexippus"
+        },
+        {
+          "publisher": "California Department of Fish and Wildlife",
+          "title": "Monarch Butterfly",
+          "url": "https://wildlife.ca.gov/Conservation/Invertebrates/Monarch-Butterfly"
+        }
+      ],
+      "notes": "北美东部帝王蝶秋季迁往墨西哥中部越冬，西部种群则在加州沿海及下加利福尼亚部分林地越冬，不要把墨西哥中部当作唯一越冬地。保护区开放与访问规定需查当年官方信息，具体观赏窗口以当年官方为准，不承诺可见；图片避免游客触碰或捕捉蝴蝶。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 24,
+      "date": "2027-01-24",
+      "weekday": "SUNDAY",
+      "token": "01/24",
+      "date_en": "JANUARY 24, 2027",
+      "seed_entry": "24. 马尾瀑布日落辉光（Horsetail Fall）",
+      "seed_number": 24,
+      "seed_name": "马尾瀑布日落辉光（Horsetail Fall）",
+      "category": "天空与大气",
+      "seed_science_full": "优胜美地国家公园El Capitan东侧的马尾瀑布，在特定冬季日落时，低角度阳光穿过瀑布水流，可能使水体呈现橙红色。这种现象依赖瀑布有水、天空晴朗和太阳角度合适。",
+      "seed_romance": "冬天的瀑布，借来太阳最后一束火色。",
+      "where_note": "通常在2月中下旬的晴朗日落时段有机会出现；必须同时有瀑布水流、晴空和合适的日落角度。具体年份受水量和云层影响。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告。",
+      "theme_zh": "马尾瀑布",
+      "theme_en": "Horsetail Fall",
+      "cover_title": "马尾瀑布",
+      "cover_line": "The last fire of the day, borrowed.",
+      "what_title": "什么是马尾瀑布？",
+      "what_body": "马尾瀑布在优胜美地国家公园 El Capitan 东侧，特定冬季日落时，低角度阳光穿过水流，可能让水体呈现橙红色。",
+      "where_items": [
+        "2月中下旬",
+        "晴朗日落时段",
+        "仅指定区域观赏"
+      ],
+      "feeling": [
+        "静候",
+        "炽烈",
+        "转瞬"
+      ],
+      "caption_en": "Winter water borrows the last fire of day.",
+      "poem_lines": [
+        "冬天的瀑布，",
+        "借来太阳最后一束火色。"
+      ],
+      "color_title": "落日瀑光",
+      "color_swatches": [
+        {
+          "name": "落日橙红",
+          "approx": "#D2764A"
+        },
+        {
+          "name": "余晖金",
+          "approx": "#D9B27A"
+        },
+        {
+          "name": "岩壁灰",
+          "approx": "#6E6A66"
+        },
+        {
+          "name": "暮蓝",
+          "approx": "#40566B"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "优胜美地 El Capitan 东侧岩壁上，一条细长的马尾瀑布被低角度落日染成橙红色，周围岩壁与天空偏冷蓝灰，真实冬季日落摄影质感。避免画成火焰、岩浆或把整座岩壁染红；避免游客攀爬或进入非指定区域。",
+        "discovery_big": "宽幅山谷视角：远处 El Capitan 岩壁上的橙红瀑布与暗蓝暮色山谷，前景为指定观景区域与远处安静人群剪影。遵循指定区域；避免游客越界、踩踏植被或聚集在路中。",
+        "discovery_small": "瀑布水流被夕阳照亮的近景细节，橙红水雾与冷灰岩面，真实长焦质感。不承诺可见；避免火苗、滤镜式荧光橙或过度锐化。",
+        "poem_bg": "暮色蓝灰山谷与岩壁剪影，瀑布处仅留一抹柔和橙红，大面积留白可叠文字。安静低饱和，避免火焰感或过亮橙色。",
+        "color_texture": "冬季岩壁、水雾与枯草松枝的微距纹理，落日橙红、余晖金、岩壁灰到暮蓝的层次。避免岩浆裂纹或火焰纹理。",
+        "brand_notes_bg": "上亮下暗的冬日暮色山谷实拍/调色背景：上方约 65% 为明亮柔和的暮蓝灰天光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深岩灰蓝，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现火焰或游客进入非指定区域。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Yosemite National Park (NPS)",
+          "title": "Horsetail Fall",
+          "url": "https://www.nps.gov/yose/planyourvisit/horsetailfall.htm"
+        },
+        {
+          "publisher": "2026 seasonal notice (illustrative, dates vary yearly)",
+          "title": "Yosemite National Park Prepares for 2026 Horsetail Fall Viewing",
+          "url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm"
+        }
+      ],
+      "notes": "这种现象通常在 2 月中下旬的晴朗日落出现，依赖瀑布有水、天空晴朗和太阳角度合适；01/24 是本页日期，不是观赏窗口，不承诺可见。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告；橙红来自低角度阳光，不是火。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 25,
+      "date": "2027-01-25",
+      "weekday": "MONDAY",
+      "token": "01/25",
+      "date_en": "JANUARY 25, 2027",
+      "seed_entry": "25. 蘑菇生物发光",
+      "seed_number": 25,
+      "seed_name": "蘑菇生物发光",
+      "category": "生物奇观",
+      "seed_science_full": "部分真菌能够持续产生绿色生物光，涉及荧光素相关的生化反应。并非所有发光真菌都属于同一类群。",
+      "seed_romance": "森林深处，有些光不是星星，是菌丝的邻居。",
+      "where_note": "不同发光真菌地点与季节不同。澳大利亚南澳Glencoe Forest的ghost mushroom是具体案例，官方导览窗口通常为5–6月；只观察不采摘，避免踩踏腐木和菌体。",
+      "theme_zh": "蘑菇生物发光",
+      "theme_en": "Bioluminescent Mushrooms",
+      "cover_title": "蘑菇生物发光",
+      "cover_line": "A quiet light grows in the woods.",
+      "what_title": "什么是蘑菇生物发光？",
+      "what_body": "目前已知部分真菌能够持续产生绿色生物光，这一过程涉及荧光素相关的生化反应；并非所有发光真菌都属于同一类群。",
+      "where_items": [
+        "澳大利亚南澳",
+        "官方导览5–6月",
+        "只观察不采摘"
+      ],
+      "feeling": [
+        "幽绿",
+        "微光",
+        "隐秘"
+      ],
+      "caption_en": "Some lights are grown, not fallen.",
+      "poem_lines": [
+        "森林深处，有些光",
+        "不是星星，是菌丝的邻居。"
+      ],
+      "color_title": "幽林菌光",
+      "color_swatches": [
+        {
+          "name": "菌光绿",
+          "approx": "#A8C77F"
+        },
+        {
+          "name": "苔藓绿",
+          "approx": "#5A6B4B"
+        },
+        {
+          "name": "腐木褐",
+          "approx": "#4A3E32"
+        },
+        {
+          "name": "夜林黑",
+          "approx": "#1E241D"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "潮湿夜间森林的腐木上，几朵小型蘑菇发出柔和持续的绿色微光，周围树皮与落叶深暗，真实低光摄影质感。避免夸张成霓虹灯；避免采摘、翻动腐木或游客手部入画。",
+        "discovery_big": "湿润林下环境，腐木与落叶间散落发光蘑菇，绿色微光映在附近苔藓与水汽上，幽暗低饱和。避免把森林画成荧光蓝或大面积特效光雾。",
+        "discovery_small": "发光蘑菇菌盖与菌褶的微距特写，绿色生物光从菌体透出，背景深暗虚化。真实细节；避免 LED 灯珠或荧光颜料质感。",
+        "poem_bg": "深绿暗调的林间腐木与虚化苔藓，少量柔和绿色光点，大面积留白可叠浅色文字。避免过密发光蘑菇或高饱和霓虹绿。",
+        "color_texture": "潮湿腐木、苔藓与菌丝纹理的微距，菌光绿、苔藓绿、腐木褐到夜林黑的层次，真实湿润质感。避免塑料、荧光漆或霓虹效果。",
+        "brand_notes_bg": "上亮下暗的湿润林间实拍/调色背景：上方约 65% 为明亮柔和的苔绿林间散射光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深褐墨绿，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现采摘蘑菇或踩踏腐木的手和脚。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Peer-reviewed research, PubMed",
+          "title": "The Chemical Basis of Fungal Bioluminescence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26094784/"
+        },
+        {
+          "publisher": "Wiley",
+          "title": "The Chemical Basis of Fungal Bioluminescence",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/anie.201501779"
+        }
+      ],
+      "notes": "并非所有发光真菌都属于同一类群，地点与季节因种而异；Glencoe Forest 官方导览窗口通常为 5–6 月，01/25 是本页日期，不是观赏窗口，不承诺可见。只观察不采摘，避免踩踏腐木和菌体；图片不要出现采摘、翻动腐木或霓虹化绿光。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 26,
+      "date": "2027-01-26",
+      "weekday": "TUESDAY",
+      "token": "01/26",
+      "date_en": "JANUARY 26, 2027",
+      "seed_entry": "26. 仙女圈",
+      "seed_number": 26,
+      "seed_name": "仙女圈",
+      "category": "生物奇观",
+      "theme_zh": "仙女圈",
+      "theme_en": "Fairy Circles",
+      "cover_title": "仙女圈",
+      "cover_line": "Circles like unfinished sentences.",
+      "what_title": "什么是仙女圈？",
+      "what_body": "干旱草原上近似圆形的裸地斑块，纳米比亚等地有著名案例；其形成机制涉及植物竞争等生态过程，仍有争论且研究持续。",
+      "seed_science_full": "仙女圈是干旱草原中近似圆形的裸地斑块，纳米比亚等地有著名案例。其形成机制涉及植物竞争、生态过程等，研究仍在持续。",
+      "seed_romance": "草原上留下许多圆，像大地没有说完的句子。",
+      "where_items": [
+        "纳米比亚干旱草原",
+        "观察空间图案",
+        "形成机制有争论"
+      ],
+      "where_note": "纳米比亚干旱草原是著名案例；可在当地观察其空间图案，但并非每个圆形裸地都是仙女圈。形成机制仍有争论，无可靠证据支持统一的最佳月份。",
+      "feeling": [
+        "神秘",
+        "辽阔",
+        "苍茫"
+      ],
+      "caption_en": "A round silence written in the grass.",
+      "poem_lines": [
+        "草原上留下许多圆，",
+        "像大地没有说完的句子。"
+      ],
+      "color_title": "草原圆纹",
+      "color_swatches": [
+        {
+          "name": "干草金",
+          "approx": "#C9B37E"
+        },
+        {
+          "name": "沙原赭",
+          "approx": "#BE8B63"
+        },
+        {
+          "name": "荒漠绿",
+          "approx": "#A3AE8C"
+        },
+        {
+          "name": "暮影褐",
+          "approx": "#7C6650"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "纳米比亚干旱草原的俯拍或高角度实拍：草地上散布近似圆形的裸地斑块，红褐沙土与浅金草色在暖光下形成低饱和对比；真实自然光质感，避免麦田怪圈式的人造几何图案，不安排游客踩踏或进入裸地。",
+        "discovery_big": "干旱草原上仙女圈群的空间图案，近似圆形裸斑与稀疏草带相间，远处低丘作背景；真实地理摄影质感，俯拍视角，避免游客、车辆或夸张图腾化处理。",
+        "discovery_small": "单个圆斑边缘的草土过渡细节，裸地与草带的质感；或干旱草原植物的近景；低饱和暖土色，克制写实。",
+        "poem_bg": "暮色中的干旱草原与隐约的圆斑纹理，暖灰天空与暗金草地，大面积留白，可叠深色或浅色文字；不要过艳或图案化。",
+        "color_texture": "红褐沙土、干草纤维与圆斑边缘的纹理微距，低饱和暖色；可带轻微航拍地表肌理；避免人工几何纹样。",
+        "brand_notes_bg": "06 背景：纳米比亚干旱草原暮色实拍方向，上方约 65% 为较亮的暖灰天光与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的草地与远丘剪影，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Communications Biology (2020)",
+          "title": "Fairy circles",
+          "url": "https://www.nature.com/articles/s42003-020-01431-0"
+        },
+        {
+          "publisher": "full text",
+          "title": "Fairy circles — full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680098/"
+        }
+      ],
+      "notes": "形成机制仍有争论（植物竞争、生态过程等），不要写成已定论或单一成因；并非每个圆形裸地都是仙女圈，也无可靠证据支持统一最佳月份。画面避免麦田怪圈式人造图案，不安排游客踩踏裸地；本日期为内容排期，不是仙女圈的“最佳观赏日”。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 27,
+      "date": "2027-01-27",
+      "weekday": "WEDNESDAY",
+      "token": "01/27",
+      "date_en": "JANUARY 27, 2027",
+      "seed_entry": "27. 卡塔通博闪电",
+      "seed_number": 27,
+      "seed_name": "卡塔通博闪电",
+      "category": "天空与大气",
+      "theme_zh": "卡塔通博闪电",
+      "theme_en": "Catatumbo Lightning",
+      "cover_title": "卡塔通博闪电",
+      "cover_line": "The distant sky keeps lighting up.",
+      "what_title": "什么是卡塔通博闪电？",
+      "what_body": "委内瑞拉马拉开波湖西南部附近，因地形、湿度与大气条件等因素，雷暴活动较频繁；其频率随季节和气候条件而变化。",
+      "seed_science_full": "委内瑞拉马拉开波湖西南部附近因地形、湿度和大气条件等因素，雷暴活动较频繁。其频率随季节和气候条件变化。",
+      "seed_romance": "有些夜晚，远方的天空会反复亮起。",
+      "where_items": [
+        "马拉开波湖西南部",
+        "雷暴强度逐年变化",
+        "不建议暴雨中追逐"
+      ],
+      "where_note": "委内瑞拉马拉开波湖西南部附近是著名区域；雷暴活动受地形、湿度和季节性气候影响，具体强度与年份变化。雷暴危险，不建议在暴雨、岸边开阔地或船上追逐观赏。",
+      "feeling": [
+        "震撼",
+        "敬畏",
+        "遥远"
+      ],
+      "caption_en": "Some nights are written in flashes.",
+      "poem_lines": [
+        "有些夜晚，",
+        "远方的天空会反复亮起。"
+      ],
+      "color_title": "夜雷湖光",
+      "color_swatches": [
+        {
+          "name": "夜雷蓝",
+          "approx": "#2E3B50"
+        },
+        {
+          "name": "电光紫白",
+          "approx": "#C9C6DC"
+        },
+        {
+          "name": "湖面灰青",
+          "approx": "#4A6167"
+        },
+        {
+          "name": "远天微橙",
+          "approx": "#C29A72"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "仅用官方/科研影像风格：马拉开波湖西南部上空远处的雷暴云与云中闪电，暗蓝雨幕、远岸与湖面剪影；不出现游客在暴雨、岸边开阔地或船上追逐的画面，不承诺闪电频率或可见性；避免把闪电画成连续不断的霓虹光。",
+        "discovery_big": "仅用官方/科研影像风格的宽幅雷暴云砧与远处闪电，湖面低反光、夜空层次；保持远距离与安全距离感，不设计观景游客或船只靠近闪电。",
+        "discovery_small": "仅用官方/科研影像风格：雷暴云结构细节、雨幕，或卫星/雷达云图纹理；冷暗克制的蓝紫色，不出现游客与危险摆拍。",
+        "poem_bg": "仅用官方/科研影像风格：暗蓝紫的远方雷暴夜空与云隙微光，湖面在下方压暗，大面积留白可叠浅色文字；不出现游客，避免闪电占满画面与冒险元素。",
+        "color_texture": "仅用官方/科研影像风格：雷暴云体、雨幕或卫星云图的纹理，低饱和蓝紫与一点暖橙天光；不出现游客，避免虚构电弧图腾。",
+        "brand_notes_bg": "06 背景：暮色或蓝调时刻的远方雷暴云远景实拍方向，上方约 65% 为较亮的灰蓝天光与云砧亮边，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的湖岸与雨幕，承托白色中文「与美好，不期而遇。」。仅用官方/科研影像风格、不出现游客；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "Geophysical Research Letters (2025)",
+          "title": "Catatumbo lightning",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025JD044030"
+        },
+        {
+          "publisher": "Journal of Atmospheric and Solar-Terrestrial Physics (2012)",
+          "title": "Catatumbo lightning",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364682612000272"
+        }
+      ],
+      "notes": "雷暴危险，观赏提示保留种子原文：不建议在暴雨、岸边开阔地或船上追逐观赏，也不承诺闪电频率或可见性。配图仅用官方/科研影像风格，不出现游客接近危险区或冒险摆拍；本日期为内容排期，不代表当日雷暴强度。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 28,
+      "date": "2027-01-28",
+      "weekday": "THURSDAY",
+      "token": "01/28",
+      "date_en": "JANUARY 28, 2027",
+      "seed_entry": "28. 极光",
+      "seed_number": 28,
+      "seed_name": "极光",
+      "category": "天文与宇宙",
+      "theme_zh": "极光",
+      "theme_en": "Aurora",
+      "cover_title": "极光",
+      "cover_line": "The sun's letter, written in green.",
+      "what_title": "什么是极光？",
+      "what_body": "太阳风中的带电粒子进入地球磁层，沿磁力线影响高层大气，与氧、氮等成分相互作用产生光；颜色与高度和大气成分有关。",
+      "seed_science_full": "极光与太阳风中的带电粒子进入地球磁层并沿磁力线影响高层大气有关，粒子与氧、氮等成分相互作用产生光。颜色与高度和大气成分有关。",
+      "seed_romance": "太阳寄来的信，绕过地球磁场，落在夜空。",
+      "where_items": [
+        "高纬度地区",
+        "黑暗晴朗夜空",
+        "费尔班克斯一带"
+      ],
+      "where_note": "高纬度、黑暗且晴朗的夜空最有利；阿拉斯加费尔班克斯一带常见观赏季约为8月下旬至4月下旬。春分/秋分附近统计上可能较有利，但不是保证。",
+      "feeling": [
+        "梦幻",
+        "清冷",
+        "辽阔"
+      ],
+      "caption_en": "The sun's letters, folded into light.",
+      "poem_lines": [
+        "太阳寄来的信，",
+        "绕过地球磁场，落在夜空。"
+      ],
+      "color_title": "极光幽绿",
+      "color_swatches": [
+        {
+          "name": "极光绿",
+          "approx": "#5FA98B"
+        },
+        {
+          "name": "冰原青",
+          "approx": "#A8C7BF"
+        },
+        {
+          "name": "夜空靛",
+          "approx": "#223650"
+        },
+        {
+          "name": "极地紫",
+          "approx": "#6E6288"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "高纬度黑暗晴朗夜空中的极光弧，绿色光幕低垂、上方深蓝星空，下方雪原与针叶林剪影；真实长曝光摄影质感，低饱和冷调；避免霓虹灯式荧光与魔法光效，不暗示每晚必有。",
+        "discovery_big": "费尔班克斯一带冬夜的开阔雪原与远山，极光带横跨天空，绿光与紫色边缘过渡自然；暗部扎实，体现需要黑暗晴朗夜空的条件性，不承诺出现。",
+        "discovery_small": "雪面、针叶枝或木屋屋顶映着微弱天光，或极光在雪地/湖面的淡淡倒影；安静克制，不夸张发光。",
+        "poem_bg": "暗蓝夜空与一道淡淡极光弧，大面积留白，可叠浅色文字；光带柔和，避免过亮喧哗。",
+        "color_texture": "极光光幕的细密竖向条纹与夜空渐变纹理，低饱和极光绿、靛蓝与极地紫；或雪粒与霜面微距。",
+        "brand_notes_bg": "06 背景：暮光或极光微光下的雪原与远山实拍方向，上方约 65% 为较亮的蓝灰天光与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的雪坡与林线，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NASA Science — Auroras",
+          "title": "Auroras",
+          "url": "https://science.nasa.gov/sun/auroras/"
+        },
+        {
+          "publisher": "National Science Foundation",
+          "title": "How to catch the aurora",
+          "url": "https://www.nsf.gov/science-matters/how-catch-aurora"
+        }
+      ],
+      "notes": "极光需要高纬度、黑暗且晴朗的夜空；春分/秋分附近统计上可能较有利，但不是保证，不承诺可见。配图不画成霓虹灯或永不熄灭的光幕；本日期为内容排期，不代表当日有极光。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 29,
+      "date": "2027-01-29",
+      "weekday": "FRIDAY",
+      "token": "01/29",
+      "date_en": "JANUARY 29, 2027",
+      "seed_entry": "29. 日全食",
+      "seed_number": 29,
+      "seed_name": "日全食",
+      "category": "天文与宇宙",
+      "theme_zh": "日全食",
+      "theme_en": "Total Solar Eclipse",
+      "cover_title": "日全食",
+      "cover_line": "For a moment, noon becomes night.",
+      "what_title": "什么是日全食？",
+      "what_body": "月球完全遮住太阳光球时发生，只有位于全食带内的观察者才能看到全食；偏食阶段须用合规日食眼镜或间接投影法观测。",
+      "seed_science_full": "日全食发生在月球完全遮住太阳光球时，只有位于全食带内的观察者能看到全食。观测偏食阶段必须使用合规日食眼镜或间接投影法。",
+      "seed_romance": "月亮经过太阳前方，白昼短暂露出宇宙的边缘。",
+      "where_items": [
+        "全食带内才见全食",
+        "日期由天文历表定",
+        "偏食须合规日食镜"
+      ],
+      "where_note": "只能在全食带内看到日全食；日期和可见阶段由天文历表决定。偏食阶段必须使用符合ISO 12312-2的日食观测镜；只有太阳亮面完全被遮挡的全食阶段可短暂裸眼观看，太阳一露出立即戴回。",
+      "feeling": [
+        "庄严",
+        "静谧",
+        "敬畏"
+      ],
+      "caption_en": "A ring of light where noon should be.",
+      "poem_lines": [
+        "月亮经过太阳前方，",
+        "白昼短暂露出宇宙的边缘。"
+      ],
+      "color_title": "黑日银冕",
+      "color_swatches": [
+        {
+          "name": "日冕白",
+          "approx": "#E8E4D8"
+        },
+        {
+          "name": "暗日黑",
+          "approx": "#1B1D26"
+        },
+        {
+          "name": "暮光紫",
+          "approx": "#5C5878"
+        },
+        {
+          "name": "地平橙",
+          "approx": "#C9A16E"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "仅用官方/科研影像风格：全食阶段月面完全遮住太阳，外围银白日冕与暗蓝天空，地平线一圈暮色；不出现裸眼直视太阳的人物（任何阶段），不设计游客冒险摆拍，也不以未加滤镜的偏食直拍作画面。",
+        "discovery_big": "仅用官方/科研影像风格的全食带天文观测画面：全食阶段暗空中的日冕与地平暮光，或按历表合成的阶段序列；不出现裸眼注视太阳、无滤镜拍摄偏食的画面。",
+        "discovery_small": "官方/科研风格的间接观测细节：合规日食眼镜（ISO 12312-2）静物、小孔投影或投影观测的光斑；不出现裸眼直视太阳，不展示无滤镜直视偏食。",
+        "poem_bg": "仅用官方/科研影像风格：深蓝近黑的暮光天空与一圈柔和日冕光晕，大面积留白，可叠浅色文字；不出现太阳直射镜头与裸眼观看的人。",
+        "color_texture": "仅用官方/科研影像风格：全食阶段日冕的银白珍珠光泽与暗蓝天幕渐变纹理；低饱和、细腻，不用夸张彩虹光晕。",
+        "brand_notes_bg": "06 背景：暮色将尽的平缓天光与远山/地平线实拍方向，上方约 65% 为较亮的冷灰蓝暮色天光，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的山脊与地面，承托白色中文「与美好，不期而遇。」。仅用官方/科研影像风格、不出现太阳与裸眼直视太阳的人；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NASA Eclipse Viewing Safety",
+          "title": "Eclipse Viewing Safety",
+          "url": "https://science.nasa.gov/eclipses/safety/"
+        },
+        {
+          "publisher": "NASA Eclipses",
+          "title": "Eclipses",
+          "url": "https://science.nasa.gov/eclipses/"
+        }
+      ],
+      "notes": "本日期为内容排期，2027-01-29 并非种子确认的日食日期；实际日期、全食带与本地可见阶段必须按天文历表核对（NASA 历表）。偏食阶段必须使用符合 ISO 12312-2 的日食眼镜或间接投影；只有太阳亮面完全被遮挡的全食阶段可短暂裸眼，太阳一露出立即戴回。配图/方向不得出现裸眼直视太阳，不设计游客冒险画面。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 30,
+      "date": "2027-01-30",
+      "weekday": "SATURDAY",
+      "token": "01/30",
+      "date_en": "JANUARY 30, 2027",
+      "seed_entry": "30. 流星雨",
+      "seed_number": 30,
+      "seed_name": "流星雨",
+      "category": "天文与宇宙",
+      "theme_zh": "流星雨",
+      "theme_en": "Meteor Shower",
+      "cover_title": "流星雨",
+      "cover_line": "Old dust, lit for a passing second.",
+      "what_title": "什么是流星雨？",
+      "what_body": "当地球穿过彗星或小行星留下的尘埃流时，颗粒进入大气并因高速运动而发光，通常形成流星雨；观测窗口取决于具体流星雨每年的峰值日期。",
+      "seed_science_full": "流星雨通常发生在地球穿过彗星或小行星留下的尘埃流时，颗粒进入大气并因高速运动产生发光现象。",
+      "seed_romance": "夜空经过一片旧彗星留下的尘埃，便有了短暂的光。",
+      "where_items": [
+        "远离光污染",
+        "天空晴朗月光弱",
+        "深夜至黎明前"
+      ],
+      "where_note": "观测窗口取决于具体流星雨每年的峰值日期；选择远离光污染、天空晴朗且月光较弱的地点，通常在辐射点升高后的深夜至黎明前更有利。",
+      "feeling": [
+        "浪漫",
+        "短暂",
+        "辽阔"
+      ],
+      "caption_en": "Brief light from an old comet's dust.",
+      "poem_lines": [
+        "夜空经过旧彗星的尘埃，",
+        "便有了短暂的光。"
+      ],
+      "color_title": "彗尘微光",
+      "color_swatches": [
+        {
+          "name": "夜空深蓝",
+          "approx": "#1F2C45"
+        },
+        {
+          "name": "流星暖白",
+          "approx": "#E6DCC8"
+        },
+        {
+          "name": "星光银",
+          "approx": "#BFC7D1"
+        },
+        {
+          "name": "地平靛",
+          "approx": "#3A4666"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "远离光污染的暗夜星空，长曝光下几道细而短的流星划过，银河或暗色山脊剪影作底；真实天文摄影质感，流星稀疏克制，避免密集烟花式火球雨与夸张拖尾，不承诺当晚可见。",
+        "discovery_big": "开阔荒野或高地的暗夜，辐射点附近星空与数道流星，地面压暗、天空层次细腻；无城市光污染；写实安静，展示远离光污染与晴朗月光弱的条件。",
+        "discovery_small": "单帧流星划过树梢或远山上空，或星点密布的夜空细节；克制写实，不合成过多流星。",
+        "poem_bg": "深蓝夜空与一两条极淡的流星痕，大面积留白，可叠浅色文字；避免密集光点与夸张光效。",
+        "color_texture": "夜空渐变、星点与长曝光星轨的细腻纹理，深蓝到暖白，低饱和；不用现成星座贴图。",
+        "brand_notes_bg": "06 背景：暮色将尽或黎明前的开阔旷野星空实拍方向，上方约 65% 为较亮的蓝紫暮光天空与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的远山与旷野剪影，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NASA Science — Meteor Showers",
+          "title": "Meteor Showers",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/"
+        }
+      ],
+      "notes": "观测窗口取决于具体流星雨每年的峰值日期，本日期为内容排期，不代表当晚有流星雨峰值；需远离光污染、天空晴朗且月光弱，辐射点升高后的深夜至黎明前更有利。配图不夸大成分密集流星雨或火球雨。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-31",
+      "weekday": "SUNDAY",
+      "token": "01/31",
+      "date_en": "JANUARY 31, 2027",
+      "seed_entry": "31. 月食",
+      "seed_number": 31,
+      "seed_name": "月食",
+      "category": "天文与宇宙",
+      "theme_zh": "月食",
+      "theme_en": "Lunar Eclipse",
+      "cover_title": "月食",
+      "cover_line": "The earth's shadow, softly copper.",
+      "what_title": "什么是月食？",
+      "what_body": "地球位于太阳和月球之间、影子投到月球表面时发生。月全食时月面可能呈红铜色，颜色取决于地球大气对阳光的散射和折射。",
+      "seed_science_full": "月食发生在地球位于太阳和月球之间、地球影子投到月球表面时。月全食时月面可能呈红铜色，颜色取决于地球大气对阳光的散射和折射。",
+      "seed_romance": "地球的影子经过月亮，夜晚便多了一层颜色。",
+      "where_items": [
+        "满月时的夜半球",
+        "核对本地月出月落",
+        "半影变暗可能微弱"
+      ],
+      "where_note": "月食发生在满月时，可从地球夜半球的相应区域观测；按NASA历表核对本地月出/月落和阶段。半影月食的变暗可能很微弱。",
+      "feeling": [
+        "静谧",
+        "神秘",
+        "温润"
+      ],
+      "caption_en": "The earth's shadow, warm upon the moon.",
+      "poem_lines": [
+        "地球的影子经过月亮，",
+        "夜晚便多了一层颜色。"
+      ],
+      "color_title": "铜红月影",
+      "color_swatches": [
+        {
+          "name": "铜月红",
+          "approx": "#B0685A"
+        },
+        {
+          "name": "月影褐",
+          "approx": "#6E4A44"
+        },
+        {
+          "name": "夜穹蓝",
+          "approx": "#1E2A40"
+        },
+        {
+          "name": "月缘银",
+          "approx": "#C9C2B8"
+        }
+      ],
+      "color_body": "大自然的调色盘，每天都有新的颜色。",
+      "image_directions": {
+        "cover": "满月夜进入地球影子的月食特写：月面部分或全部呈柔和红铜色，深蓝夜空与薄云；真实天文摄影质感，月面细节清晰、色彩不过饱和；避免霓虹红与魔幻血月，也不暗示每次月食都如此明显。",
+        "discovery_big": "夜半球相应区域的广角月食画面：铜红或偏暗的月亮与远山/城市剪影，体现需按 NASA 历表核对本地月出月落与阶段；写实克制，不承诺红月全食。",
+        "discovery_small": "月面细节与地球影子边缘的明暗过渡，或半影阶段非常微弱的变暗对比；诚实呈现半影月食的微弱，不夸张。",
+        "poem_bg": "深蓝夜空与一轮柔和铜红或微暗的满月，大面积留白，可叠浅色文字；不要过艳或巨大月亮。",
+        "color_texture": "月面色斑与铜红、月影褐、夜穹蓝的渐变纹理，低饱和；可参考月面环形山肌理，不用贴图感素材。",
+        "brand_notes_bg": "06 背景：月夜或暮色下的远山与云层实拍方向，上方约 65% 为较亮的灰蓝暮光天光与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的山脊与暗云，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+      },
+      "source_refs": [
+        {
+          "publisher": "NASA Science — An Almost Total Lunar Eclipse",
+          "title": "An Almost Total Lunar Eclipse",
+          "url": "https://science.nasa.gov/solar-system/moon/an-almost-total-lunar-eclipse/"
+        },
+        {
+          "publisher": "NASA Eclipses",
+          "title": "Eclipses",
+          "url": "https://science.nasa.gov/eclipses/"
+        }
+      ],
+      "notes": "月食发生在满月时，可见范围是地球夜半球的相应区域；必须按 NASA 历表核对本地月出/月落与各阶段时间。半影月食变暗可能很微弱，不要画成每次都是明显红月；本日期为内容排期，不代表当天发生月食。",
+      "content_status": "draft_for_review",
+      "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "day": 22,
+  "date": "2027-01-22",
+  "weekday": "FRIDAY",
+  "token": "01/22",
+  "date_en": "JANUARY 22, 2027",
+  "seed_entry": "22. 同步萤火虫",
+  "seed_number": 22,
+  "seed_name": "同步萤火虫",
+  "category": "生物奇观",
+  "seed_science_full": "某些萤火虫种群的雄虫会出现群体同步闪光，具体同步机制与物种和环境有关。并非所有萤火虫都会同步。",
+  "seed_romance": "几千个小生命，约好了同一秒心动。",
+  "where_note": "美国大烟山国家公园Elkmont的代表性窗口通常在5月下旬至6月上旬，繁殖活动约持续2–3周，具体日期每年随土壤温度和天气变化。公园高峰观赏期可能实行预约/抽签和指定路线；不捕捉、不离开步道。",
+  "theme_zh": "同步萤火虫",
+  "theme_en": "Synchronous Fireflies",
+  "cover_title": "同步萤火虫",
+  "cover_line": "Small lights, one shared heartbeat.",
+  "what_title": "什么是同步萤火虫？",
+  "what_body": "在特定季节与地点，某些萤火虫种群的雄虫会出现群体同步闪光，同步机制与物种和环境有关；并非所有萤火虫都会同步。",
+  "where_items": [
+    "大烟山国家公园",
+    "5月底至6月初",
+    "不捕捉不离步道"
+  ],
+  "feeling": [
+    "微光",
+    "默契",
+    "心动"
+  ],
+  "caption_en": "A thousand small lights, one heartbeat.",
+  "poem_lines": [
+    "几千个小生命，",
+    "约好了同一秒心动。"
+  ],
+  "color_title": "夏夜萤光",
+  "color_swatches": [
+    {
+      "name": "萤火黄绿",
+      "approx": "#C9D37A"
+    },
+    {
+      "name": "苔藓绿",
+      "approx": "#5C7057"
+    },
+    {
+      "name": "夜林墨绿",
+      "approx": "#1F2E26"
+    },
+    {
+      "name": "暮蓝",
+      "approx": "#2E3B4E"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "初夏夜间森林，黑暗的树木与灌丛间点点黄绿色萤火虫光，光点有节奏地明灭成片，长曝光真实摄影质感，低饱和暗调。避免把光点堆成银河、灯串或彩虹色；不出现捕捉萤火虫的手、游客离道进入草丛的画面。",
+    "discovery_big": "宽幅夜间林间步道旁，成片同步闪烁的黄绿光点，前景以步道或木栈道暗示守规观赏。不承诺可见；避免把光点夸张成遍布全林的荧光，也不要出现游客离开步道或捕捉萤火虫。",
+    "discovery_small": "萤火虫停在叶尖附近的微距特写，腹部透出柔和黄绿光，背景深暗虚化。写实克制；避免夸张到照亮整片森林或画成 LED 灯珠。",
+    "poem_bg": "深绿近黑的夜间树林虚化背景，少量散落的黄绿光点，上方与中央大面积留白可叠浅色文字。避免霓虹与过密光斑。",
+    "color_texture": "潮湿苔藓、树皮与暗叶的微距纹理，叠少量柔焦黄绿光点，从苔藓绿过渡到夜林墨绿。避免塑料感与过饱和荧光绿。",
+    "brand_notes_bg": "上亮下暗的初夏林间暮色实拍/调色背景：上方约 65% 为明亮柔和的雾绿天光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深绿墨色，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现游客离开步道或捕捉萤火虫。"
+  },
+  "source_refs": [
+    {
+      "publisher": "National Park Service — Great Smoky Mountains",
+      "title": "Synchronous Fireflies",
+      "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+    },
+    {
+      "publisher": "Congaree NP",
+      "title": "Synchronous Fireflies at Congaree",
+      "url": "https://www.nps.gov/cong/learn/nature/synchronous-fireflies-at-congaree.htm"
+    }
+  ],
+  "notes": "并非所有萤火虫都会同步闪光；美国大烟山国家公园 Elkmont 的代表性窗口通常在 5 月下旬至 6 月上旬，且随土壤温度与天气逐年变化，01/22 是本页日期，不是观赏窗口，不承诺可见。高峰观赏期可能实行预约/抽签和指定路线，须查当年官方通告；不捕捉、不离开步道，图片不要出现离道或捕捉的画面。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

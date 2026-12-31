@@ -1,0 +1,78 @@
+{
+  "day": 29,
+  "date": "2027-01-29",
+  "weekday": "FRIDAY",
+  "token": "01/29",
+  "date_en": "JANUARY 29, 2027",
+  "seed_entry": "29. 日全食",
+  "seed_number": 29,
+  "seed_name": "日全食",
+  "category": "天文与宇宙",
+  "theme_zh": "日全食",
+  "theme_en": "Total Solar Eclipse",
+  "cover_title": "日全食",
+  "cover_line": "For a moment, noon becomes night.",
+  "what_title": "什么是日全食？",
+  "what_body": "月球完全遮住太阳光球时发生，只有位于全食带内的观察者才能看到全食；偏食阶段须用合规日食眼镜或间接投影法观测。",
+  "seed_science_full": "日全食发生在月球完全遮住太阳光球时，只有位于全食带内的观察者能看到全食。观测偏食阶段必须使用合规日食眼镜或间接投影法。",
+  "seed_romance": "月亮经过太阳前方，白昼短暂露出宇宙的边缘。",
+  "where_items": [
+    "全食带内才见全食",
+    "日期由天文历表定",
+    "偏食须合规日食镜"
+  ],
+  "where_note": "只能在全食带内看到日全食；日期和可见阶段由天文历表决定。偏食阶段必须使用符合ISO 12312-2的日食观测镜；只有太阳亮面完全被遮挡的全食阶段可短暂裸眼观看，太阳一露出立即戴回。",
+  "feeling": [
+    "庄严",
+    "静谧",
+    "敬畏"
+  ],
+  "caption_en": "A ring of light where noon should be.",
+  "poem_lines": [
+    "月亮经过太阳前方，",
+    "白昼短暂露出宇宙的边缘。"
+  ],
+  "color_title": "黑日银冕",
+  "color_swatches": [
+    {
+      "name": "日冕白",
+      "approx": "#E8E4D8"
+    },
+    {
+      "name": "暗日黑",
+      "approx": "#1B1D26"
+    },
+    {
+      "name": "暮光紫",
+      "approx": "#5C5878"
+    },
+    {
+      "name": "地平橙",
+      "approx": "#C9A16E"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "仅用官方/科研影像风格：全食阶段月面完全遮住太阳，外围银白日冕与暗蓝天空，地平线一圈暮色；不出现裸眼直视太阳的人物（任何阶段），不设计游客冒险摆拍，也不以未加滤镜的偏食直拍作画面。",
+    "discovery_big": "仅用官方/科研影像风格的全食带天文观测画面：全食阶段暗空中的日冕与地平暮光，或按历表合成的阶段序列；不出现裸眼注视太阳、无滤镜拍摄偏食的画面。",
+    "discovery_small": "官方/科研风格的间接观测细节：合规日食眼镜（ISO 12312-2）静物、小孔投影或投影观测的光斑；不出现裸眼直视太阳，不展示无滤镜直视偏食。",
+    "poem_bg": "仅用官方/科研影像风格：深蓝近黑的暮光天空与一圈柔和日冕光晕，大面积留白，可叠浅色文字；不出现太阳直射镜头与裸眼观看的人。",
+    "color_texture": "仅用官方/科研影像风格：全食阶段日冕的银白珍珠光泽与暗蓝天幕渐变纹理；低饱和、细腻，不用夸张彩虹光晕。",
+    "brand_notes_bg": "06 背景：暮色将尽的平缓天光与远山/地平线实拍方向，上方约 65% 为较亮的冷灰蓝暮色天光，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的山脊与地面，承托白色中文「与美好，不期而遇。」。仅用官方/科研影像风格、不出现太阳与裸眼直视太阳的人；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NASA Eclipse Viewing Safety",
+      "title": "Eclipse Viewing Safety",
+      "url": "https://science.nasa.gov/eclipses/safety/"
+    },
+    {
+      "publisher": "NASA Eclipses",
+      "title": "Eclipses",
+      "url": "https://science.nasa.gov/eclipses/"
+    }
+  ],
+  "notes": "本日期为内容排期，2027-01-29 并非种子确认的日食日期；实际日期、全食带与本地可见阶段必须按天文历表核对（NASA 历表）。偏食阶段必须使用符合 ISO 12312-2 的日食眼镜或间接投影；只有太阳亮面完全被遮挡的全食阶段可短暂裸眼，太阳一露出立即戴回。配图/方向不得出现裸眼直视太阳，不设计游客冒险画面。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

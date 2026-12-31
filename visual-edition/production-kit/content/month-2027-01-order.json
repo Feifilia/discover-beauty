@@ -1,0 +1,380 @@
+{
+  "version": "2027-01-month-order-v1",
+  "month": "2027-01",
+  "month_days": 31,
+  "basis": "discover-beauty/references/wonders-library.md 31 条种子，保持原文顺序；仅按用户 2026-12-31 确认对调 Day 2 与 Day 17，其余顺序不变。",
+  "confirmed_at": "2026-12-31",
+  "confirmed_by": "user (DSH conversation)",
+  "scope_note": "本文件只确定 2027-01 的 31 天题材顺序。内容核验、图片授权、版式生产与 DSH 推送仍是后续事项。",
+  "change": {
+    "type": "swap",
+    "days": [
+      2,
+      17
+    ],
+    "dates": [
+      "2027-01-02",
+      "2027-01-17"
+    ],
+    "before": {
+      "2027-01-02": "夜光云（seed 02）",
+      "2027-01-17": "荧光海（海洋生物发光）（seed 17）"
+    },
+    "after": {
+      "2027-01-02": "荧光海岸 / 荧光海（海洋生物发光）（seed 17）",
+      "2027-01-17": "夜光云（seed 02）"
+    },
+    "reason": "用户印象中的第 2 天是「荧光海岸」；在仓库 31 条种子内用最小改动实现，不引入 ChatGPT 七日示例中的星际尘埃 / 沙漠玫瑰晶体 / 陌生人的日落记录等未入库主题。"
+  },
+  "unused_chatgpt_weekly_example": "ChatGPT 原对话「一周的七种世界」为策展节奏示例（原话：仅为策展节奏示例，非已经完成事实核验的正式七日内容表），不用于 31 天月序；见 sources/CHATGPT_ORIGINAL_WEEKLY_SEVEN.md。",
+  "sequence": [
+    {
+      "day": 1,
+      "date": "2027-01-01",
+      "weekday": "FRIDAY",
+      "token": "01/01",
+      "seed_entry": "01. 贝母云",
+      "seed_number": 1,
+      "theme_zh": "贝母云",
+      "theme_en": "Nacreous Clouds",
+      "note": "基准日；确认版样张 samples/2027-01-01/。",
+      "seed_name": "贝母云"
+    },
+    {
+      "day": 2,
+      "date": "2027-01-02",
+      "weekday": "SATURDAY",
+      "token": "01/02",
+      "seed_entry": "17. 荧光海（海洋生物发光）",
+      "seed_number": 17,
+      "theme_zh": "荧光海岸",
+      "theme_en": "Bioluminescent Coast",
+      "cover_title": "荧光海岸",
+      "note": "与 Day 17 对调（用户 2026-12-31 确认）。已有 2027-01-02 原版版式重建样张：discover-beauty-day-02/。",
+      "seed_name": "荧光海（海洋生物发光）",
+      "display_note": "封面题作「荧光海岸」；种子条目为「荧光海（海洋生物发光）」。"
+    },
+    {
+      "day": 3,
+      "date": "2027-01-03",
+      "weekday": "SUNDAY",
+      "token": "01/03",
+      "seed_entry": "03. 幻日",
+      "seed_number": 3,
+      "theme_zh": "幻日",
+      "theme_en": "Sun Dogs",
+      "seed_name": "幻日"
+    },
+    {
+      "day": 4,
+      "date": "2027-01-04",
+      "weekday": "MONDAY",
+      "token": "01/04",
+      "seed_entry": "04. 月虹",
+      "seed_number": 4,
+      "theme_zh": "月虹",
+      "theme_en": "Moonbows",
+      "seed_name": "月虹"
+    },
+    {
+      "day": 5,
+      "date": "2027-01-05",
+      "weekday": "TUESDAY",
+      "token": "01/05",
+      "seed_entry": "05. 钻石尘",
+      "seed_number": 5,
+      "theme_zh": "钻石尘",
+      "theme_en": "Diamond Dust",
+      "seed_name": "钻石尘"
+    },
+    {
+      "day": 6,
+      "date": "2027-01-06",
+      "weekday": "WEDNESDAY",
+      "token": "01/06",
+      "seed_entry": "06. 22 度日晕",
+      "seed_number": 6,
+      "theme_zh": "22 度日晕",
+      "theme_en": "22° Halo",
+      "seed_name": "22 度日晕"
+    },
+    {
+      "day": 7,
+      "date": "2027-01-07",
+      "weekday": "THURSDAY",
+      "token": "01/07",
+      "seed_entry": "07. 环地平弧（火彩虹）",
+      "seed_number": 7,
+      "theme_zh": "环地平弧",
+      "theme_en": "Circumhorizontal Arc",
+      "seed_name": "环地平弧（火彩虹）"
+    },
+    {
+      "day": 8,
+      "date": "2027-01-08",
+      "weekday": "FRIDAY",
+      "token": "01/08",
+      "seed_entry": "08. 虹彩云",
+      "seed_number": 8,
+      "theme_zh": "虹彩云",
+      "theme_en": "Iridescent Clouds",
+      "seed_name": "虹彩云"
+    },
+    {
+      "day": 9,
+      "date": "2027-01-09",
+      "weekday": "SATURDAY",
+      "token": "01/09",
+      "seed_entry": "09. 布罗肯幽灵",
+      "seed_number": 9,
+      "theme_zh": "布罗肯幽灵",
+      "theme_en": "Brocken Spectre",
+      "seed_name": "布罗肯幽灵"
+    },
+    {
+      "day": 10,
+      "date": "2027-01-10",
+      "weekday": "SUNDAY",
+      "token": "01/10",
+      "seed_entry": "10. 乳状云",
+      "seed_number": 10,
+      "theme_zh": "乳状云",
+      "theme_en": "Mammatus Clouds",
+      "seed_name": "乳状云"
+    },
+    {
+      "day": 11,
+      "date": "2027-01-11",
+      "weekday": "MONDAY",
+      "token": "01/11",
+      "seed_entry": "11. 火山闪电",
+      "seed_number": 11,
+      "theme_zh": "火山闪电",
+      "theme_en": "Volcanic Lightning",
+      "seed_name": "火山闪电"
+    },
+    {
+      "day": 12,
+      "date": "2027-01-12",
+      "weekday": "TUESDAY",
+      "token": "01/12",
+      "seed_entry": "12. 熔岩湖",
+      "seed_number": 12,
+      "theme_zh": "熔岩湖",
+      "theme_en": "Lava Lake",
+      "seed_name": "熔岩湖"
+    },
+    {
+      "day": 13,
+      "date": "2027-01-13",
+      "weekday": "WEDNESDAY",
+      "token": "01/13",
+      "seed_entry": "13. 冰川蓝冰",
+      "seed_number": 13,
+      "theme_zh": "冰川蓝冰",
+      "theme_en": "Glacier Blue Ice",
+      "seed_name": "冰川蓝冰"
+    },
+    {
+      "day": 14,
+      "date": "2027-01-14",
+      "weekday": "THURSDAY",
+      "token": "01/14",
+      "seed_entry": "14. 冰泡湖",
+      "seed_number": 14,
+      "theme_zh": "冰泡湖",
+      "theme_en": "Ice Bubbles Lake",
+      "seed_name": "冰泡湖"
+    },
+    {
+      "day": 15,
+      "date": "2027-01-15",
+      "weekday": "FRIDAY",
+      "token": "01/15",
+      "seed_entry": "15. 冰花",
+      "seed_number": 15,
+      "theme_zh": "冰花",
+      "theme_en": "Frost Flowers",
+      "seed_name": "冰花"
+    },
+    {
+      "day": 16,
+      "date": "2027-01-16",
+      "weekday": "SATURDAY",
+      "token": "01/16",
+      "seed_entry": "16. 雪卷",
+      "seed_number": 16,
+      "theme_zh": "雪卷",
+      "theme_en": "Snow Rollers",
+      "seed_name": "雪卷"
+    },
+    {
+      "day": 17,
+      "date": "2027-01-17",
+      "weekday": "SUNDAY",
+      "token": "01/17",
+      "seed_entry": "02. 夜光云",
+      "seed_number": 2,
+      "theme_zh": "夜光云",
+      "theme_en": "Noctilucent Clouds",
+      "note": "与 Day 2 对调（用户 2026-12-31 确认）。原为 31 条种子库第 02 条。",
+      "seed_name": "夜光云"
+    },
+    {
+      "day": 18,
+      "date": "2027-01-18",
+      "weekday": "MONDAY",
+      "token": "01/18",
+      "seed_entry": "18. 火体虫发光",
+      "seed_number": 18,
+      "theme_zh": "火体虫发光",
+      "theme_en": "Pyrosome Bioluminescence",
+      "seed_name": "火体虫发光"
+    },
+    {
+      "day": 19,
+      "date": "2027-01-19",
+      "weekday": "TUESDAY",
+      "token": "01/19",
+      "seed_entry": "19. 海底盐水池",
+      "seed_number": 19,
+      "theme_zh": "海底盐水池",
+      "theme_en": "Brine Pool",
+      "seed_name": "海底盐水池"
+    },
+    {
+      "day": 20,
+      "date": "2027-01-20",
+      "weekday": "WEDNESDAY",
+      "token": "01/20",
+      "seed_entry": "20. 海雪",
+      "seed_number": 20,
+      "theme_zh": "海雪",
+      "theme_en": "Marine Snow",
+      "seed_name": "海雪"
+    },
+    {
+      "day": 21,
+      "date": "2027-01-21",
+      "weekday": "THURSDAY",
+      "token": "01/21",
+      "seed_entry": "21. 冰柱（海底冰指 / Brinicle）",
+      "seed_number": 21,
+      "theme_zh": "海底冰指",
+      "theme_en": "Brinicle",
+      "seed_name": "冰柱（海底冰指 / Brinicle）"
+    },
+    {
+      "day": 22,
+      "date": "2027-01-22",
+      "weekday": "FRIDAY",
+      "token": "01/22",
+      "seed_entry": "22. 同步萤火虫",
+      "seed_number": 22,
+      "theme_zh": "同步萤火虫",
+      "theme_en": "Synchronous Fireflies",
+      "seed_name": "同步萤火虫"
+    },
+    {
+      "day": 23,
+      "date": "2027-01-23",
+      "weekday": "SATURDAY",
+      "token": "01/23",
+      "seed_entry": "23. 帝王蝶迁徙",
+      "seed_number": 23,
+      "theme_zh": "帝王蝶迁徙",
+      "theme_en": "Monarch Migration",
+      "seed_name": "帝王蝶迁徙"
+    },
+    {
+      "day": 24,
+      "date": "2027-01-24",
+      "weekday": "SUNDAY",
+      "token": "01/24",
+      "seed_entry": "24. 马尾瀑布日落辉光（Horsetail Fall）",
+      "seed_number": 24,
+      "theme_zh": "马尾瀑布",
+      "theme_en": "Horsetail Fall",
+      "seed_name": "马尾瀑布日落辉光（Horsetail Fall）"
+    },
+    {
+      "day": 25,
+      "date": "2027-01-25",
+      "weekday": "MONDAY",
+      "token": "01/25",
+      "seed_entry": "25. 蘑菇生物发光",
+      "seed_number": 25,
+      "theme_zh": "蘑菇生物发光",
+      "theme_en": "Bioluminescent Mushrooms",
+      "seed_name": "蘑菇生物发光"
+    },
+    {
+      "day": 26,
+      "date": "2027-01-26",
+      "weekday": "TUESDAY",
+      "token": "01/26",
+      "seed_entry": "26. 仙女圈",
+      "seed_number": 26,
+      "theme_zh": "仙女圈",
+      "theme_en": "Fairy Circles",
+      "seed_name": "仙女圈"
+    },
+    {
+      "day": 27,
+      "date": "2027-01-27",
+      "weekday": "WEDNESDAY",
+      "token": "01/27",
+      "seed_entry": "27. 卡塔通博闪电",
+      "seed_number": 27,
+      "theme_zh": "卡塔通博闪电",
+      "theme_en": "Catatumbo Lightning",
+      "seed_name": "卡塔通博闪电"
+    },
+    {
+      "day": 28,
+      "date": "2027-01-28",
+      "weekday": "THURSDAY",
+      "token": "01/28",
+      "seed_entry": "28. 极光",
+      "seed_number": 28,
+      "theme_zh": "极光",
+      "theme_en": "Aurora",
+      "seed_name": "极光"
+    },
+    {
+      "day": 29,
+      "date": "2027-01-29",
+      "weekday": "FRIDAY",
+      "token": "01/29",
+      "seed_entry": "29. 日全食",
+      "seed_number": 29,
+      "theme_zh": "日全食",
+      "theme_en": "Total Solar Eclipse",
+      "seed_name": "日全食"
+    },
+    {
+      "day": 30,
+      "date": "2027-01-30",
+      "weekday": "SATURDAY",
+      "token": "01/30",
+      "seed_entry": "30. 流星雨",
+      "seed_number": 30,
+      "theme_zh": "流星雨",
+      "theme_en": "Meteor Shower",
+      "seed_name": "流星雨"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-31",
+      "weekday": "SUNDAY",
+      "token": "01/31",
+      "seed_entry": "31. 月食",
+      "seed_number": 31,
+      "theme_zh": "月食",
+      "theme_en": "Lunar Eclipse",
+      "seed_name": "月食"
+    }
+  ],
+  "display_title_note": "theme_zh 为版面显示名；seed_name 为种子库完整条目名（Day 2 显示为「荧光海岸」，Day 7 显示为「环地平弧」）。",
+  "date_token_format": "MM/DD（如 01/01、01/02、01/17）；封面右上三行 DAILY / WONDERS / · MM/DD；封面主题上方不再有序号（001 — 已删除，2026-12-31 最新规则）。"
+}

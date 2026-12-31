@@ -1,0 +1,78 @@
+{
+  "day": 24,
+  "date": "2027-01-24",
+  "weekday": "SUNDAY",
+  "token": "01/24",
+  "date_en": "JANUARY 24, 2027",
+  "seed_entry": "24. 马尾瀑布日落辉光（Horsetail Fall）",
+  "seed_number": 24,
+  "seed_name": "马尾瀑布日落辉光（Horsetail Fall）",
+  "category": "天空与大气",
+  "seed_science_full": "优胜美地国家公园El Capitan东侧的马尾瀑布，在特定冬季日落时，低角度阳光穿过瀑布水流，可能使水体呈现橙红色。这种现象依赖瀑布有水、天空晴朗和太阳角度合适。",
+  "seed_romance": "冬天的瀑布，借来太阳最后一束火色。",
+  "where_note": "通常在2月中下旬的晴朗日落时段有机会出现；必须同时有瀑布水流、晴空和合适的日落角度。具体年份受水量和云层影响。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告。",
+  "theme_zh": "马尾瀑布",
+  "theme_en": "Horsetail Fall",
+  "cover_title": "马尾瀑布",
+  "cover_line": "The last fire of the day, borrowed.",
+  "what_title": "什么是马尾瀑布？",
+  "what_body": "马尾瀑布在优胜美地国家公园 El Capitan 东侧，特定冬季日落时，低角度阳光穿过水流，可能让水体呈现橙红色。",
+  "where_items": [
+    "2月中下旬",
+    "晴朗日落时段",
+    "仅指定区域观赏"
+  ],
+  "feeling": [
+    "静候",
+    "炽烈",
+    "转瞬"
+  ],
+  "caption_en": "Winter water borrows the last fire of day.",
+  "poem_lines": [
+    "冬天的瀑布，",
+    "借来太阳最后一束火色。"
+  ],
+  "color_title": "落日瀑光",
+  "color_swatches": [
+    {
+      "name": "落日橙红",
+      "approx": "#D2764A"
+    },
+    {
+      "name": "余晖金",
+      "approx": "#D9B27A"
+    },
+    {
+      "name": "岩壁灰",
+      "approx": "#6E6A66"
+    },
+    {
+      "name": "暮蓝",
+      "approx": "#40566B"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "优胜美地 El Capitan 东侧岩壁上，一条细长的马尾瀑布被低角度落日染成橙红色，周围岩壁与天空偏冷蓝灰，真实冬季日落摄影质感。避免画成火焰、岩浆或把整座岩壁染红；避免游客攀爬或进入非指定区域。",
+    "discovery_big": "宽幅山谷视角：远处 El Capitan 岩壁上的橙红瀑布与暗蓝暮色山谷，前景为指定观景区域与远处安静人群剪影。遵循指定区域；避免游客越界、踩踏植被或聚集在路中。",
+    "discovery_small": "瀑布水流被夕阳照亮的近景细节，橙红水雾与冷灰岩面，真实长焦质感。不承诺可见；避免火苗、滤镜式荧光橙或过度锐化。",
+    "poem_bg": "暮色蓝灰山谷与岩壁剪影，瀑布处仅留一抹柔和橙红，大面积留白可叠文字。安静低饱和，避免火焰感或过亮橙色。",
+    "color_texture": "冬季岩壁、水雾与枯草松枝的微距纹理，落日橙红、余晖金、岩壁灰到暮蓝的层次。避免岩浆裂纹或火焰纹理。",
+    "brand_notes_bg": "上亮下暗的冬日暮色山谷实拍/调色背景：上方约 65% 为明亮柔和的暮蓝灰天光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深岩灰蓝，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现火焰或游客进入非指定区域。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Yosemite National Park (NPS)",
+      "title": "Horsetail Fall",
+      "url": "https://www.nps.gov/yose/planyourvisit/horsetailfall.htm"
+    },
+    {
+      "publisher": "2026 seasonal notice (illustrative, dates vary yearly)",
+      "title": "Yosemite National Park Prepares for 2026 Horsetail Fall Viewing",
+      "url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm"
+    }
+  ],
+  "notes": "这种现象通常在 2 月中下旬的晴朗日落出现，依赖瀑布有水、天空晴朗和太阳角度合适；01/24 是本页日期，不是观赏窗口，不承诺可见。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告；橙红来自低角度阳光，不是火。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

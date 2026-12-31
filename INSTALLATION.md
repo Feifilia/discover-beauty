@@ -90,7 +90,23 @@ To receive an automatic Morning Letter, your host agent must support scheduled t
 
 If your agent does not support scheduled tasks, simply ask for today's wonder whenever you want. No reminder or streak is required.
 
-## 5. Troubleshooting
+## 5. Visual edition (2027-01) — scheduled six-page delivery in DSH
+
+The repository also ships the **2027-01 visual edition**: a daily 1254×1254 six-page sheet. It is more than a Skill file: it contains ready images, a manifest, per-day content, credits and QA. The complete instructions are in [`visual-edition/INSTALL.md`](visual-edition/INSTALL.md); the short version:
+
+1. Copy `visual-edition/daily/` into your workspace as `discover-beauty-daily/` (or keep the `visual-edition/` folder and adjust the prompt paths).
+2. Optional: copy `visual-edition/production-kit/` as `discover-beauty-handoff-31days/` if you want to produce the not-yet-ready days. All 31 days of text content are already in `visual-edition/daily/content/`, so the text fallback works without the kit.
+3. Open `discover-beauty-daily/DSH_VISUAL_EDITION_PROMPT.md`, copy the **production prompt**, and replace any absolute paths with your own workspace path.
+4. In DSH → Automation, create a daily 07:30 (Asia/Shanghai) task, first run 2027-01-01 07:30, target **new session**, and paste the prompt.
+5. Activate it. Ready days (`ready=true` in `manifest.json`) deliver the six-page visual; not-yet-ready days deliver a short text-only version from that day's content and say it will update automatically.
+
+After launch, add or replace a day by updating `visual-edition/daily/YYYY-MM-DD/` and `manifest.json` (or use `_tools/register_day.py`) — no prompt change or re-activation needed. See [`visual-edition/UPDATE.md`](visual-edition/UPDATE.md).
+
+Status: 2027-01-01 to 2027-01-07 are ready; 2027-01-08 to 2027-01-31 are being produced day by day. The full 31-day **visual** set is not complete yet; the 31-day **content** is complete. Do not describe it as a finished 31-day visual set until every day in `manifest.json` is `ready=true`.
+
+> Host note: this visual delivery mode was tested on DSH (desktop/web with scheduled tasks and local image display). Other clients may read the Skill and text content, but local image rendering and scheduled delivery depend on the host. ChatGPT/Claude/Codex Skill uploads are not automatically visual-edition installers.
+
+## 6. Troubleshooting
 
 - **The agent does not recognize the Skill:** confirm that the complete folder is in a supported skills directory, the folder is named `discover-beauty`, and the client has reloaded its skills.
 - **The answer lacks the project style or sources:** confirm that the full folder was copied, including `references/` and `daily/`.

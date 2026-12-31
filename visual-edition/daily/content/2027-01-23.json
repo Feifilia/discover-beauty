@@ -1,0 +1,78 @@
+{
+  "day": 23,
+  "date": "2027-01-23",
+  "weekday": "SATURDAY",
+  "token": "01/23",
+  "date_en": "JANUARY 23, 2027",
+  "seed_entry": "23. 帝王蝶迁徙",
+  "seed_number": 23,
+  "seed_name": "帝王蝶迁徙",
+  "category": "生物奇观",
+  "seed_science_full": "北美东部帝王蝶会进行跨世代迁徙，部分个体飞往墨西哥中部越冬。迁徙路径和种群数量受到栖息地、气候等因素影响。",
+  "seed_romance": "一只蝴蝶很轻，许多只便能把季节带向远方。",
+  "where_note": "北美东部种群秋季迁往墨西哥中部越冬；西部种群则在加州沿海及下加利福尼亚部分林地越冬。保护区开放与访问规定需查当年官方信息。",
+  "theme_zh": "帝王蝶迁徙",
+  "theme_en": "Monarch Migration",
+  "cover_title": "帝王蝶迁徙",
+  "cover_line": "Many wings can carry a season.",
+  "what_title": "什么是帝王蝶迁徙？",
+  "what_body": "北美东部帝王蝶会进行跨世代迁徙，部分个体飞往墨西哥中部越冬；迁徙路径和种群数量受栖息地、气候等因素影响。",
+  "where_items": [
+    "墨西哥中部越冬",
+    "加州沿海林地",
+    "查当年开放规定"
+  ],
+  "feeling": [
+    "轻盈",
+    "壮阔",
+    "远方"
+  ],
+  "caption_en": "So light, yet they carry the season.",
+  "poem_lines": [
+    "一只蝴蝶很轻，",
+    "许多只，便能把季节带远。"
+  ],
+  "color_title": "帝王橙金",
+  "color_swatches": [
+    {
+      "name": "帝王橙",
+      "approx": "#D08A45"
+    },
+    {
+      "name": "蝶翼黑",
+      "approx": "#2B2624"
+    },
+    {
+      "name": "橄榄绿",
+      "approx": "#7C8763"
+    },
+    {
+      "name": "晨雾米",
+      "approx": "#E3D8C3"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "成群帝王蝶停满林木枝干，橙黑翅面在柔和晨光下层叠，背景深绿虚化，真实生态摄影质感，低饱和。避免游客触摸、摇晃树枝或摆拍蝴蝶落在手上。",
+    "discovery_big": "宽幅山林与成群帝王蝶栖息的树冠，橙黑翅点如薄片铺开，晨雾与深绿林影相伴。写实克制；避免夸张成橙色花海或特效光点。",
+    "discovery_small": "一只帝王蝶停在花或树皮上的微距特写，翅脉与橙黑边缘清晰，晨光柔和。避免人为抓握、摆拍或画面中出现游客手部。",
+    "poem_bg": "冬日林间薄雾与深绿林木的虚化背景，少量橙黑蝶翅光斑，大面积留白可叠文字。低饱和；避免密集蝶群或高饱和橙色。",
+    "color_texture": "蝶翅橙黑翅脉的微距纹理，或松针、枯叶的肌理，帝王橙、蝶翼黑、橄榄绿到晨雾米的层次。避免塑料亮片质感。",
+    "brand_notes_bg": "上亮下暗的清晨山林实拍/调色背景：上方约 65% 为明亮柔和的晨雾米灰天光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深松绿，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现游客触碰或捕捉蝴蝶。"
+  },
+  "source_refs": [
+    {
+      "publisher": "U.S. Fish & Wildlife Service",
+      "title": "Monarch (Danaus plexippus)",
+      "url": "https://www.fws.gov/species/monarch-danaus-plexippus"
+    },
+    {
+      "publisher": "California Department of Fish and Wildlife",
+      "title": "Monarch Butterfly",
+      "url": "https://wildlife.ca.gov/Conservation/Invertebrates/Monarch-Butterfly"
+    }
+  ],
+  "notes": "北美东部帝王蝶秋季迁往墨西哥中部越冬，西部种群则在加州沿海及下加利福尼亚部分林地越冬，不要把墨西哥中部当作唯一越冬地。保护区开放与访问规定需查当年官方信息，具体观赏窗口以当年官方为准，不承诺可见；图片避免游客触碰或捕捉蝴蝶。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

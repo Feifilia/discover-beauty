@@ -1,0 +1,73 @@
+{
+  "day": 16,
+  "date": "2027-01-16",
+  "weekday": "SATURDAY",
+  "token": "01/16",
+  "date_en": "JANUARY 16, 2027",
+  "seed_entry": "16. 雪卷",
+  "seed_number": 16,
+  "seed_name": "雪卷",
+  "category": "冰雪与极地",
+  "theme_zh": "雪卷",
+  "theme_en": "Snow Rollers",
+  "cover_title": "雪卷",
+  "cover_line": "Wind rolls winter into white.",
+  "what_title": "什么是雪卷？",
+  "what_body": "雪卷（Snow Rollers）是风推动松散雪层在地面滚动形成的自然结构，通常需要合适的雪况、风力和地表条件。",
+  "seed_science_full": "雪卷是风推动松散雪层在地面滚动形成的自然结构，通常需要合适的雪况、风力和地表条件。",
+  "seed_romance": "风把雪轻轻卷起，留下一个空心的白色圆筒。",
+  "where_items": [
+    "冰壳或硬雪层",
+    "湿松薄雪与阵风",
+    "开阔平地或缓坡"
+  ],
+  "where_note": "需要地面有冰壳或硬雪层、上方有薄层湿而松的雪，以及持续阵风；开阔平地或缓坡较有利。",
+  "feeling": [
+    "轻盈",
+    "俏皮",
+    "清冽"
+  ],
+  "caption_en": "A small white secret left by the wind.",
+  "poem_lines": [
+    "风把雪轻轻卷起，",
+    "留下一个空心的白色圆筒。"
+  ],
+  "color_title": "风卷雪白",
+  "color_swatches": [
+    {
+      "name": "新雪白",
+      "approx": "#ECEFF0"
+    },
+    {
+      "name": "雪影蓝",
+      "approx": "#C3D2DA"
+    },
+    {
+      "name": "晴空灰蓝",
+      "approx": "#9DB2BF"
+    },
+    {
+      "name": "冰壳灰",
+      "approx": "#7E909B"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "开阔雪原上一排自然滚成的空心雪卷，表面有薄雪与雪层纹理，低角度冬日阳光拉出淡蓝阴影；真实雪质，安静留白。避免画成雪人、雪球、人工堆砌或巨环。",
+    "discovery_big": "缓坡雪原上大小不一的雪卷与滚动留下的轨迹，远处暗色树林与淡蓝天空；宽幅构图，冷白为主。避免夸张成巨大雪环或出现人物。",
+    "discovery_small": "单个雪卷的侧面微距，能看出空心的螺旋层次、薄雪壳与内部阴影；真实细节。避免光滑塑料感或人工雪。",
+    "poem_bg": "淡蓝灰雪原与零散雪卷，天空占上部，大面积留白可叠深色文字；安静、低饱和。避免人物、车辆与暖黄滤镜。",
+    "color_texture": "雪卷截面与薄雪壳的纹理微距，新雪白、雪影蓝、晴空灰蓝与冰壳灰的层次。避免闪粉、泡沫或人造雪质感。",
+    "brand_notes_bg": "上亮下暗的冬日雪原实拍/调色背景：上方约 65% 为明亮的冬日雪原天光与淡蓝天空，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的蓝灰雪坡与暗色树林，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；不出现人物或游客；避免顶部过暗或底部过亮导致文字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Royal Meteorological Society",
+      "title": "Snow rollers spotted in UK",
+      "url": "https://www.rmets.org/metmatters/snow-rollers-spotted-uk"
+    }
+  ],
+  "notes": "雪卷需要冰壳或硬雪层、薄层湿而松的雪与持续阵风同时配合，形成条件较苛刻。不要把雪卷画成人工雪球、雪人或整齐摆拍；本主题不涉及上冰风险，画面仍保持无人、真实。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -1,0 +1,78 @@
+{
+  "day": 28,
+  "date": "2027-01-28",
+  "weekday": "THURSDAY",
+  "token": "01/28",
+  "date_en": "JANUARY 28, 2027",
+  "seed_entry": "28. 极光",
+  "seed_number": 28,
+  "seed_name": "极光",
+  "category": "天文与宇宙",
+  "theme_zh": "极光",
+  "theme_en": "Aurora",
+  "cover_title": "极光",
+  "cover_line": "The sun's letter, written in green.",
+  "what_title": "什么是极光？",
+  "what_body": "太阳风中的带电粒子进入地球磁层，沿磁力线影响高层大气，与氧、氮等成分相互作用产生光；颜色与高度和大气成分有关。",
+  "seed_science_full": "极光与太阳风中的带电粒子进入地球磁层并沿磁力线影响高层大气有关，粒子与氧、氮等成分相互作用产生光。颜色与高度和大气成分有关。",
+  "seed_romance": "太阳寄来的信，绕过地球磁场，落在夜空。",
+  "where_items": [
+    "高纬度地区",
+    "黑暗晴朗夜空",
+    "费尔班克斯一带"
+  ],
+  "where_note": "高纬度、黑暗且晴朗的夜空最有利；阿拉斯加费尔班克斯一带常见观赏季约为8月下旬至4月下旬。春分/秋分附近统计上可能较有利，但不是保证。",
+  "feeling": [
+    "梦幻",
+    "清冷",
+    "辽阔"
+  ],
+  "caption_en": "The sun's letters, folded into light.",
+  "poem_lines": [
+    "太阳寄来的信，",
+    "绕过地球磁场，落在夜空。"
+  ],
+  "color_title": "极光幽绿",
+  "color_swatches": [
+    {
+      "name": "极光绿",
+      "approx": "#5FA98B"
+    },
+    {
+      "name": "冰原青",
+      "approx": "#A8C7BF"
+    },
+    {
+      "name": "夜空靛",
+      "approx": "#223650"
+    },
+    {
+      "name": "极地紫",
+      "approx": "#6E6288"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "高纬度黑暗晴朗夜空中的极光弧，绿色光幕低垂、上方深蓝星空，下方雪原与针叶林剪影；真实长曝光摄影质感，低饱和冷调；避免霓虹灯式荧光与魔法光效，不暗示每晚必有。",
+    "discovery_big": "费尔班克斯一带冬夜的开阔雪原与远山，极光带横跨天空，绿光与紫色边缘过渡自然；暗部扎实，体现需要黑暗晴朗夜空的条件性，不承诺出现。",
+    "discovery_small": "雪面、针叶枝或木屋屋顶映着微弱天光，或极光在雪地/湖面的淡淡倒影；安静克制，不夸张发光。",
+    "poem_bg": "暗蓝夜空与一道淡淡极光弧，大面积留白，可叠浅色文字；光带柔和，避免过亮喧哗。",
+    "color_texture": "极光光幕的细密竖向条纹与夜空渐变纹理，低饱和极光绿、靛蓝与极地紫；或雪粒与霜面微距。",
+    "brand_notes_bg": "06 背景：暮光或极光微光下的雪原与远山实拍方向，上方约 65% 为较亮的蓝灰天光与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的雪坡与林线，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NASA Science — Auroras",
+      "title": "Auroras",
+      "url": "https://science.nasa.gov/sun/auroras/"
+    },
+    {
+      "publisher": "National Science Foundation",
+      "title": "How to catch the aurora",
+      "url": "https://www.nsf.gov/science-matters/how-catch-aurora"
+    }
+  ],
+  "notes": "极光需要高纬度、黑暗且晴朗的夜空；春分/秋分附近统计上可能较有利，但不是保证，不承诺可见。配图不画成霓虹灯或永不熄灭的光幕；本日期为内容排期，不代表当日有极光。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

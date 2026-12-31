@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-05",
+  "weekday": "TUESDAY",
+  "token": "01/05",
+  "date_en": "JANUARY 5, 2027",
+  "theme_zh": "钻石尘",
+  "theme_en": "Diamond Dust",
+  "cover_line": "The air itself begins to sparkle.",
+  "what_title": "什么是钻石尘？",
+  "what_body": "钻石尘由悬浮在近地面空气中的微小冰晶组成，阳光照射时会闪闪发亮，常发生在非常寒冷、相对稳定的空气中。",
+  "where_items": [
+    "晴朗、平静、严寒",
+    "极地 · 高山",
+    "约低于 −10°C"
+  ],
+  "where_note": "WMO 指出常见于晴朗、平静、寒冷环境，典型气温低于约 −10°C；阳光照射时更容易看见闪光；不要把普通降雪或雾误认作钻石尘。",
+  "feeling": [
+    "凛冽",
+    "晶莹",
+    "静默"
+  ],
+  "caption_en": "Tiny crystals of ice, caught in the winter light.",
+  "poem_lines": [
+    "晴朗的空气里，",
+    "也会落下一场细小的雪。"
+  ],
+  "color_title": "霜晶微光",
+  "color_swatches": [
+    {
+      "name": "霜晶白",
+      "approx": "#E2E5E4"
+    },
+    {
+      "name": "寒空蓝",
+      "approx": "#8EA7BD"
+    },
+    {
+      "name": "霜银",
+      "approx": "#BFC6C9"
+    },
+    {
+      "name": "浅金",
+      "approx": "#D4C6AA"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "极寒晴朗清晨，低角度阳光照亮空气中悬浮的细冰晶，像细小钻石闪烁；雪地或暗树剪影；冷蓝白，干净、克制。",
+    "discovery_big": "阳光中闪烁的钻石尘，广角霜原或雪地；真实的微小光点，不要假亮片。",
+    "discovery_small": "树枝、衣物或睫毛上的霜晶微距细节。",
+    "poem_bg": "浅冷灰蓝的冬日雪原与光点，大面积留白。",
+    "color_texture": "冰晶或霜面微距，细碎光点与冷银纹理。",
+    "brand_notes_bg": "上亮下暗的极寒清晨雪原实拍：上方约 65% 为泛白冷蓝天空与低阳光薄雾，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗雪丘或林线，承托白色中文。冷银蓝调；仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是钻石尘现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "WMO International Cloud Atlas",
+      "title": "Diamond dust",
+      "url": "https://cloudatlas.wmo.int/en/diamond-dust.html"
+    }
+  ],
+  "notes": "钻石尘是近地面微小冰晶，不是普通降雪；不要画成亮片或魔法粉。",
+  "day": 5,
+  "seed_entry": "05. 钻石尘",
+  "seed_number": 5,
+  "seed_name": "钻石尘",
+  "category": "冰雪与极地",
+  "cover_title": "钻石尘",
+  "seed_science_full": "钻石尘由悬浮在近地面空气中的微小冰晶组成，阳光照射时会闪闪发亮。它常发生在非常寒冷、相对稳定的空气中。",
+  "seed_romance": "晴朗的空气里，也会落下一场细小的雪。",
+  "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

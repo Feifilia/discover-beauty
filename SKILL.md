@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires an agent that supports the Agent Skills folder format and can read bundled reference files. Scheduled delivery depends on host-agent automation support."
 metadata:
   author: Flora
-  version: "0.2.3"
+  version: "0.3.0"
 ---
 
 # Discover Beauty
@@ -47,6 +47,18 @@ Use the three-layer structure defined in `references/morning-letter.md`:
 Default to one image and concise copy. Do not force the user to click, answer a question, save, react, or complete anything. Silence is a successful response.
 
 Never end every edition with a question or call to action. Avoid streaks, scores, completion language, guilt-inducing reminders, and manufactured urgency.
+
+## Visual edition (2027-01, optional bundled delivery mode)
+
+The repository includes a pre-built January 2027 visual edition under `visual-edition/`. Use it when the user asks for the visual edition, or when the host runs the scheduled visual delivery set up from `visual-edition/INSTALL.md`. Otherwise keep the default Morning Letter experience above.
+
+1. Read `visual-edition/daily/manifest.json` and find today's entry (date in Asia/Shanghai unless the user asks for another date).
+2. If `ready=true` and the cover, six-page sheet and six page files exist: follow `visual-edition/daily/DSH_VISUAL_EDITION_PROMPT.md` (the production prompt). Show the cover first, then the full sheet, read the day's `content.json`, `credits.md`, and `qa.md`, and label AI-generated vs licensed-photography content exactly as recorded. Use `present` if the host offers it. Do not redraw or edit images or copy.
+3. If the day is not ready or files are missing: deliver a short text-only version from the day's `content.json` (or `visual-edition/daily/content/YYYY-MM-DD.json`) and say the visual edition will update automatically. Never substitute an older day's images, never generate replacement images, and never claim visuals are ready when they are not.
+4. If the host cannot read/display local images or the visual assets are not installed, use the default Morning Letter text experience and say the visual edition is not installed. Do not invent image URLs.
+5. Dates are content schedules, not the dates on which a phenomenon occurs; never say "visible tonight" or "happens today" unless the verified content says so.
+
+Ready days are authoritative in `visual-edition/daily/manifest.json` (`ready`). The visual edition is updated day by day; adding or replacing a day needs no prompt change. See `visual-edition/README.md`, `INSTALL.md`, and `UPDATE.md`.
 
 ## Truth labels
 

@@ -1,0 +1,73 @@
+{
+  "day": 15,
+  "date": "2027-01-15",
+  "weekday": "FRIDAY",
+  "token": "01/15",
+  "date_en": "JANUARY 15, 2027",
+  "seed_entry": "15. 冰花",
+  "seed_number": 15,
+  "seed_name": "冰花",
+  "category": "冰雪与极地",
+  "theme_zh": "冰花",
+  "theme_en": "Frost Flowers",
+  "cover_title": "冰花",
+  "cover_line": "The thinnest ice still blooms.",
+  "what_title": "什么是冰花？",
+  "what_body": "海冰或极冷水面上的冰花，可在特定温湿度条件下形成；盐分、温度和水汽交换会影响其形态，不同资料中的“冰花”也可能指不同冰晶结构。",
+  "seed_science_full": "海冰或极冷水面上的冰花可在特定温湿度条件下形成，盐分、温度和水汽交换会影响其形态。不同资料中“冰花”也可能指不同冰晶结构。",
+  "seed_romance": "最薄的冰，也能长出像花一样的枝条。",
+  "where_items": [
+    "极地新生薄海冰",
+    "极冷且风弱",
+    "仅远观不踏海冰"
+  ],
+  "where_note": "多形成于新生、较薄的海冰表面，需要极冷空气、合适水汽条件和较弱风；形成后可能很快消失。属于极地海冰环境，不要自行踏上海冰。",
+  "feeling": [
+    "清冷",
+    "纤薄",
+    "易逝"
+  ],
+  "caption_en": "Even the thinnest ice can flower.",
+  "poem_lines": [
+    "最薄的冰，",
+    "也能长出像花一样的枝条。"
+  ],
+  "color_title": "冰花霜白",
+  "color_swatches": [
+    {
+      "name": "霜花白",
+      "approx": "#E8EBEA"
+    },
+    {
+      "name": "薄冰蓝",
+      "approx": "#B9CDD6"
+    },
+    {
+      "name": "海雾灰",
+      "approx": "#93A8B1"
+    },
+    {
+      "name": "极夜蓝",
+      "approx": "#4E6577"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "微距呈现新生薄海冰表面如花枝般生长的冰花，霜白与淡蓝，晶体纤细；仅用官方/科研影像风格、不出现游客接近危险区（授权实拍），不安排任何人踏上或靠近海冰。避免画成陆地霜花、雪绒或假雪花。",
+    "discovery_big": "科研影像风格的宽幅：极地海面新生薄冰上成片冰花，低角度冷光，远处浮冰与暗色海面；冷白、淡蓝，安静开阔。避免出现人物、游客或脚印。",
+    "discovery_small": "单簇冰花晶体微距，纤细如枝条的冰晶结构附着在薄冰表面；冷白与淡蓝，真实科研影像质感。避免人物、手套或假雪花贴图。",
+    "poem_bg": "冷蓝灰的极地海面与薄冰，远处一线浮冰，天空与海面大面积留白可叠深色文字。避免人物、高饱和蓝与过重纹理。",
+    "color_texture": "冰花晶簇与薄冰表面的微距纹理，霜花白、薄冰蓝、海雾灰与极夜蓝的层次；真实晶体感。避免亮片、玻璃纤维或雪花贴图。",
+    "brand_notes_bg": "上亮下暗的极地海冰实拍/调色背景：上方约 65% 为明亮冷白的极地天光与远处冰原，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深蓝灰海冰与海面，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人踏上冰面；避免顶部过暗或底部过亮导致文字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Science of Sea Ice",
+      "url": "https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice"
+    }
+  ],
+  "notes": "冰花属于极地海冰环境，不要自行踏上海冰，也不要把一般霜花当作冰花；不同资料中的“冰花”可能指不同冰晶结构。影像仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人上冰或靠近；形成后可能很快消失，不作保证性描述。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

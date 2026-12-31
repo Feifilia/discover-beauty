@@ -1,0 +1,70 @@
+{
+  "source_anchor": "reference/original-neutral-sixpage.png",
+  "source_anchor_sha256": "ff8eacb87dbcc79ccc21c21e31f981a2362b0642c289af7e68745ca5e7a21d38",
+  "date": "2027-01-01",
+  "token": "01/01",
+  "date_en": "JANUARY 1, 2027",
+  "cover_box": [
+    0,
+    0,
+    423,
+    635
+  ],
+  "changes": {
+    "cover_top_right": "· 001 -> · 01/01",
+    "cover_main_serial": "001 — -> removed (deleted; theme name stays in place)",
+    "cover_bottom_date": "DECEMBER 31, 2026 -> JANUARY 1, 2027",
+    "inner_page_headers": "pages 2/4/5: 001 -> 01/01 (user-confirmed daily rule)"
+  },
+  "allowed_edit_regions": {
+    "cover": [
+      0,
+      0,
+      423,
+      635
+    ],
+    "p2_header": [
+      740,
+      10,
+      820,
+      45
+    ],
+    "p4_header": [
+      220,
+      655,
+      410,
+      687
+    ],
+    "p5_header": [
+      640,
+      655,
+      830,
+      687
+    ]
+  },
+  "diff": {
+    "changed_pixels": 6872,
+    "changed_bbox": [
+      27,
+      18,
+      825,
+      677
+    ],
+    "changed_pixels_on_cover": 3072,
+    "changed_pixels_outside_cover": 3800,
+    "changed_pixels_outside_allowed_regions": 0,
+    "total_pixels": 1572516
+  },
+  "outputs": {
+    "full": "calendar-corrected-full.png",
+    "cover": "cover-corrected.png"
+  },
+  "provenance": {
+    "anchor_is_ai_generated": true,
+    "anchor_c2pa_digital_source_type": "trainedAlgorithmicMedia",
+    "note": "Minimal programmatic date overlay on the AI-generated anchor. Original anchor left untouched. C2PA is not carried over to this derivative; keep this report and original-source.json with the files."
+  },
+  "fonts_used_for_overlay": [
+    "Baskerville Regular (macOS system font) for the top label, date line, and inner page headers"
+  ]
+}

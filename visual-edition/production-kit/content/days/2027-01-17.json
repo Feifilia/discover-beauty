@@ -1,0 +1,78 @@
+{
+  "day": 17,
+  "date": "2027-01-17",
+  "weekday": "SUNDAY",
+  "token": "01/17",
+  "date_en": "JANUARY 17, 2027",
+  "seed_entry": "02. 夜光云",
+  "seed_number": 2,
+  "seed_name": "夜光云",
+  "category": "天空与大气",
+  "theme_zh": "夜光云",
+  "theme_en": "Noctilucent Clouds",
+  "cover_title": "夜光云",
+  "cover_line": "The highest clouds keep the blue.",
+  "what_title": "什么是夜光云？",
+  "what_body": "夜光云是地球大气中已知云层里位置最高的一类，位于中间层顶部附近，由微小冰晶反射太阳光，常在夏季暮光时分出现在高纬度地平线上。",
+  "seed_science_full": "夜光云是地球大气中已知云层里位置最高的一类，位于中间层顶部附近。它们由微小冰晶反射太阳光，常在夏季暮光时分出现在高纬度地平线上。",
+  "seed_romance": "当天空已经睡去，最高处的云还留着一点蓝。",
+  "where_items": [
+    "高纬度地区",
+    "晚春至夏季",
+    "暮色时分"
+  ],
+  "where_note": "北半球通常在晚春至夏季；日落后约30–60分钟，面向西方地平线观察。主要见于高纬度，较低纬度偶尔也可能出现。",
+  "feeling": [
+    "幽蓝",
+    "静谧",
+    "遥远"
+  ],
+  "caption_en": "At the edge of space, evening lingers.",
+  "poem_lines": [
+    "当天空已经睡去，",
+    "最高处的云还留着一点蓝。"
+  ],
+  "color_title": "夜光幽蓝",
+  "color_swatches": [
+    {
+      "name": "夜光蓝",
+      "approx": "#5E7F9F"
+    },
+    {
+      "name": "雾霭青",
+      "approx": "#86A3AC"
+    },
+    {
+      "name": "月光银",
+      "approx": "#D7DDE0"
+    },
+    {
+      "name": "深海蓝",
+      "approx": "#3E5A78"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "深蓝极地暮色天空，地平线上方细薄的银蓝色夜光云波纹，下方暗色山脊或海面剪影；大面积夜空留白，安静、低饱和。避免画成极光、银河、白日卷云或霓虹光带。",
+    "discovery_big": "高纬度暮色中横向铺开的夜光云，银蓝波纹在深蓝天空层层延展，地平线留一线微光；宽幅构图。避免霓虹饱和、星点堆砌与极光化处理。",
+    "discovery_small": "暗色湖面或海面映出微亮夜空与远山，天边淡淡一抹夜光云；安静细节。避免倒影过亮、镜面塑料感或人物。",
+    "poem_bg": "冷蓝灰暮色与细薄夜光云，天空占画面大部，大面积留白可叠深色文字；柔和、低饱和。避免过暗、过花或极光绿。",
+    "color_texture": "透光蓝白冰晶或薄云微距纹理，夜光蓝、雾霭青、月光银与深海蓝的层次；细腻真实。避免亮片、水晶贴图与霓虹渐变。",
+    "brand_notes_bg": "上亮下暗的极地暮色实拍/调色背景：上方约 65% 为较明亮的冷蓝暮色天空与薄云，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为较暗的远山或海面剪影，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；不出现人物或游客；避免顶部过暗、底部过亮或霓虹化导致文字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NASA Earth Observatory",
+      "title": "Polar Mesospheric Clouds, South Pacific Ocean",
+      "url": "https://science.nasa.gov/earth/earth-observatory/polar-mesospheric-clouds-south-pacific-ocean-80217/"
+    },
+    {
+      "publisher": "NASA",
+      "title": "Space Station View of Noctilucent Clouds",
+      "url": "https://www.nasa.gov/image-article/space-station-view-of-noctilucent-clouds/"
+    }
+  ],
+  "notes": "夜光云是夏季高纬度暮色现象，日落后约 30–60 分钟面向西方地平线更容易看到；1 月发布只是排期，不代表当季可见。它既不是极光，也不是普通卷云；影像按冷蓝暮色与细薄云丝处理，避免霓虹化或星空化。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

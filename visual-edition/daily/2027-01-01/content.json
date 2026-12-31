@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "weekday": "FRIDAY",
+  "token": "01/01",
+  "date_en": "JANUARY 1, 2027",
+  "theme_zh": "贝母云",
+  "theme_en": "Nacreous Clouds",
+  "cover_line": "A sky made of pearls.",
+  "what_title": "什么是贝母云？",
+  "what_body": "贝母云（Nacreous Clouds）是一种出现在极地平流层的罕见云，由极冷的冰晶在阳光下产生衍射，呈现出珍珠般的彩色光泽。",
+  "where_items": [
+    "高纬度地区",
+    "冬季至初春",
+    "日出前或日落后"
+  ],
+  "where_note": "形成需要极冷的平流层条件，目击并不常见；日出前或日落后、太阳位于地平线下数度时更容易显色。",
+  "feeling": [
+    "惊喜",
+    "浪漫",
+    "珍珠虹彩"
+  ],
+  "caption_en": "In the coldest corners of the sky, beauty appears in the most unexpected way.",
+  "poem_lines": [
+    "有些美好，",
+    "隔着山海，也会抵达。"
+  ],
+  "color_title": "珍珠虹彩",
+  "color_swatches": [
+    {
+      "name": "雾蓝",
+      "approx": "#BBC4CE"
+    },
+    {
+      "name": "灰苔绿",
+      "approx": "#BCC4BD"
+    },
+    {
+      "name": "浅砂金",
+      "approx": "#D8C5B0"
+    },
+    {
+      "name": "石灰灰",
+      "approx": "#CDC9C2"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "蓝灰暮色天空中的珍珠虹彩贝母云，下方深色雪山；大面积天空留白；安静、空灵、低饱和；即基准图封面。",
+    "discovery_big": "横向展开的贝母云与珍珠虹彩；柔和的蓝灰天空。",
+    "discovery_small": "远山之上的低空与薄云，或雪原细节；冷调、安静。",
+    "poem_bg": "淡蓝灰与浅粉虹彩的柔和天空，大量留白。",
+    "color_texture": "珍珠母/贝壳的蓝灰、米金与虹彩微距纹理。",
+    "brand_notes_bg": "保持原版 06（雾山、文字与结构原样）；本张为原稿基准日，未换背景。"
+  },
+  "source_refs": [
+    {
+      "publisher": "WMO International Cloud Atlas",
+      "title": "Nacreous clouds",
+      "url": "https://cloudatlas.wmo.int/en/nacreous-clouds.html"
+    },
+    {
+      "publisher": "Met Office",
+      "title": "Unusual cloud formations",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations"
+    }
+  ],
+  "notes": "基准日；已按 2026-12-31 最新规则重出「原稿调整版」：封面删掉 001 — 序号、右上 · 01/01、内页页眉 01/01、左下 JANUARY 1, 2027；06 保持原版。见 samples/2027-01-01/（旧 01.01 点号版归档在 superseded-dot-token/）。色卡按锚点实际 4 枚校正。",
+  "brand_notes_bg": {
+    "rule": "06 Brand Notes 保持原版版式、文字与结构；每天只替换背景图。",
+    "day1": "2027-01-01 为原稿基准日，06 保持原版雾山（未替换）。"
+  },
+  "day": 1,
+  "seed_entry": "01. 贝母云",
+  "seed_number": 1,
+  "seed_name": "贝母云",
+  "category": "天空与大气",
+  "cover_title": "贝母云",
+  "seed_science_full": "贝母云（极地平流层云）形成于非常寒冷的平流层，细小冰晶对光产生衍射与干涉，形成珍珠般的虹彩，常呈现粉色、紫色等色彩。它们常在高纬度冬季、日落后或日出前被看见。",
+  "seed_romance": "有些光，要等太阳落下去才肯出现。",
+  "poem_source": "原版锚点确认版诗句（原版 贝母云；种子 01 浪漫句为另一版本，未替换原版）",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

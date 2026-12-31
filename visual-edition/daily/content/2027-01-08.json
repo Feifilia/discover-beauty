@@ -1,0 +1,78 @@
+{
+  "day": 8,
+  "date": "2027-01-08",
+  "weekday": "FRIDAY",
+  "token": "01/08",
+  "date_en": "JANUARY 8, 2027",
+  "seed_entry": "08. 虹彩云",
+  "seed_number": 8,
+  "seed_name": "虹彩云",
+  "category": "天空与大气",
+  "theme_zh": "虹彩云",
+  "theme_en": "Iridescent Clouds",
+  "cover_title": "虹彩云",
+  "cover_line": "Clouds wear a thin shell of colour.",
+  "what_title": "什么是虹彩云？",
+  "what_body": "虹彩云的颜色来自云中微小水滴或冰晶对光的衍射，常呈现柔和的粉色、绿色等色彩，多出现在太阳附近的薄云中。",
+  "seed_science_full": "虹彩云的颜色来自云中微小水滴或冰晶对光的衍射，常呈现柔和的粉色、绿色等色彩。它通常出现在太阳附近的薄云中。",
+  "seed_romance": "云边缘有时会像一层薄薄的贝壳。",
+  "where_items": [
+    "微滴大小均匀",
+    "靠近太阳视角",
+    "用建筑遮挡太阳"
+  ],
+  "where_note": "薄云、大小较均匀的微小水滴或冰晶，以及靠近太阳的视角有利于观察。观察时用建筑物遮挡太阳，切勿直视太阳。",
+  "feeling": [
+    "轻盈",
+    "幻彩",
+    "温柔"
+  ],
+  "caption_en": "A shell of colour, worn by the cloud.",
+  "poem_lines": [
+    "云边缘有时会像",
+    "一层薄薄的贝壳。"
+  ],
+  "color_title": "虹彩薄云",
+  "color_swatches": [
+    {
+      "name": "云母粉",
+      "approx": "#D8BFC4"
+    },
+    {
+      "name": "薄云绿",
+      "approx": "#B9CDBF"
+    },
+    {
+      "name": "天光蓝",
+      "approx": "#A9C1D2"
+    },
+    {
+      "name": "暮云灰",
+      "approx": "#7F8C96"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "薄云边缘浮现柔和的粉、绿、浅金虹彩，太阳被建筑屋檐或山脊遮挡，只露出带虹彩的薄云；冷蓝灰天空、低饱和、大面积留白。避免把整片云涂成彩虹、避免霓虹饱和，也不要出现直视太阳的人眼。",
+    "discovery_big": "太阳附近的薄云横贯画面，云缘有细窄的粉绿衍射色带，下方压一条远山或屋顶剪影作比例；真实光学质感。避免太阳直射镜头产生夸张光斑，也不要做成极光或彩绘效果。",
+    "discovery_small": "高积云或卷云边缘的局部虹彩特写，色彩细腻、粉绿相间，背景为浅蓝灰天空；安静、克制。避免高饱和渐变和明显后期笔触。",
+    "poem_bg": "淡粉绿虹彩与浅蓝灰天空柔和过渡，云层轻薄、大面积留白，可叠深色文字；低饱和、通透。避免强对比和抢眼色彩。",
+    "color_texture": "贝壳内壁或薄云微距的珠光纹理，粉、绿、蓝灰层次柔和；低饱和、通透。避免金属镭射感和纯霓虹色。",
+    "brand_notes_bg": "真实摄影：上方约 65% 为明亮的浅蓝灰薄云天空，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的云影与远山，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免整幅过暗、过饱和或使用未授权图片。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Hong Kong Observatory",
+      "title": "Iridescent cloud",
+      "url": "https://www.weather.gov.hk/en/education/weather/clouds/00467-iridescent-cloud.html"
+    },
+    {
+      "publisher": "NOAA NESDIS",
+      "title": "What are rainbow clouds?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-are-rainbow-clouds"
+    }
+  ],
+  "notes": "虹彩云靠微小水滴或冰晶对光的衍射显色，不是整片彩虹；观赏时用建筑遮挡太阳，画面不出现直视太阳的人眼。色卡以低饱和粉绿灰为主，保留柔和虹彩感，不做霓虹。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -1,0 +1,78 @@
+{
+  "day": 20,
+  "date": "2027-01-20",
+  "weekday": "WEDNESDAY",
+  "token": "01/20",
+  "date_en": "JANUARY 20, 2027",
+  "seed_entry": "20. 海雪",
+  "seed_number": 20,
+  "seed_name": "海雪",
+  "category": "海洋与水",
+  "seed_science_full": "海雪是从海洋上层向深海沉降的有机碎屑、微生物和其他颗粒，为深海生态系统输送能量。它不是冰雪。",
+  "seed_romance": "深海的雪，不从天空来。",
+  "where_note": "全球深海持续发生，颗粒从上层海洋向下沉降；通常由水下摄像和科学观测记录。",
+  "theme_zh": "海雪",
+  "theme_en": "Marine Snow",
+  "cover_title": "海雪",
+  "cover_line": "The deep has its own snowfall.",
+  "what_title": "什么是海雪？",
+  "what_body": "海雪是从海洋上层向深海沉降的有机碎屑、微生物和其他颗粒，为深海生态系统持续输送能量；它不是雪，也不是冰。",
+  "where_items": [
+    "全球深海持续发生",
+    "颗粒向下沉降",
+    "水下摄像与观测"
+  ],
+  "feeling": [
+    "幽深",
+    "静谧",
+    "微尘"
+  ],
+  "caption_en": "Snow that never fell from the sky.",
+  "poem_lines": [
+    "深海的雪，",
+    "不从天空来。"
+  ],
+  "color_title": "深海雪尘",
+  "color_swatches": [
+    {
+      "name": "海雪白",
+      "approx": "#DCE3E1"
+    },
+    {
+      "name": "雾青",
+      "approx": "#8FA8AB"
+    },
+    {
+      "name": "深海蓝",
+      "approx": "#2E5368"
+    },
+    {
+      "name": "夜渊蓝",
+      "approx": "#172E3B"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "深海暗水中，半透明絮状的有机碎屑与微生物如细雪般缓缓下沉，冷青蓝水下光，暗部占多。仅用官方/科研影像风格、不出现游客接近危险区；避免拍成冬季雪景、雪花或亮片。",
+    "discovery_big": "宽幅深海水体，成片细碎白色颗粒从上层缓缓飘落，背景幽暗，有柔和悬浮质感。仅用官方/科研影像风格、不出现游客接近危险区；避免潜水员近景摆拍、游客冒险或梦幻银河化。",
+    "discovery_small": "近景悬浮海雪颗粒的微距细节，半透明絮状与细屑，冷青蓝光。仅用官方/科研影像风格、不出现游客接近危险区；避免画成冰晶、雪花或雪地纹理。",
+    "poem_bg": "深蓝至青灰的海水渐变，少量虚化白色颗粒漂浮，上方与中央大面积留白以承托诗句。仅用官方/科研影像风格、不出现游客接近危险区；避免颗粒过密或强光束。",
+    "color_texture": "水下悬浮颗粒与暗蓝海水的抽象纹理，细碎白点、雾青过渡，深海蓝到夜渊蓝的层次，微距失焦质感。仅用官方/科研影像风格、不出现游客接近危险区；避免雪地或霜花纹理。",
+    "brand_notes_bg": "上亮下暗的深海蓝青实拍/调色背景：上方约 65% 为明亮柔和的水下蓝青光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至夜渊蓝，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NOAA Ocean Service",
+      "title": "What is marine snow?",
+      "url": "https://oceanservice.noaa.gov/facts/marinesnow.html"
+    },
+    {
+      "publisher": "NOAA Ocean Exploration",
+      "title": "What is marine snow?",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/marinesnow/"
+    }
+  ],
+  "notes": "海雪是从海洋上层向深海沉降的有机碎屑、微生物和其他颗粒，不是冰雪，也不是冬季天气。全球深海持续发生，通常由水下摄像和科学观测记录，没有普通游客可接近的观赏点；图片只用官方/科研影像风格，不设计游客冒险画面。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -1,0 +1,78 @@
+{
+  "day": 19,
+  "date": "2027-01-19",
+  "weekday": "TUESDAY",
+  "token": "01/19",
+  "date_en": "JANUARY 19, 2027",
+  "seed_entry": "19. 海底盐水池",
+  "seed_number": 19,
+  "seed_name": "海底盐水池",
+  "category": "海洋与水",
+  "theme_zh": "海底盐水池",
+  "theme_en": "Brine Pool",
+  "cover_title": "海底盐水池",
+  "cover_line": "A lake that lies beneath the sea.",
+  "what_title": "什么是海底盐水池？",
+  "what_body": "海底盐水池是高盐度、密度较大的水体聚集在海床低洼处形成的区域，与周围海水之间可能存在一层清晰的界面。",
+  "seed_science_full": "海底盐水池是高盐度、密度较大的水体聚集在海床低洼处形成的区域，与周围海水之间可能存在清晰界面。",
+  "seed_romance": "海底也有湖泊，只是湖水比海水更重。",
+  "where_items": [
+    "深海海床高盐区",
+    "仅科研潜水器记录",
+    "无普通岸上观测点"
+  ],
+  "where_note": "深海海床的高盐度水体聚集区，主要由潜水器或遥控潜水器记录；没有普通岸上观测地点。",
+  "feeling": [
+    "深邃",
+    "静谧",
+    "神秘"
+  ],
+  "caption_en": "A heavier lake lies under the sea.",
+  "poem_lines": [
+    "海底也有湖泊，",
+    "只是湖水比海水更重。"
+  ],
+  "color_title": "盐水深蓝",
+  "color_swatches": [
+    {
+      "name": "卤水浅青",
+      "approx": "#B7CDD0"
+    },
+    {
+      "name": "盐池青灰",
+      "approx": "#8CA7AE"
+    },
+    {
+      "name": "深海墨蓝",
+      "approx": "#203645"
+    },
+    {
+      "name": "海床砂灰",
+      "approx": "#6D7E84"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "深海海床上的盐水池：高盐度水体在海床低洼处汇成暗色池塘，与周围海水形成清晰界面，池边有白色盐晶与沉积纹理；仅用官方/科研影像风格、不出现游客接近危险区（潜水器或遥控潜水器记录），不安排任何人接近或下水。避免画成浅海海滩、温泉或泳池。",
+    "discovery_big": "宽幅深海海床：盐水池如暗色湖泊嵌在海床低洼处，池面反光与周围海床形成界线，冷蓝灰调；科研深潜影像质感。避免出现游客、人物或把池水画成明亮蓝绿。",
+    "discovery_small": "盐水池边缘的盐晶、沉积物与水体界面微距，青灰、浅盐白与墨蓝层次；科研影像风格。避免出现人物、手部或卡通生物。",
+    "poem_bg": "深蓝灰的深海海水与隐约池面反光，大面积安静留白适合叠放诗行，低饱和。避免过亮、荧光色与生物抢镜。",
+    "color_texture": "盐晶、卤水与海床沉积的微距纹理，卤水浅青、盐池青灰、深海墨蓝与海床砂灰的层次；科研影像质感。避免卡通、霓虹渐变或塑料质感。",
+    "brand_notes_bg": "上亮下暗的深海水体影像/调色背景：上方约 65% 为明亮通透的浅蓝绿海水渐变（可调色提亮），承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 为压暗的深海墨蓝与海床剪影，承托并确保白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区，不安排任何人接近或下水；避免顶部过暗或底部过亮导致文字对比不足。"
+  },
+  "source_refs": [
+    {
+      "publisher": "NOAA Ocean Exploration",
+      "title": "Daily Image Media (2020-07-20)",
+      "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/"
+    },
+    {
+      "publisher": "Smithsonian Ocean",
+      "title": "Deep Sea",
+      "url": "https://ocean.si.edu/ecosystems/deep-sea/deep-sea"
+    }
+  ],
+  "notes": "海底盐水池位于深海海床，没有普通岸上观测地点，只能依靠潜水器或遥控潜水器记录。影像仅用官方/科研影像风格、不出现游客接近危险区（潜水器或遥控潜水器记录），不安排任何人接近或下水；不要把盐水池画成浅海海滩、温泉或泳池。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

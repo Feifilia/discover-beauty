@@ -1,0 +1,78 @@
+{
+  "day": 25,
+  "date": "2027-01-25",
+  "weekday": "MONDAY",
+  "token": "01/25",
+  "date_en": "JANUARY 25, 2027",
+  "seed_entry": "25. 蘑菇生物发光",
+  "seed_number": 25,
+  "seed_name": "蘑菇生物发光",
+  "category": "生物奇观",
+  "seed_science_full": "部分真菌能够持续产生绿色生物光，涉及荧光素相关的生化反应。并非所有发光真菌都属于同一类群。",
+  "seed_romance": "森林深处，有些光不是星星，是菌丝的邻居。",
+  "where_note": "不同发光真菌地点与季节不同。澳大利亚南澳Glencoe Forest的ghost mushroom是具体案例，官方导览窗口通常为5–6月；只观察不采摘，避免踩踏腐木和菌体。",
+  "theme_zh": "蘑菇生物发光",
+  "theme_en": "Bioluminescent Mushrooms",
+  "cover_title": "蘑菇生物发光",
+  "cover_line": "A quiet light grows in the woods.",
+  "what_title": "什么是蘑菇生物发光？",
+  "what_body": "目前已知部分真菌能够持续产生绿色生物光，这一过程涉及荧光素相关的生化反应；并非所有发光真菌都属于同一类群。",
+  "where_items": [
+    "澳大利亚南澳",
+    "官方导览5–6月",
+    "只观察不采摘"
+  ],
+  "feeling": [
+    "幽绿",
+    "微光",
+    "隐秘"
+  ],
+  "caption_en": "Some lights are grown, not fallen.",
+  "poem_lines": [
+    "森林深处，有些光",
+    "不是星星，是菌丝的邻居。"
+  ],
+  "color_title": "幽林菌光",
+  "color_swatches": [
+    {
+      "name": "菌光绿",
+      "approx": "#A8C77F"
+    },
+    {
+      "name": "苔藓绿",
+      "approx": "#5A6B4B"
+    },
+    {
+      "name": "腐木褐",
+      "approx": "#4A3E32"
+    },
+    {
+      "name": "夜林黑",
+      "approx": "#1E241D"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "潮湿夜间森林的腐木上，几朵小型蘑菇发出柔和持续的绿色微光，周围树皮与落叶深暗，真实低光摄影质感。避免夸张成霓虹灯；避免采摘、翻动腐木或游客手部入画。",
+    "discovery_big": "湿润林下环境，腐木与落叶间散落发光蘑菇，绿色微光映在附近苔藓与水汽上，幽暗低饱和。避免把森林画成荧光蓝或大面积特效光雾。",
+    "discovery_small": "发光蘑菇菌盖与菌褶的微距特写，绿色生物光从菌体透出，背景深暗虚化。真实细节；避免 LED 灯珠或荧光颜料质感。",
+    "poem_bg": "深绿暗调的林间腐木与虚化苔藓，少量柔和绿色光点，大面积留白可叠浅色文字。避免过密发光蘑菇或高饱和霓虹绿。",
+    "color_texture": "潮湿腐木、苔藓与菌丝纹理的微距，菌光绿、苔藓绿、腐木褐到夜林黑的层次，真实湿润质感。避免塑料、荧光漆或霓虹效果。",
+    "brand_notes_bg": "上亮下暗的湿润林间实拍/调色背景：上方约 65% 为明亮柔和的苔绿林间散射光（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深褐墨绿，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；避免出现采摘蘑菇或踩踏腐木的手和脚。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Peer-reviewed research, PubMed",
+      "title": "The Chemical Basis of Fungal Bioluminescence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26094784/"
+    },
+    {
+      "publisher": "Wiley",
+      "title": "The Chemical Basis of Fungal Bioluminescence",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/anie.201501779"
+    }
+  ],
+  "notes": "并非所有发光真菌都属于同一类群，地点与季节因种而异；Glencoe Forest 官方导览窗口通常为 5–6 月，01/25 是本页日期，不是观赏窗口，不承诺可见。只观察不采摘，避免踩踏腐木和菌体；图片不要出现采摘、翻动腐木或霓虹化绿光。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

@@ -1,0 +1,78 @@
+{
+  "day": 21,
+  "date": "2027-01-21",
+  "weekday": "THURSDAY",
+  "token": "01/21",
+  "date_en": "JANUARY 21, 2027",
+  "seed_entry": "21. 冰柱（海底冰指 / Brinicle）",
+  "seed_number": 21,
+  "seed_name": "冰柱（海底冰指 / Brinicle）",
+  "category": "海洋与水",
+  "seed_science_full": "海底冰指可在极冷海冰下形成：富含盐分的低温卤水向下流动，周围海水结冰，逐渐形成向下延伸的冰管。它需要特殊海冰条件。",
+  "seed_romance": "海面之下，冬天伸出一根透明的手指。",
+  "where_note": "需要极冷海冰下方的盐水排出与特定水体条件，主要发生在极地海冰环境；不是一般游客可接近的景点。",
+  "theme_zh": "海底冰指",
+  "theme_en": "Brinicle",
+  "cover_title": "海底冰指",
+  "cover_line": "Winter, pointing one finger down.",
+  "what_title": "什么是海底冰指？",
+  "what_body": "海底冰指可在极冷海冰下形成：富含盐分的低温卤水向下流动，周围海水结冰，逐渐形成向下延伸的冰管。它需要特殊海冰条件。",
+  "where_items": [
+    "极冷海冰下方",
+    "特定水体条件",
+    "非游客可接近"
+  ],
+  "feeling": [
+    "极寒",
+    "剔透",
+    "静默"
+  ],
+  "caption_en": "Winter reaches down beneath the ice.",
+  "poem_lines": [
+    "海面之下，",
+    "冬天伸出一根透明的手指。"
+  ],
+  "color_title": "极地冰指",
+  "color_swatches": [
+    {
+      "name": "冰指白",
+      "approx": "#DCE6E8"
+    },
+    {
+      "name": "极地蓝",
+      "approx": "#9FB9C6"
+    },
+    {
+      "name": "卤水青",
+      "approx": "#6F9799"
+    },
+    {
+      "name": "深海墨",
+      "approx": "#1E3A46"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "极地海冰下方的水下科研影像：一根半透明冰管从海冰底部向下延伸，周围是幽暗冷海水与冰下微光。仅用官方/科研影像风格、不出现游客接近危险区；避免拍成洞穴冰柱或游客探险。",
+    "discovery_big": "宽幅冰下世界，向下延伸的冰指与海冰底面、暗色海床形成纵深，冷蓝青低饱和，科研记录质感。仅用官方/科研影像风格、不出现游客接近危险区；避免潜水员近距离摆拍或夸张特效光。",
+    "discovery_small": "冰指表面冰晶与卤水渗流的近景细节，冷白与青蓝，克制写实。仅用官方/科研影像风格、不出现游客接近危险区；避免画成普通悬挂冰凌或水晶灯。",
+    "poem_bg": "极地冰下的深蓝青渐变，隐约一根虚化冰指与细碎冰晶，大面积留白可叠文字。仅用官方/科研影像风格、不出现游客接近危险区；避免强对比、尖刺感或过亮光束。",
+    "color_texture": "半透明海冰与冰管表面的裂纹、霜纹微距，冰白、极地蓝、卤水青到深海墨的层次。仅用官方/科研影像风格、不出现游客接近危险区；避免普通冰凌或玻璃质感。",
+    "brand_notes_bg": "上亮下暗的极地冰下实拍/调色背景：上方约 65% 为明亮柔和的冰青蓝（承托深色字标、slogan 与竖线），下方 y≈400–455 渐暗至深海墨蓝，保持偏暗（承托白色中文「与美好，不期而遇。」）。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格、不出现游客接近危险区。"
+  },
+  "source_refs": [
+    {
+      "publisher": "The Cryosphere (2024), peer-reviewed research",
+      "title": "Experimental modelling of the growth of tubular ice brinicles from brine flows under sea ice",
+      "url": "https://tc.copernicus.org/articles/18/2195/2024/"
+    },
+    {
+      "publisher": "PubMed",
+      "title": "Brinicles as a case of inverse chemical gardens",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23551166/"
+    }
+  ],
+  "notes": "海底冰指可在极冷海冰下形成，需要特殊海冰条件，主要发生在极地海冰环境，不是一般游客可接近的景点，不承诺可见。图片仅用官方/科研影像风格，不出现游客接近危险区，也不宜画成洞穴里的普通冰柱。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

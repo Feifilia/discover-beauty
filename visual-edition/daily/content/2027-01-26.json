@@ -1,0 +1,78 @@
+{
+  "day": 26,
+  "date": "2027-01-26",
+  "weekday": "TUESDAY",
+  "token": "01/26",
+  "date_en": "JANUARY 26, 2027",
+  "seed_entry": "26. 仙女圈",
+  "seed_number": 26,
+  "seed_name": "仙女圈",
+  "category": "生物奇观",
+  "theme_zh": "仙女圈",
+  "theme_en": "Fairy Circles",
+  "cover_title": "仙女圈",
+  "cover_line": "Circles like unfinished sentences.",
+  "what_title": "什么是仙女圈？",
+  "what_body": "干旱草原上近似圆形的裸地斑块，纳米比亚等地有著名案例；其形成机制涉及植物竞争等生态过程，仍有争论且研究持续。",
+  "seed_science_full": "仙女圈是干旱草原中近似圆形的裸地斑块，纳米比亚等地有著名案例。其形成机制涉及植物竞争、生态过程等，研究仍在持续。",
+  "seed_romance": "草原上留下许多圆，像大地没有说完的句子。",
+  "where_items": [
+    "纳米比亚干旱草原",
+    "观察空间图案",
+    "形成机制有争论"
+  ],
+  "where_note": "纳米比亚干旱草原是著名案例；可在当地观察其空间图案，但并非每个圆形裸地都是仙女圈。形成机制仍有争论，无可靠证据支持统一的最佳月份。",
+  "feeling": [
+    "神秘",
+    "辽阔",
+    "苍茫"
+  ],
+  "caption_en": "A round silence written in the grass.",
+  "poem_lines": [
+    "草原上留下许多圆，",
+    "像大地没有说完的句子。"
+  ],
+  "color_title": "草原圆纹",
+  "color_swatches": [
+    {
+      "name": "干草金",
+      "approx": "#C9B37E"
+    },
+    {
+      "name": "沙原赭",
+      "approx": "#BE8B63"
+    },
+    {
+      "name": "荒漠绿",
+      "approx": "#A3AE8C"
+    },
+    {
+      "name": "暮影褐",
+      "approx": "#7C6650"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "纳米比亚干旱草原的俯拍或高角度实拍：草地上散布近似圆形的裸地斑块，红褐沙土与浅金草色在暖光下形成低饱和对比；真实自然光质感，避免麦田怪圈式的人造几何图案，不安排游客踩踏或进入裸地。",
+    "discovery_big": "干旱草原上仙女圈群的空间图案，近似圆形裸斑与稀疏草带相间，远处低丘作背景；真实地理摄影质感，俯拍视角，避免游客、车辆或夸张图腾化处理。",
+    "discovery_small": "单个圆斑边缘的草土过渡细节，裸地与草带的质感；或干旱草原植物的近景；低饱和暖土色，克制写实。",
+    "poem_bg": "暮色中的干旱草原与隐约的圆斑纹理，暖灰天空与暗金草地，大面积留白，可叠深色或浅色文字；不要过艳或图案化。",
+    "color_texture": "红褐沙土、干草纤维与圆斑边缘的纹理微距，低饱和暖色；可带轻微航拍地表肌理；避免人工几何纹样。",
+    "brand_notes_bg": "06 背景：纳米比亚干旱草原暮色实拍方向，上方约 65% 为较亮的暖灰天光与薄云，承托深色字标/slogan/竖线；下方约 y≈400–455 为压暗的草地与远丘剪影，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Communications Biology (2020)",
+      "title": "Fairy circles",
+      "url": "https://www.nature.com/articles/s42003-020-01431-0"
+    },
+    {
+      "publisher": "full text",
+      "title": "Fairy circles — full text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680098/"
+    }
+  ],
+  "notes": "形成机制仍有争论（植物竞争、生态过程等），不要写成已定论或单一成因；并非每个圆形裸地都是仙女圈，也无可靠证据支持统一最佳月份。画面避免麦田怪圈式人造图案，不安排游客踩踏裸地；本日期为内容排期，不是仙女圈的“最佳观赏日”。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

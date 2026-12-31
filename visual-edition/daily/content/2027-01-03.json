@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-03",
+  "weekday": "SUNDAY",
+  "token": "01/03",
+  "date_en": "JANUARY 3, 2027",
+  "theme_zh": "幻日",
+  "theme_en": "Sun Dogs",
+  "cover_line": "A quiet companion beside the sun.",
+  "what_title": "什么是幻日？",
+  "what_body": "幻日通常出现在太阳两侧，是阳光穿过大气中的六角形冰晶后发生折射形成的亮斑，常与薄卷云或冰晶云相伴。",
+  "where_items": [
+    "太阳较低时",
+    "薄卷云或冰晶",
+    "极地 · 高山"
+  ],
+  "where_note": "不是冬季专属；太阳较低、空气中有冰晶或存在卷云时更易出现；避免直视太阳。",
+  "feeling": [
+    "清冷",
+    "惊喜",
+    "微光"
+  ],
+  "caption_en": "A little light, bent by ice.",
+  "poem_lines": [
+    "太阳身旁，",
+    "偶尔有两位安静的同行者。"
+  ],
+  "color_title": "幻日冰金",
+  "color_swatches": [
+    {
+      "name": "冰晶银",
+      "approx": "#C9D0D3"
+    },
+    {
+      "name": "日光金",
+      "approx": "#D9C69F"
+    },
+    {
+      "name": "晴空蓝",
+      "approx": "#9CB1C4"
+    },
+    {
+      "name": "寒雾白",
+      "approx": "#E4E2DC"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "低角度冬日太阳两侧各有一个明亮幻日，薄卷云与淡淡的晕弧可见；下雪原或暗树林剪影；大面积冷蓝灰天空；真实光学现象感，不要科幻双日。",
+    "discovery_big": "完整幻日与晕弧的宽幅天空，低太阳被云、树或山部分遮挡；冷调。",
+    "discovery_small": "雪面或结霜树枝的细小冰晶特写。",
+    "poem_bg": "淡冷天空中的幻日光点与薄云，柔和留白。",
+    "color_texture": "冰晶或霜花微距，冷白与浅金反光。",
+    "brand_notes_bg": "上亮下暗的冬日晨昏雪原/远山实拍：上方约 65% 为淡蓝灰天空与薄云，承托原版深色字标、slogan 与细竖线；下方 y≈400–455 为暗色雪林或山脊剪影，承托白色中文「与美好，不期而遇。」。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是幻日现场。"
+  },
+  "source_refs": [
+    {
+      "publisher": "Hong Kong Observatory",
+      "title": "Sun Dogs",
+      "url": "https://www.weather.gov.hk/en/education/earth-science/optical-phenomena/00140-sun-dogs.html"
+    },
+    {
+      "publisher": "Met Office",
+      "title": "Optical effects",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects"
+    }
+  ],
+  "notes": "与 22 度日晕相关但不同；幻日是太阳两侧亮斑，不要把两者画成同一个东西。",
+  "day": 3,
+  "seed_entry": "03. 幻日",
+  "seed_number": 3,
+  "seed_name": "幻日",
+  "category": "天空与大气",
+  "cover_title": "幻日",
+  "seed_science_full": "幻日通常出现在太阳两侧，是阳光穿过大气中的六角形冰晶后发生折射形成的亮斑。它常与薄卷云或冰晶云有关。",
+  "seed_romance": "太阳身旁，偶尔也会有两位安静的同行者。",
+  "poem_source": "discover-beauty/references/wonders-library.md 对应条目「浪漫句」（分行/标点按版式微调）",
+  "content_status": "final",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ source_refs"
+}

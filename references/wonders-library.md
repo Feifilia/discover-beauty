@@ -1,6 +1,6 @@
 # Wonders library — starter edition
 
-> 这是 0.1.1 的 31 条种子内容，不是已完成的 365 天年历。来源链接已更新为可直接支持对应说明的资料入口；仍需在后续版本持续核对观赏条件、地点和季节。第24条与第17条重复，暂列为待合并项。
+> 这是项目早期整理的 31 条真实世界种子内容，不是已完成的 365 天年历。贝母云已作为 Day 001 的主题；完整的个人起源故事见 [daily/001-nacreous-clouds.md](../daily/001-nacreous-clouds.md)。本库用于后续每日内容策展，不代表每条都已完成年度排期。来源与观赏条件审校记录见 [source-audit.md](source-audit.md) 和 [viewing-audit.md](viewing-audit.md)。
 
 ## 01. 贝母云
 - ID: wonder-001

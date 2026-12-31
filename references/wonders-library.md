@@ -111,7 +111,7 @@
 - 分类：冰雪与极地
 - 浪漫句：湖水把冬天的呼吸，一层一层封存在冰里。
 - 科学解释：湖底有机物分解产生的甲烷气泡上升，在湖面结冰时被困在不同冰层中，形成层叠气泡。冰面安全性不能仅凭外观判断。
-- 观赏提示：加拿大阿尔伯塔 Abraham Lake 是具体案例，当地冰泡通常在1–2月较容易观察，但每年结冰状况不同。只能从岸边或经当地专业人员确认的安全区域观赏；冰面安全不能凭外观判断。
+- 观赏提示：加拿大阿尔伯塔 Abraham Lake 是具体案例，通常在冬季结冰期观察；每年结冰状况不同。只能从岸边或经当地专业人员确认的安全区域观赏；冰面安全不能凭外观判断。
 - 来源入口：NASA Earth Expeditions: https://science.nasa.gov/blogs/earth-expeditions/2020/06/18/lasers-and-bubbles-solving-the-arctics-methane-puzzle/ ; Nature Canada: https://naturecanada.ca/news/blog/the-story-behind-this-alberta-lakes-frozen-bubbles-and-what-they-say-about-our-changing-planet/
 
 ## 15. 冰花
@@ -175,7 +175,7 @@
 - 分类：生物奇观
 - 浪漫句：几千个小生命，约好了同一秒心动。
 - 科学解释：某些萤火虫种群的雄虫会出现群体同步闪光，具体同步机制与物种和环境有关。并非所有萤火虫都会同步。
-- 观赏提示：美国大烟山国家公园Elkmont代表性窗口通常在5月下旬至6月中旬，约持续2–3周；具体日期每年变化。须遵守公园预约/抽签和指定路线，不捕捉、不离开步道。
+- 观赏提示：美国大烟山国家公园Elkmont的代表性窗口通常在5月下旬至6月上旬，繁殖活动约持续2–3周，具体日期每年随土壤温度和天气变化。公园高峰观赏期可能实行预约/抽签和指定路线；不捕捉、不离开步道。
 - 来源入口：National Park Service — Great Smoky Mountains: https://www.nps.gov/grsm/learn/nature/fireflies.htm ; Congaree NP: https://www.nps.gov/cong/learn/nature/synchronous-fireflies-at-congaree.htm
 
 ## 23. 帝王蝶迁徙
@@ -191,8 +191,8 @@
 - 分类：天空与大气
 - 浪漫句：冬天的瀑布，借来太阳最后一束火色。
 - 科学解释：优胜美地国家公园El Capitan东侧的马尾瀑布，在特定冬季日落时，低角度阳光穿过瀑布水流，可能使水体呈现橙红色。这种现象依赖瀑布有水、天空晴朗和太阳角度合适。
-- 观赏提示：通常在2月中下旬的晴朗日落时段有机会出现；具体年份受水量、云层和日落角度影响。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告。
-- 来源入口：Yosemite National Park (NPS): https://www.nps.gov/yose/planyourvisit/horsetailfall.htm
+- 观赏提示：通常在2月中下旬的晴朗日落时段有机会出现；必须同时有瀑布水流、晴空和合适的日落角度。具体年份受水量和云层影响。只在国家公园指定区域观赏，并遵循当年交通、停车及人流管理通告。
+- 来源入口：Yosemite National Park (NPS): https://www.nps.gov/yose/planyourvisit/horsetailfall.htm ; 2026 seasonal notice (illustrative, dates vary yearly): https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm
 
 ## 25. 蘑菇生物发光
 - ID: wonder-025
@@ -223,7 +223,7 @@
 - 分类：天文与宇宙
 - 浪漫句：太阳寄来的信，绕过地球磁场，落在夜空。
 - 科学解释：极光与太阳风中的带电粒子进入地球磁层并沿磁力线影响高层大气有关，粒子与氧、氮等成分相互作用产生光。颜色与高度和大气成分有关。
-- 观赏提示：高纬度、黑暗且晴朗的夜空最有利；阿拉斯加内陆常见观赏季约为8月下旬至4月下旬。春分/秋分附近统计上可能较有利，但不是保证。
+- 观赏提示：高纬度、黑暗且晴朗的夜空最有利；阿拉斯加费尔班克斯一带常见观赏季约为8月下旬至4月下旬。春分/秋分附近统计上可能较有利，但不是保证。
 - 来源入口：NASA Science — Auroras: https://science.nasa.gov/sun/auroras/ ; National Science Foundation: https://www.nsf.gov/science-matters/how-catch-aurora
 
 ## 29. 日全食

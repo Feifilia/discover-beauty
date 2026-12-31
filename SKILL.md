@@ -4,7 +4,7 @@ description: Gives the user a small, scientifically grounded moment of natural w
 license: MIT
 metadata:
   author: Flora
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Discover Beauty

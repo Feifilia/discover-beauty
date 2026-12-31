@@ -21,9 +21,9 @@ git clone https://github.com/Feifilia/discover-beauty.git
 ChatGPT standalone Skills are currently available only to eligible Business, Enterprise, Healthcare, and Edu accounts, subject to workspace settings. The upload flow is documented by OpenAI. If your account has access:
 
 1. Download the repository ZIP and unzip it.
-2. Open the `discover-beauty` folder and create a ZIP containing the Skill package files: `SKILL.md`, `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/` (if present). Do not include repository-only files such as `.git/`.
-3. In ChatGPT, open **Plugins → Skills** (the exact navigation may vary by rollout), choose **Add → Upload from your computer**, and upload the ZIP.
-4. Confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
+2. Compress the `discover-beauty` folder itself as a ZIP. Keep `SKILL.md` at the root of that folder, together with `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/`. Do not include `.git/`.
+3. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**, then select that ZIP.
+4. Wait for ChatGPT's safety scan. If the Skill is approved, confirm that Discover Beauty appears in your Skills list, then start a new chat and ask `Give me today's little wonder.`
 
 If you use a Free, Go, Plus, or Pro personal account and do not see Skills, this is an availability limitation, not an installation error. ChatGPT web/mobile access for broader audiences requires distributing the Skill through a compatible Plugin; this GitHub repository alone is not a Plugin listing or a ChatGPT web/mobile install button.
 

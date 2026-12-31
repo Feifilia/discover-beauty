@@ -1,0 +1,78 @@
+{
+  "day": 11,
+  "date": "2027-01-11",
+  "weekday": "MONDAY",
+  "token": "01/11",
+  "date_en": "JANUARY 11, 2027",
+  "seed_entry": "11. 火山闪电",
+  "seed_number": 11,
+  "seed_name": "火山闪电",
+  "category": "大地与火山",
+  "theme_zh": "火山闪电",
+  "theme_en": "Volcanic Lightning",
+  "cover_title": "火山闪电",
+  "cover_line": "Where ash rises, light answers.",
+  "what_title": "什么是火山闪电？",
+  "what_body": "火山喷发柱中的火山灰、冰粒和碎屑相互碰撞并分离电荷，可能形成闪电；机制与雷暴有相似之处，但环境更复杂。",
+  "seed_science_full": "火山喷发柱中的火山灰、冰粒和碎屑相互碰撞、分离电荷，可能形成闪电。其发生机制与雷暴有相似之处，但环境更复杂。",
+  "seed_romance": "火山把灰烬送向天空，电光在其中亮起。",
+  "where_items": [
+    "特定喷发条件",
+    "无公众观赏点",
+    "仅看官方影像"
+  ],
+  "where_note": "只在特定喷发柱与颗粒/冰相条件下发生；没有适合公众自行接近的固定观赏点或季节。仅使用官方监测影像和安全通告。",
+  "feeling": [
+    "炽烈",
+    "幽暗",
+    "敬畏"
+  ],
+  "caption_en": "The mountain speaks in ash and light.",
+  "poem_lines": [
+    "火山把灰烬送向天空，",
+    "电光在其中亮起。"
+  ],
+  "color_title": "火山电光",
+  "color_swatches": [
+    {
+      "name": "灰烬灰",
+      "approx": "#8C8580"
+    },
+    {
+      "name": "烟柱灰",
+      "approx": "#4A4A4F"
+    },
+    {
+      "name": "电光紫",
+      "approx": "#A99BBC"
+    },
+    {
+      "name": "熔岩橙",
+      "approx": "#E08A4A"
+    }
+  ],
+  "color_body": "大自然的调色盘，每天都有新的颜色。",
+  "image_directions": {
+    "cover": "官方监测风格的夜间火山喷发柱远景：深灰火山灰云与烟柱中几道分叉闪电亮起，山体只见暗色轮廓；低饱和暗调，一道暖橙电光作点缀。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免科幻能量球、末日特效，也不承诺可见。",
+    "discovery_big": "官方/科研监测机位远距离拍摄的喷发柱与火山闪电宽幅：灰黑云团、细电光与火山灰层次分明，构图克制安静。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免摆拍探险者和火山口近距离机位。",
+    "discovery_small": "官方科研影像风格的喷发柱局部或火山灰、火山弹细节，灰黑与微弱电光，无人物。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免熔岩近景和探险者。",
+    "poem_bg": "深灰紫的火山灰夜空与隐约电光，云层压低、大面积留白，适合叠文字；低饱和、克制。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免末日火光。",
+    "color_texture": "火山灰、火山岩或闪电云层的科研影像微距纹理，灰黑、灰紫与一抹熔岩橙。仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免过度提亮。",
+    "brand_notes_bg": "授权实拍/调色（官方科研影像风格或等效授权素材）：上方约 65% 为较明亮的灰紫暮色与薄火山灰云，承托原版深色字标、slogan 与细竖线；下方约 y≈400–455 过渡到偏暗的火山山脊与烟柱剪影，保证白色中文「与美好，不期而遇。」可读。仅换背景、不改文字与结构；使用授权实拍/调色；氛围图，不是该现象现场；仅用官方/科研影像风格，不出现游客接近火山或熔岩；避免上部过暗或文字叠压。"
+  },
+  "source_refs": [
+    {
+      "publisher": "USGS Volcano Hazards Program — Lightning",
+      "title": "Lightning",
+      "url": "https://volcanoes.usgs.gov/volcanic_ash/lightning.html"
+    },
+    {
+      "publisher": "USGS Science Snippet",
+      "title": "来源页",
+      "url": "https://www.usgs.gov/news/science-snippet/hazard-guess-riskiest-science-quiz-you-will-ever-take-14"
+    }
+  ],
+  "notes": "危险主题：火山闪电只在特定喷发柱与颗粒/冰相条件下可能发生，没有适合公众自行接近的固定观赏点或季节，不承诺可见；仅以官方监测影像与安全通告为准。全部画面用官方/科研影像风格，不出现游客接近火山或熔岩；不要把闪电写成每次喷发都会出现。",
+  "content_status": "draft_for_review",
+  "science_source": "discover-beauty/references/wonders-library.md（种子库已审校）+ 来源入口"
+}

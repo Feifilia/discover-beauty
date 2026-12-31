@@ -16,10 +16,9 @@ git clone https://github.com/Feifilia/discover-beauty.git
 
 ## 2. Install in ChatGPT, Claude, or Codex
 
-### ChatGPT Skills
+### ChatGPT Skills (eligible workspaces)
 
-
-ChatGPT Skills are currently available to eligible Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and product availability. In ChatGPT, open Plugins → Skills → Add → Upload from your computer. If your account has access:
+ChatGPT Skills are available to eligible Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and product availability. In ChatGPT on the web, open **Plugins → Skills → Add → Upload from your computer**. If your account has access:
 
 1. Download the repository ZIP and unzip it.
 2. Compress the `discover-beauty` folder itself as a ZIP. Keep `SKILL.md` at the root of that folder, together with `PRODUCT.md`, `references/`, `daily/`, `examples/`, and `agents/`. Do not include `.git/`.
